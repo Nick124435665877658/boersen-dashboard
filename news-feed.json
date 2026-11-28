@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T22:51:16.521412+00:00",
+  "fetchedAt": "2026-11-28T23:49:23.128537+00:00",
   "articles": [
     {
       "title": "Alphabet-Aktie: Anthropic sagt 121 Milliarden zu – was jetzt?",
@@ -70,13 +70,6 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sat, 28 Nov 2026 09:00:00 GMT",
       "description": "   Seit 2012 wischen Millionen gratis durch Tinder. Kurz vor dem Börsengang 2015 kommt die erste Bezahlschranke –  und die Hoffnung auf ein Milliardengeschäft. Ging die Rechnung auf?   "
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Musk will übernehmen: Tesla greift nach Emag: Roboter-Ausrüster aus Schwaben im Visier",
@@ -345,18 +338,18 @@
       "description": "Xpeng treibt seine Roboterpläne voran. Schon in wenigen Jahren könnten die Maschinen nicht nur in Geschäften, sondern auch in Privathaushalten arbeiten."
     },
     {
-      "title": "Die Uhr tickt!: Börsen-Crash: Jetzt bleiben der Fed nur noch zwei Tage, um gegenzusteuern!",
-      "url": "https://www.wallstreet-online.de/nachricht/21752317-uhr-tickt-boersen-crash-fed-tage-gegenzusteuern",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ökonom Robin Brooks warnt vor einem dramatischen Ausverkauf an den US-Börsen. Ausgerechnet die Notenbank könnte ihn verschärfen. Am Samstag beginnt eine entscheidende Kommunikationssperre."
-    },
-    {
       "title": "Aktien: Dieses Signal ist gefährlich für jeden Bullen!",
       "url": "https://www.wallstreet-online.de/nachricht/21753748-aktien-signal-gefaehrlich-bullen",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Warum das so ist und welche Chancen ich jetzt bei AMD, SAP und Bitcoin sehe, erfahrt ihr in dieser Ausgabe."
+    },
+    {
+      "title": "Die Uhr tickt!: Börsen-Crash: Jetzt bleiben der Fed nur noch zwei Tage, um gegenzusteuern!",
+      "url": "https://www.wallstreet-online.de/nachricht/21752317-uhr-tickt-boersen-crash-fed-tage-gegenzusteuern",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ökonom Robin Brooks warnt vor einem dramatischen Ausverkauf an den US-Börsen. Ausgerechnet die Notenbank könnte ihn verschärfen. Am Samstag beginnt eine entscheidende Kommunikationssperre."
     },
     {
       "title": "Hard Assets: Gold sendet ein historisches Warnsignal!",
