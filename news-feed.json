@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T10:57:06.849274+00:00",
+  "fetchedAt": "2026-11-29T11:54:44.103848+00:00",
   "articles": [
     {
       "title": "Altersvorsorgedepot oder ETF-Sparplan? Die beste Antwort lautet ...",
@@ -77,6 +77,13 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Geyers Marktkommentar: DAX – Es reicht dann auch mal",
+      "url": "https://www.wallstreet-online.de/nachricht/21763714-geyers-marktkommentar-dax-reicht",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Einbruch hat ein Ende. Auch wenn die Marktteilnehmer noch nervös sind, wird die kommende Woche im Zeichen von Kursgewinnen stehen."
     },
     {
       "title": "Edelmetall mit Ausrufezeichen: Silberpreis-Prognose: Diese Woche entscheidet über das Silber-Comeback",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Während der Silberpreis korrigiert, legt Endeavour Silver für Pitarrilla eine Machbarkeitsstudie mit 736 Mio. US-Dollar Kapitalwert vor. Ein Break-even deutlich unter derzeitigem Silberpreis schafft Puffer."
-    },
-    {
-      "title": "Ihre wichtigsten Termine: Alle Augen auf: Deere, Easyjet, Aroundtown, Norsk Hydro, Prosus, Remy Cointreau",
-      "url": "https://www.wallstreet-online.de/nachricht/21743053-wichtigsten-termine-augen-auf-deere-easyjet-aroundtown-norsk-hydro-prosus-remy-cointreau",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     }
   ],
   "feedErrors": [
