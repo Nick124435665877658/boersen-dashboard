@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-11-29T11:54:44.103848+00:00",
+  "fetchedAt": "2026-11-29T13:05:39.211035+00:00",
   "articles": [
+    {
+      "title": "Silber: Startschuss für die Megarally?",
+      "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/silber-startschuss-fuer-die-megarally-20454953.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 29 Nov 2026 12:30:00 GMT",
+      "description": "   Einen solchen Ausverkauf erleben selbst erfahrene Rohstoff-Anleger nur selten: Der Silberpreis ist bis auf rund 38 Dollar abgestürzt, ein Minus von etwa 70 Prozent vom Hoch. Panikverkäufe, Margin Calls, Kapitulation – die Stimmung war am Boden. Aber genau in solchen Momenten entstehen an den Märkten die großen Chancen.  "
+    },
+    {
+      "title": "Zwischen Export-Boom und China-Pleite",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/zwischen-export-boom-und-china-pleite-20451721.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 29 Nov 2026 12:00:00 GMT",
+      "description": "   Im Heimatland läuft es schlecht für BYD, im Ausland dafür umso besser. Überwiegen beim EV-Hersteller jetzt die Chancen oder die Risiken?  "
+    },
     {
       "title": "Altersvorsorgedepot oder ETF-Sparplan? Die beste Antwort lautet ...",
       "url": "https://www.deraktionaer.de/artikel/anlageschutz/altersvorsorgedepot-oder-etf-sparplan-die-beste-antwort-lautet--20454851.html?feed=directrssfeed",
@@ -58,25 +72,25 @@
       "description": "   Alphabet ist beim Börsengang von Anthropic doppelt dabei: als Großaktionär mit 13,7 Prozent und als Lieferant. Die Kundenrolle wiegt schwerer. Anthropic hat zugesagt, bis Juli 2033 mindestens 121,3 Milliarden Dollar für Google Cloud und Googles eigene Chips auszugeben.  "
     },
     {
-      "title": "Statt BASF, Infineon oder Siemens Energy: Das sind jetzt die Alternativen",
-      "url": "https://www.deraktionaer.de/artikel/aktien/statt-basf-infineon-oder-siemens-energy-das-sind-jetzt-die-alternativen-20454771.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 28 Nov 2026 16:30:00 GMT",
-      "description": "   Die jüngste Verunsicherung an den Finanzmärkten hat zum Teil deutliche Verwerfungen verursacht. Ist der jüngste Rücksetzer der Ausgangspunkt für den nächsten Bullenmarkt – oder sehen wir nur eine kurze Gegenreaktion in einem intakten Abwärtstrend? Eine verlässliche Prognose ist schwierig.  "
-    },
-    {
-      "title": "100 % Gewinn auch 2026: Bandai vor Take-Two, Geheimtipp Yubico im KI-Schutz-Trend besser als Nvidia",
-      "url": "https://www.deraktionaer.de/artikel/aktien/100-gewinn-auch-2026-bandai-vor-take-two-geheimtipp-yubico-im-ki-schutz-trend-besser-als-nvidia-20454762.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 28 Nov 2026 12:52:00 GMT",
-      "description": "   Nach Singulus haben sich zwei weitere Hot-Stock-Empfehlungen verdoppelt. Der Tamagotchi-Erfinder hebt mit einem Kampfpilot-Game ab und die schwedische Yubico ist ein Klassiker-Tool im Kampf gegen millionenfache KI-Agenten-Angriffe.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Up to the moon: Wochenrückblick KW 48-2026! Wall Street springt an!",
+      "url": "https://www.wallstreet-online.de/nachricht/21761455-up-to-the-moon-wochenrueckblick-kw-48-2026-wall-street-springt-an",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der S&P 500 gewinnt 5,6 %, Silber sogar 7,8 % an einem einzigen Tag. Auch Kupfer stabilisiert sich und was die Erholung nach Huangs Rückkehr auch für Rohstoffanleger bedeutet."
+    },
+    {
+      "title": "Rettung für den KI-Trade?: Vorhang auf für Marvell, Salesforce und Snowflake!",
+      "url": "https://www.wallstreet-online.de/nachricht/21742405-rettung-ki-trade-vorhang-marvell-salesforce-snowflake",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Diese in den kommenden Tagen (KW49) anstehenden US-Quartalszahlen müssen Anlegerinnen und Anleger kennen: Herausforderungen, Erwartungen und die aktuell eingepreisten Kursreaktionen – alles auf einen Blick!"
     },
     {
       "title": "Geyers Marktkommentar: DAX – Es reicht dann auch mal",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "CrowdStrike verdient massiv am Cloud-Boom von Microsoft und Amazon mit. Doch wie viel Kurspotenzial bietet die Aktie angesichts ihrer hohen Bewertung noch?"
-    },
-    {
-      "title": "Neue Eskalationsstufe: Nächster Zoll-Hammer? Trump nimmt China und Europa erneut ins Visier!",
-      "url": "https://www.wallstreet-online.de/nachricht/21741409-eskalationsstufe-naechster-zoll-hammer-trump-china-europa-visier",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Donald Trump bereitet offenbar die nächste Zoll-Offensive vor. China, die EU und zahlreiche weitere Länder geraten ins Visier der US-Regierung. Der weltweiten Wirtschaft droht damit eine neue Phase der Unsicherheit."
-    },
-    {
-      "title": "18 Jahre Silber: Endeavour Silver macht Pitarrilla rechenbar: Break-even unter 30 US-Dollar Silber! Analysten jubeln!",
-      "url": "https://www.wallstreet-online.de/nachricht/21740473-18-jahre-silber-endeavour-silver-pitarrilla-rechenbar-break-even-30-us-dollar-silber-analysten-jubeln",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Während der Silberpreis korrigiert, legt Endeavour Silver für Pitarrilla eine Machbarkeitsstudie mit 736 Mio. US-Dollar Kapitalwert vor. Ein Break-even deutlich unter derzeitigem Silberpreis schafft Puffer."
     }
   ],
   "feedErrors": [
