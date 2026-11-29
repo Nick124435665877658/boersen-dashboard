@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-11-29T09:58:13.012993+00:00",
+  "fetchedAt": "2026-11-29T10:57:06.849274+00:00",
   "articles": [
+    {
+      "title": "Altersvorsorgedepot oder ETF-Sparplan? Die beste Antwort lautet ...",
+      "url": "https://www.deraktionaer.de/artikel/anlageschutz/altersvorsorgedepot-oder-etf-sparplan-die-beste-antwort-lautet--20454851.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "description": "   5,3 Millionen Menschen in Deutschland haben letztes Jahr regelmäßig über einen Wertpapiersparplan am Kapitalmarkt investiert. Mit dem Start des Altersvorsorgedepots 2027 dürften sich viele von ihnen fragen: Muss der bisherige ETF-Sparplan jetzt in das staatlich bezuschusste Depot umziehen?  "
+    },
     {
       "title": "7 Exklusivinterviews zu Drohnen-Geheimtipp, Nvidia-Hype und KI-Chancen",
       "url": "https://www.deraktionaer.de/artikel/aktien/hsr-20449501.html?feed=directrssfeed",
@@ -65,18 +72,18 @@
       "description": "   Nach Singulus haben sich zwei weitere Hot-Stock-Empfehlungen verdoppelt. Der Tamagotchi-Erfinder hebt mit einem Kampfpilot-Game ab und die schwedische Yubico ist ein Klassiker-Tool im Kampf gegen millionenfache KI-Agenten-Angriffe.  "
     },
     {
-      "title": "Top-10-Performer aus dem US-Tech-Sektor",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/top-10-performer-aus-dem-us-tech-sektor-20454763.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 28 Nov 2026 12:25:00 GMT",
-      "description": "   Welche Aktien gehörten zu den stärksten im Nasdaq-100? Überzeugende fundamentale Treiber sorgen für nachhaltige Aufwärtstrends und eine starke Performance bei den entsprechenden Aktien. Wer die Wahrscheinlichkeit für überdurchschnittliche Kursentwicklungen bei seinen Depotwerten erhöhen will, sollte auf echte Stärke setzen.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Edelmetall mit Ausrufezeichen: Silberpreis-Prognose: Diese Woche entscheidet über das Silber-Comeback",
+      "url": "https://www.wallstreet-online.de/nachricht/21763639-edelmetall-ausrufezeichen-silberpreis-prognose-woche-entscheidet-silber-comeback",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trendwende oder Strohfeuer? Der Silberpreis stürmte mit einem kräftigen Anstieg ins Wochenende. War das endlich das lang ersehnte Startsignal für das Comeback des Silbermarktes?"
     },
     {
       "title": "Intel, Tesla und Meta: Anschnallen! Ich erwarte starke Kursausschläge",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
-    },
-    {
-      "title": "Aktie nach brutalem Tag: Dell sprengt die Erwartungen und hebt die Prognose zum 3. Mal an",
-      "url": "https://www.wallstreet-online.de/nachricht/21743188-aktie-brutalem-tag-dell-sprengt-erwartungen-hebt-prognose-3",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Dell übertrifft im dritten Quartal alle Erwartungen und erhöht die Jahresziele zum dritten Mal. Nachbörslich legt die Aktie um 2 Prozent zu, nachdem sie im regulären Handel 12 Prozent verloren hatte."
     }
   ],
   "feedErrors": [
