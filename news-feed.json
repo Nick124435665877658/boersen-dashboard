@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T17:52:41.705761+00:00",
+  "fetchedAt": "2026-11-29T18:58:48.573379+00:00",
   "articles": [
     {
       "title": "Schwankt die Börse, gewinnt diese Aktie",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sun, 29 Nov 2026 09:15:00 GMT",
       "description": "   Freier Fall in den ersten Handelstagen. DER AKTIONÄR hatte gewarnt. Und nun?  "
+    },
+    {
+      "title": "ETF-Wissen: Indexänderung im ETF: Was Anleger jetzt nicht übersehen sollten!",
+      "url": "https://www.wallstreet-online.de/nachricht/21757939-etf-wissen-indexaenderung-etf-anleger-uebersehen-sollten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ihr ETF kann plötzlich einen anderen Index abbilden – ohne dass Sie etwas tun. Was Indexänderungen für Rendite, Risiko und Kosten bedeuten und woran Sie sie rechtzeitig erkennen."
     },
     {
       "title": "Prognose für 2027: US-Börsen vor Comeback? Diese Branchen könnten jetzt durchstarten!",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Nach seiner Rückkehr bat Jensen Huang die Mitarbeiter von Nvidia um Verzeihung. Einen Nachfolgeplan lehnt er aber weiterhin ab. Er erklärte, dass er eine Therapie mache. Die Nvidia-Aktie verliert nachbörslich weiter."
-    },
-    {
-      "title": "Deutsche Wirtschaft: Wachstum im dritten Quartal nur bei 0,1 Prozent",
-      "url": "https://www.wallstreet-online.de/nachricht/21744838-deutsche-wirtschaft-wachstum-dritten-quartal-0-1-prozent",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Das Statistische Bundesamt senkt seine Prognose für das deutsche Wirtschaftswachstum auf 0,1 Prozent im dritten Quartal 2026."
     }
   ],
   "feedErrors": [
