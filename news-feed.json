@@ -1,12 +1,19 @@
 {
-  "fetchedAt": "2026-11-29T15:53:13.553405+00:00",
+  "fetchedAt": "2026-11-29T16:55:25.812156+00:00",
   "articles": [
     {
       "title": "Schwankt die Börse, gewinnt diese Aktie",
       "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/schwankt-die-boerse-gewinnt-diese-aktie-20455021.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sun, 29 Nov 2026 15:41:00 GMT",
+      "publishedAt": "Sun, 29 Nov 2026 16:38:00 GMT",
       "description": "   Nach starken Börsenjahren wurde es in den letzten Wochen wieder rauer an den Kapitalmärkten. Viele Herausforderungen und Probleme begleiten uns schon länger, einige andere sind noch relativ neu. Eine kleine, elitäre Gruppe an speziellen Finanzdienstleistern verdient besonders gut, wenn es an den Börsen turbulent zugeht.  "
+    },
+    {
+      "title": "Saudi-Arabien: Minus 3,8 Prozent – was jetzt für KI und Gold?",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/saudi-arabien-bip-minus-38-prozent-wackelt-jetzt-das-ki-geld-20455022.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 29 Nov 2026 16:32:00 GMT",
+      "description": "   Saudi-Arabien dreht den Geldhahn für Vision 2030 nicht zu, aber deutlich enger. Statt „Ausgaben um jeden Preis“ gelte jetzt „Ausgaben zum richtigen Preis“, sagte Wirtschaftsminister Faisal Alibrahim am Freitag dem Sender CNBC. Für Anleger zählt das, denn das Königreich steckt Milliarden in eigene KI-Rechenzentren.  "
     },
     {
       "title": "DER AKTIONÄR Wochenradar: 30. November bis 6. Dezember 2026",
@@ -65,11 +72,18 @@
       "description": "   Freier Fall in den ersten Handelstagen. DER AKTIONÄR hatte gewarnt. Und nun?  "
     },
     {
-      "title": "Megatrend Folger: Apple auf Rekordhoch – 903 Milliarden Dollar für einen entscheidenden Vorteil",
-      "url": "https://www.deraktionaer.de/artikel/aktien/megatrend-folger-apple-auf-rekordhoch-903-milliarden-dollar-fuer-einen-entscheidenden-vorteil-20454127.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sun, 29 Nov 2026 07:22:00 GMT",
-      "description": "   Während die Diskussionen über eine mögliche KI-Blase und milliardenschwere Investitionen die Technologiebörse in Atem halten, nähert sich Apple der Marke von 360 Dollar und damit einem neuen Rekordniveau. Dabei beruht ein wesentlicher Teil der langfristigen Erfolgsgeschichte des iPhone-Konzerns auf einer Strategie, die mit künstlicher Intelligen"
+      "title": "Prognose für 2027: US-Börsen vor Comeback? Diese Branchen könnten jetzt durchstarten!",
+      "url": "https://www.wallstreet-online.de/nachricht/21758842-prognose-2027-us-boersen-comeback-branchen-durchstarten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Bank of America traut dem S&P 500 2027 weitere Gewinne zu. Doch die Strategen warnen vor Risiken und setzen auf überraschende Branchenfavoriten."
+    },
+    {
+      "title": "Sind das die drei besten Aktien für 2027?",
+      "url": "https://www.wallstreet-online.de/nachricht/21761443-besten-aktien-2027",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Wir schauen uns die drei Unternehmen an, vergleichen die aktuellen Kurse mit den Kurszielen der Analysten und besprechen die entscheidenden Unterstützungen und Widerstände im Chart."
     },
     {
       "title": "Der neue Online Broker - Smartbroker",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Das Statistische Bundesamt senkt seine Prognose für das deutsche Wirtschaftswachstum auf 0,1 Prozent im dritten Quartal 2026."
-    },
-    {
-      "title": "Kasse gemacht: Michael Burry reduziert Short-Optionen im Halbleiter-Sektor",
-      "url": "https://www.wallstreet-online.de/nachricht/21742240-kasse-gemacht-michael-burry-reduziert-short-optionen-halbleiter-sektor",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ordentlich Kasse gemacht: Am Freitag verkaufte Burry einen Großteil seiner Nvidia-Shorts."
-    },
-    {
-      "title": "Märkte am Morgen: Chip-Beben in Asien, Zollsorgen, PCE-Daten – DAX trotzt Tech-Beben vorbörslich",
-      "url": "https://www.wallstreet-online.de/nachricht/21744157-maerkte-morgen-chip-beben-asien-zollsorgen-pce-daten-dax-trotzt-tech-beben-vorboerslich",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nach dem kurzen Huang-Hoch drehen die Märkte: Asiens Chipwerte brechen ein, neue US-Zollpläne belasten, der DAX ringt um die 25.000er-Marke. Heute stehen deutsche BIP-Daten und die US-Inflation im Fokus."
     }
   ],
   "feedErrors": [
