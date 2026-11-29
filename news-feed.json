@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-11-29T13:05:39.211035+00:00",
+  "fetchedAt": "2026-11-29T14:12:02.017437+00:00",
   "articles": [
+    {
+      "title": "Es müssen nicht Anthropic, Apple, Nvidia oder Rheinmetall sein: Gute Chancen gibt es immer wieder – auch im Dezember!",
+      "url": "https://www.deraktionaer.de/artikel/aktien/es-muessen-nicht-immer-anthropic-apple-nvidia-oder-rheinmetall-sein-gute-chancen-gibt-es-immer-wieder-auch-im-dezember--20454982.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 29 Nov 2026 13:45:00 GMT",
+      "description": "   Der Schlussspurt 2026 steht vor der Tür. Mit diesem Angebot bietet sich interessierten Anlegern die Gelegenheit, bei potenziellen Top-Performern frühzeitig dabei zu sein und sich gleichzeitig geballtes Know-how, spannende Hintergründe und heiße Gerüchte zu diesen Unternehmen zu sichern.  "
+    },
     {
       "title": "Silber: Startschuss für die Megarally?",
       "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/silber-startschuss-fuer-die-megarally-20454953.html?feed=directrssfeed",
@@ -65,18 +72,25 @@
       "description": "   Volle Auftragsbücher, boomender Luftverkehr: Ein spezialisierter Zulieferer profitiert vom Modernisierungsschub der Branche. Jetzt heißt es, das auch in Gewinne für die Aktionäre umzumünzen. Vielversprechende Zukunftsfelder liefern zusätzliche Wachstumsfantasie.  "
     },
     {
-      "title": "Alphabet-Aktie: Anthropic sagt 121 Milliarden zu – was jetzt?",
-      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/alphabet-aktie-anthropic-sagt-121-milliarden-zu-was-jetzt-20454818.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 28 Nov 2026 16:55:00 GMT",
-      "description": "   Alphabet ist beim Börsengang von Anthropic doppelt dabei: als Großaktionär mit 13,7 Prozent und als Lieferant. Die Kundenrolle wiegt schwerer. Anthropic hat zugesagt, bis Juli 2033 mindestens 121,3 Milliarden Dollar für Google Cloud und Googles eigene Chips auszugeben.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Wann findet ein Crash statt?",
+      "url": "https://www.wallstreet-online.de/video/21763841-crash-statt",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "www.christophgeyer.de/aktion\n\n\n  www.Boerse-duesseldorf.de/charity-kalender/"
+    },
+    {
+      "title": "DAX-Verlierer: DAX-Verlierer im November: Diese fünf Aktien geraten massiv unter Druck",
+      "url": "https://www.wallstreet-online.de/nachricht/21746560-dax-verlierer-dax-verlierer-november-aktien-geraten-massiv-druck",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Zweistellige Kursverluste und eine schwache Performance prägen im November die Entwicklung einiger DAX-Schwergewichte. Besonders hart trifft es Rheinmetall, aber auch Infineon und SAP stehen unter starkem Verkaufsdruck."
     },
     {
       "title": "Up to the moon: Wochenrückblick KW 48-2026! Wall Street springt an!",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Nach dem kurzen Huang-Hoch drehen die Märkte: Asiens Chipwerte brechen ein, neue US-Zollpläne belasten, der DAX ringt um die 25.000er-Marke. Heute stehen deutsche BIP-Daten und die US-Inflation im Fokus."
-    },
-    {
-      "title": "KI-Aktie im Rückwärtsgang: Marktbeben hin oder her: Analysten setzen auf Anthropic",
-      "url": "https://www.wallstreet-online.de/nachricht/21741475-ki-aktie-rueckwaertsgang-marktbeben-her-analysten-anthropic",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nach dem holprigen Börsendebüt verliert die Anthropic-Aktie an Boden. Doch Wedbush sieht langfristig enormes Potenzial und nennt ein ambitioniertes Kursziel."
-    },
-    {
-      "title": "Keine Spur von Höhenangst: CrowdStrike ist Analysten noch nicht teuer genug",
-      "url": "https://www.wallstreet-online.de/nachricht/21741574-spur-hoehenangst-crowdstrike-analysten-teuer",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "CrowdStrike verdient massiv am Cloud-Boom von Microsoft und Amazon mit. Doch wie viel Kurspotenzial bietet die Aktie angesichts ihrer hohen Bewertung noch?"
     }
   ],
   "feedErrors": [
