@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T20:27:41.556250+00:00",
+  "fetchedAt": "2026-11-30T21:34:39.856376+00:00",
   "articles": [
     {
       "title": "Fusionieren SpaceX und Tesla? Beide Aktien klar im Plus",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 30 Nov 2026 16:58:54 GMT",
       "description": "   Nvidia feiert Jubiläum. Am heutigen Montag vor 25 Jahren stieg die Aktie des Chipunternehmens in den S&P 500 auf und ersetzte dort Enron. Wer damals 1.000 Euro in Nvidia investiert hat, besitzt nun 360.000 Euro. Die Chancen auf ein beachtliches Comeback der Aktie stehen besser, als die Bären glauben.  "
+    },
+    {
+      "title": "Edelmetall-Prognose 2027: Gold fällt, Silber bricht ein – diese zwei Metalle trotzen dem Crash",
+      "url": "https://www.wallstreet-online.de/nachricht/21769283-edelmetall-prognose-2027-gold-faellt-silber-bricht-metalle-trotzen-crash",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gold minus 35 Prozent, Silber rund minus 64 Prozent – und doch legten zwei Metalle 2026 kräftig zu. Heraeus nennt die Preisspannen für 2027, verrät, welche Metalle unter Druck stehen und wo die größten Risiken lauern."
     },
     {
       "title": "Neue Wette auf Musks Imperium: Tesla: CLSA setzt auf SpaceX-Fusion – So hoch könnte es gehen",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Nach dem jüngsten Kursrutsch empfehlen die Analysten von Berenerg Bayer zum Kauf. Die Glyphosat-Klagen gelten als weitgehend erledigt, die Pharmasparte überzeugt, und die Aktie bietet Schutz vor einer müden KI-Rallye."
-    },
-    {
-      "title": "KI-Offensive im Weltraum: SpaceX: Musk darf eine Million Satelliten starten – Was macht die Aktie?",
-      "url": "https://www.wallstreet-online.de/nachricht/21750472-ki-offensive-weltraum-spacex-musk-million-satelliten-starten-aktie",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "SpaceX erhält grünes Licht für eine Million Satelliten. Amazon und Astronomen protestierten vergeblich. Musk will KI-Rechenzentren ins All bringen. Ein Forscher warnt vor Folgen, die weit über das Vorhaben hinausreichen."
     }
   ],
   "feedErrors": [
