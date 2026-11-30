@@ -1,12 +1,26 @@
 {
-  "fetchedAt": "2026-11-30T19:46:01.190868+00:00",
+  "fetchedAt": "2026-11-30T20:27:41.556250+00:00",
   "articles": [
+    {
+      "title": "Fusionieren SpaceX und Tesla? Beide Aktien klar im Plus",
+      "url": "https://www.deraktionaer.de/artikel/aktien/fusionieren-spacex-und-tesla-beide-aktien-klar-im-plus-20456499.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 30 Nov 2026 20:13:00 GMT",
+      "description": "    Ein Bericht des „Wall Street Journal“ über eine mögliche Fusion der Unternehmen von Elon Musk hat am Montag beiden Aktien Auftrieb gegeben. In einem weiterhin freundlichen Technologieumfeld legen die Tesla-Anteile um 3,2 Prozent zu und erreichten im Tagesverlauf mit 417 US-Dollar den höchsten Stand seit Anfang Juli.  "
+    },
     {
       "title": "Gold: Die Uhr tickt gnadenlos",
       "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/gold-die-uhr-tickt-gnadenlos-20455974.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 30 Nov 2026 19:32:00 GMT",
       "description": "   Gold und Silber stehen unter Druck, die Minenaktien wurden zuletzt kräftig durchgeschüttelt. Doch gerade wenn die Stimmung am Boden ist, entstehen oft die besten Chancen. Vergangene Woche haben die Minen ein erstes deutliches Lebenszeichen gesendet und wir sind überzeugt: Dieser Rebound kann weitergehen.  "
+    },
+    {
+      "title": "Heißer Dezember: Diese Aktien sollte man jetzt auf dem Zettel haben",
+      "url": "https://www.deraktionaer.de/artikel/aktien/anleger-aufgepasst-black-friday-verpasst-heute-gibts-noch-eine-zweite-chance-20455705.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 30 Nov 2026 19:22:00 GMT",
+      "description": "   Es ist kein Geheimnis: Die jüngste Verunsicherung an den Finanzmärkten hat zum Teil deutliche Verwerfungen verursacht. Ist der jüngste Rücksetzer der Ausgangspunkt für den nächsten Bullenmarkt – oder sehen wir nur eine kurze Gegenreaktion in einem intakten Abwärtstrend?  "
     },
     {
       "title": "Dow Jones und Nasdaq im Plus: Anthropic legt zweistellig zu, SpaceX und Tesla ebenfalls stark",
@@ -44,13 +58,6 @@
       "description": "    Nach der jüngsten Erholung hielten sich Anleger am deutschen Aktienmarkt wieder zurück. Der DAX gab am Montag seine anfänglichen Gewinne ab und beendete den Handel 0,27 Prozent tiefer bei 25.373,68 Punkten. Für November steht damit ein Minus von etwa 1,7 Prozent.  "
     },
     {
-      "title": "Heißer Dezember: Diese Aktien sollte man jetzt auf dem Zettel haben",
-      "url": "https://www.deraktionaer.de/artikel/aktien/anleger-aufgepasst-black-friday-verpasst-heute-gibts-noch-eine-zweite-chance-20455705.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 30 Nov 2026 17:22:00 GMT",
-      "description": "   Es ist kein Geheimnis: Die jüngste Verunsicherung an den Finanzmärkten hat zum Teil deutliche Verwerfungen verursacht. Ist der jüngste Rücksetzer der Ausgangspunkt für den nächsten Bullenmarkt – oder sehen wir nur eine kurze Gegenreaktion in einem intakten Abwärtstrend?  "
-    },
-    {
       "title": "Starke Aktien, starke Optionsscheine: Doppelt auf Megatrend-Gewinner setzen",
       "url": "https://www.deraktionaer.de/artikel/aktien/starke-aktien-starke-optionsscheine-doppelt-auf-megatrend-gewinner-setzen-20456157.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
@@ -65,11 +72,11 @@
       "description": "   Nvidia feiert Jubiläum. Am heutigen Montag vor 25 Jahren stieg die Aktie des Chipunternehmens in den S&P 500 auf und ersetzte dort Enron. Wer damals 1.000 Euro in Nvidia investiert hat, besitzt nun 360.000 Euro. Die Chancen auf ein beachtliches Comeback der Aktie stehen besser, als die Bären glauben.  "
     },
     {
-      "title": "Wall-Street-Profis greifen zu: 50 Aktien im Fokus",
-      "url": "https://www.deraktionaer.de/artikel/aktien/wall-street-profis-greifen-zu-50-aktien-im-fokus-20456334.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 30 Nov 2026 16:45:00 GMT",
-      "description": "   An der Wall Street fließt Kapital längst nicht nur in die großen Namen der Technologiebranche. Wo neue Rechenzentren entstehen, wächst auch der Bedarf an leistungsfähiger Technik, schnellen Netzwerken und Energie. Genau hier beginnt für Anleger die Suche nach den Gewinnern der zweiten KI-Phase: Unternehmen, die im Hintergrund die Voraussetzungen"
+      "title": "Neue Wette auf Musks Imperium: Tesla: CLSA setzt auf SpaceX-Fusion – So hoch könnte es gehen",
+      "url": "https://www.wallstreet-online.de/nachricht/21768365-wette-musks-imperium-tesla-clsa-spacex-fusion",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Eine mögliche Fusion von Tesla und SpaceX elektrisiert CLSA: Die Analysten erhöhen ihr Kursziel deutlich und kalkulieren mit einer hohen Prämie für Aktionäre. Doch für Musks Megadeal braucht es mehr als seine Zustimmung."
     },
     {
       "title": "Nvidia als Machtfaktor: USA verschärfen Chip-Krieg – diese KI-Konzerne geraten jetzt unter Druck",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "SpaceX erhält grünes Licht für eine Million Satelliten. Amazon und Astronomen protestierten vergeblich. Musk will KI-Rechenzentren ins All bringen. Ein Forscher warnt vor Folgen, die weit über das Vorhaben hinausreichen."
-    },
-    {
-      "title": "Verschnaufpause: Bitcoin atmet auf – bringt Thanksgiving die ersehnte Wende?",
-      "url": "https://www.wallstreet-online.de/nachricht/21750457-verschnaufpause-bitcoin-atmet-bringt-thanksgiving-ersehnte-wende",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Bitcoin steigt wieder über 60.000 US-Dollar. Die feiertagsbedingte Handelspause an der Wall Street könnte dem Kryptomarkt zugutekommen."
     }
   ],
   "feedErrors": [
