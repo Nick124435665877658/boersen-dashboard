@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-11-30T11:42:11.737884+00:00",
+  "fetchedAt": "2026-11-30T12:38:07.714163+00:00",
   "articles": [
+    {
+      "title": "Siemens Energy zieht weiter an: Aktie liefert sich Zweikampf mit Infineon um DAX-Spitze",
+      "url": "https://www.deraktionaer.de/artikel/aktien/siemens-energy-zieht-weiter-an-aktie-liefert-sich-zweikampf-mit-infineon-um-dax-spitze-20455922.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 30 Nov 2026 11:51:00 GMT",
+      "description": "   Die Aktie von Siemens Energy kann auch zur neuen Woche ihre Aufholjagd fortsetzen. Gegen Mittag notiert sie 3,0 Prozent höher. Sie liefert sich damit mit Infineon einen Zweikampf um die Krone des stärksten DAX-Wertes des Tages. Infineon gewinnt derzeit 2,9 Prozent.  "
+    },
     {
       "title": "MTU Aero Engines verspricht mehr Dividende – Aktie fällt trotzdem",
       "url": "https://www.deraktionaer.de/artikel/aktien/mtu-aero-engines-verspricht-mehr-dividende-aktie-faellt-trotzdem-20455864.html?feed=directrssfeed",
@@ -65,18 +72,25 @@
       "description": "   Die Aktien der beiden deutschen Sportartikelkonzerne Adidas und Puma stehen zum Start in die neue Woche erneut unter Druck. Nachdem bereits in der vergangenen Woche Abstufungen durch die US-Investmentbank JPMorgan für schlechte Stimmung gesorgt haben, folgt zum Wochenstart ein weiterer Dämpfer.  "
     },
     {
-      "title": "Plötzlich schwärmt Trump von Indien: 180-Grad-Wende bei Modi",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/ploetzlich-schwaermt-trump-von-indien-180-grad-wende-bei-modi-20455419.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 30 Nov 2026 08:20:00 GMT",
-      "description": "   US-Präsident Donald Trump hat überraschend seinen Kurs gegenüber Indien geändert. Nachdem er die indische Wirtschaft im vergangenen Jahr noch als „tot“ bezeichnet hatte, lobt er nun Premierminister Narendra Modi und die wirtschaftliche Entwicklung des Landes.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Prognose für 2027: Wall Street vor der Wende? Diese Branchen könnten profitieren!",
+      "url": "https://www.wallstreet-online.de/nachricht/21768128-prognose-2027-wall-street-wende-branchen-profitieren",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Bank of America traut dem S&P 500 2027 weitere Gewinne zu. Doch die Strategen warnen vor Risiken und setzen auf überraschende Branchenfavoriten."
+    },
+    {
+      "title": "Alternative für Word & Co.: Konkurrenz für Microsoft: Amazon startet überraschende KI-Offensive",
+      "url": "https://www.wallstreet-online.de/nachricht/21767840-alternative-word-co-konkurrenz-microsoft-amazon-ueberraschende-ki-offensive",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Amazon entwickelt KI-Alternativen zu Word, Excel und PowerPoint. Zudem baut AWS seine Partnerschaft mit Endava aus, um Unternehmen stärker zu automatisieren."
     },
     {
       "title": "United Fidelity kollabiert: Größte US-Bankenpleite seit 2024 – Geht die US-Regionalbankenkrise wieder los?",
@@ -189,13 +203,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Ihr ETF kann plötzlich einen anderen Index abbilden – ohne dass Sie etwas tun. Was Indexänderungen für Rendite, Risiko und Kosten bedeuten und woran Sie sie rechtzeitig erkennen."
-    },
-    {
-      "title": "Prognose für 2027: US-Börsen vor Comeback? Diese Branchen könnten jetzt durchstarten!",
-      "url": "https://www.wallstreet-online.de/nachricht/21758842-prognose-2027-us-boersen-comeback-branchen-durchstarten",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Bank of America traut dem S&P 500 2027 weitere Gewinne zu. Doch die Strategen warnen vor Risiken und setzen auf überraschende Branchenfavoriten."
     },
     {
       "title": "Sind das die drei besten Aktien für 2027?",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die US-Verbraucher haben im Oktober real kaum mehr ausgegeben, die Teuerung belastet die Haushaltskassen. Gleichzeitig wächst die Wirtschaft kräftig, eine Zinserhöhung im Dezember rückt näher."
-    },
-    {
-      "title": "Neue US-Zölle gegen 14 Länder: Kommt Europa diesmal mit einem blauen Auge davon?",
-      "url": "https://www.wallstreet-online.de/nachricht/21747361-us-zoelle-14-laender-europa-diesmal-blauen-auge-davon",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Zwischenwahlen sind verloren, doch Trump legt nach: Neue Zölle gegen 14 Handelspartner, China trifft es am härtesten. Europa könnte trotzdem glimpflich davonkommen. Wäre da nicht ein Datum im Januar."
     }
   ],
   "feedErrors": [
