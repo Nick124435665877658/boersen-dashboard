@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T02:44:49.379435+00:00",
+  "fetchedAt": "2026-11-30T03:47:12.149702+00:00",
   "articles": [
     {
       "title": "Schwankt die Börse, gewinnt diese Aktie",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sun, 29 Nov 2026 09:15:00 GMT",
       "description": "   Freier Fall in den ersten Handelstagen. DER AKTIONÄR hatte gewarnt. Und nun?  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Analysten-Augen auf: Standard Life und MTU Aero Engines sowie Konjunkturdaten",
+      "url": "https://www.wallstreet-online.de/nachricht/21745369-wichtigsten-termine-analysten-augen-auf-standard-life-mtu-aero-engines-konjunkturdaten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Besser als Nvidia & Co: Darum könnte dieser kaum bekannte KI-Profiteur jetzt so richtig abräumen!",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "easyJet hat deutlich weniger verdient, während die Kosten gestiegen sind. Doch das Urlaubsgeschäft ist kräftig gewachsen und die geplante Übernahme rückt näher."
-    },
-    {
-      "title": "Comeback mit Zündstoff: Sex, Chips und Therapie: Nvidia-Chef Huang lehnt ausgerechnet diesen Plan ab",
-      "url": "https://www.wallstreet-online.de/nachricht/21744832-comeback-zuendstoff-sex-chips-therapie-nvidia-chef-huang-lehnt-ausgerechnet-plan",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nach seiner Rückkehr bat Jensen Huang die Mitarbeiter von Nvidia um Verzeihung. Einen Nachfolgeplan lehnt er aber weiterhin ab. Er erklärte, dass er eine Therapie mache. Die Nvidia-Aktie verliert nachbörslich weiter."
     }
   ],
   "feedErrors": [
