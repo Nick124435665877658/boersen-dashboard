@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T03:47:12.149702+00:00",
+  "fetchedAt": "2026-11-30T05:21:49.653222+00:00",
   "articles": [
     {
       "title": "Schwankt die Börse, gewinnt diese Aktie",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sun, 29 Nov 2026 09:15:00 GMT",
       "description": "   Freier Fall in den ersten Handelstagen. DER AKTIONÄR hatte gewarnt. Und nun?  "
+    },
+    {
+      "title": "3 Kandidaten fürs Depot: Citi hat drei neue Top-Favoriten im Software-Sektor – diese Aktien sind ein Kauf",
+      "url": "https://www.wallstreet-online.de/nachricht/21758011-3-kandidaten-fuers-depot-citi-top-favoriten-software-sektor-aktien-kauf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die US-Großbank Citi hat ihre Favoritenliste für Software-Aktien überarbeitet. Bei drei Unternehmen sehen die Analysten besonders viel Potenzial – auch dank künstlicher Intelligenz."
     },
     {
       "title": "Ihre wichtigsten Termine: Analysten-Augen auf: Standard Life und MTU Aero Engines sowie Konjunkturdaten",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Aktie des Edge-AI-Spezialisten Ambarella erlebte am Dienstag einen rabenschwarzen Tag. Der Kurs brach um mehr als die Hälfte ein – aus guten Gründen!"
-    },
-    {
-      "title": "Übernahme in Sicht: easyJet unter Druck: So trifft die Nahost-Krise die Airline",
-      "url": "https://www.wallstreet-online.de/nachricht/21745168-uebernahme-sicht-easyjet-druck-trifft-nahost-krise-airline",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "easyJet hat deutlich weniger verdient, während die Kosten gestiegen sind. Doch das Urlaubsgeschäft ist kräftig gewachsen und die geplante Übernahme rückt näher."
     }
   ],
   "feedErrors": [
