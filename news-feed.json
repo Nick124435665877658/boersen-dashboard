@@ -1,11 +1,32 @@
 {
-  "fetchedAt": "2026-11-30T18:37:47.469279+00:00",
+  "fetchedAt": "2026-11-30T19:46:01.190868+00:00",
   "articles": [
+    {
+      "title": "Gold: Die Uhr tickt gnadenlos",
+      "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/gold-die-uhr-tickt-gnadenlos-20455974.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 30 Nov 2026 19:32:00 GMT",
+      "description": "   Gold und Silber stehen unter Druck, die Minenaktien wurden zuletzt kräftig durchgeschüttelt. Doch gerade wenn die Stimmung am Boden ist, entstehen oft die besten Chancen. Vergangene Woche haben die Minen ein erstes deutliches Lebenszeichen gesendet und wir sind überzeugt: Dieser Rebound kann weitergehen.  "
+    },
+    {
+      "title": "Dow Jones und Nasdaq im Plus: Anthropic legt zweistellig zu, SpaceX und Tesla ebenfalls stark",
+      "url": "https://www.deraktionaer.de/artikel/aktien/dow-jones-und-nasdaq-im-plus-anthropic-legt-zweistellig-zu-spacex-und-tesla-ebenfalls-stark-20456482.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 30 Nov 2026 19:18:00 GMT",
+      "description": "    Zum Monatsende kehrten Anleger an die US-Börsen zurück, besonders in Technologiewerte. Der Nasdaq 100 gewann am Montag 1,4 Prozent und schloss bei 27.087 Punkten. Für November bleibt dennoch ein Minus von knapp fünf Prozent. Der S&P 500 rückte um 0,7 Prozent auf 7.  "
+    },
+    {
+      "title": "BioNTech-Aktie zieht kräftig an: Das ist der Grund",
+      "url": "https://www.deraktionaer.de/artikel/pharma-biotech/biontech-aktie-zieht-kraeftig-an-das-ist-der-grund-20455975.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 30 Nov 2026 19:04:00 GMT",
+      "description": "   Mit einem Plus von gut sieben Prozent setzt die Aktie von BioNTech ihre Erholung von den November-Tiefs zum Start in die neue Handelswoche fort. Die Mainzer haben mit Hesham A. Abdullah einen neuen CMO gefunden, der ab März den Posten übernehmen wird.  "
+    },
     {
       "title": "Bill Ackman: \"Die Jahresend-Rally kommt\"",
       "url": "https://www.deraktionaer.de/artikel/aktien/bill-ackman-die-jahresend-rally-kommt-20456447.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 30 Nov 2026 17:55:00 GMT",
+      "publishedAt": "Mon, 30 Nov 2026 18:08:00 GMT",
       "description": "    Bill Ackman rechnet zum Jahresende mit steigenden Aktienkursen. Der Gründer des Hedgefonds Pershing Square erwartet, dass Hedgefonds nach dem Zinsentscheid der US-Notenbank im Dezember wieder stärker in den Markt einsteigen. Viele hätten ihre Aktienbestände zuletzt reduziert und ihre Verschuldung deutlich zurückgefahren – dadurch hätten sie nun"
     },
     {
@@ -51,28 +72,35 @@
       "description": "   An der Wall Street fließt Kapital längst nicht nur in die großen Namen der Technologiebranche. Wo neue Rechenzentren entstehen, wächst auch der Bedarf an leistungsfähiger Technik, schnellen Netzwerken und Energie. Genau hier beginnt für Anleger die Suche nach den Gewinnern der zweiten KI-Phase: Unternehmen, die im Hintergrund die Voraussetzungen"
     },
     {
-      "title": "Irre Kurve: 1.000-%-Explosion für Nvidia, Anthropic, CrowdStrike und SentinelOne",
-      "url": "https://www.deraktionaer.de/artikel/aktien/irre-kurve-1000-explosion-fuer-nvidia-anthropic-crowdstrike-und-sentinelone-20456297.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 30 Nov 2026 16:07:01 GMT",
-      "description": "   Exponentielles Wachstum bei zwei extrem relevanten Themen: Die KI knackt Hunderte Jahre alte Mathe-Probleme. Und gleichzeitig steigt die Zahl der KI-Attacken so steil wie nie. Diese Depot-2030-Titel profitieren direkt!  "
+      "title": "Nvidia als Machtfaktor: USA verschärfen Chip-Krieg – diese KI-Konzerne geraten jetzt unter Druck",
+      "url": "https://www.wallstreet-online.de/nachricht/21769220-nvidia-machtfaktor-usa-verschaerfen-chip-krieg-ki-konzerne-geraten-druck",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die USA erschweren Chinas Zugang zu Nvidia-Chips. Das könnte ausgerechnet jene KI-Unternehmen treffen, die zuletzt zu amerikanischen Rivalen aufschlossen."
     },
     {
-      "title": "Anthropic: Das klingt nicht gut...",
-      "url": "https://www.deraktionaer.de/artikel/aktien/anthropic-das-klingt-gar-nicht-gut-20456266.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 30 Nov 2026 16:06:00 GMT",
-      "description": "    Anthropic verschiebt den Start des Vortrainings für ein neues KI-Modell. Statt im November soll es frühestens im Januar beginnen – mindestens sechs Wochen später als zunächst geplant. Die zusätzliche Zeit soll in bessere Schutzmaßnahmen fließen.  "
+      "title": "Bull Run: Bill Ackman: Deswegen kommt die Jahresend-Rallye!",
+      "url": "https://www.wallstreet-online.de/nachricht/21769889-bull-run-bill-ackman-jahresend-rallye",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Bill Ackman erwartet einen Aufwärtstrend an den Aktienmärkten bis zum Jahresende. Hier die Gründe."
     },
     {
-      "title": "Megatrend Folger:  Alphabet – diese Black-Friday-Zahl zeigt das nächste KI-Potenzial",
-      "url": "https://www.deraktionaer.de/artikel/aktien/megatrend-folger-amazon-und-alphabet-diese-black-friday-zahl-zeigt-das-naechste-ki-potenzial-20455448.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 30 Nov 2026 16:05:00 GMT",
-      "description": "   13,1 Milliarden Dollar Umsatz an einem einzigen Tag: Der Black Friday hat in den USA einen neuen Online-Rekord aufgestellt. Doch die eigentlich spannende Zahl liefert Adobe Analytics an anderer Stelle. Verbraucher, die über KI-Assistenten auf die Seiten von Onlinehändlern gelangten, wiesen eine um 68 Prozent höhere Kaufabschlussrate auf als Besu"
+      "title": "Der neue Online Broker - Smartbroker",
+      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
-      "title": "Antizyklisch investieren: Darum könnte Novo Nordisk 2027 vor einem Comeback stehen!",
+      "title": "Chinas Rohstoffmonopol wackelt: Seltene Erden: Thailand setzt China unter Druck–diese Aktien könnten profitieren",
+      "url": "https://www.wallstreet-online.de/nachricht/21769418-chinas-rohstoffmonopol-wackelt-seltene-erden-thailand-china-druck-diese-aktien-profitieren",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Thailand will Chemikalienexporte für den Abbau Seltener Erden in Myanmar stoppen. Das könnte Chinas Rohstoffversorgung erschweren und westlichen Bergbauunternehmen neue Chancen eröffnen."
+    },
+    {
+      "title": "Antizyklisch investieren: Darum könnte Novo Nordisk schon 2027 vor einem Comeback stehen!",
       "url": "https://www.wallstreet-online.de/nachricht/21767336-antizyklisch-investieren-novo-nordisk-2027-comeback-stehen",
       "publisher": "wallstreet:online",
       "publishedAt": "",
@@ -133,13 +161,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der Russell 2000 hängt die Nasdaq deutlich ab. Fondsprofi Volker Schilling erklärt im exklusiven Gespräch mit wallstreetONLINE, welche zwei schuldenfreien US-Nebenwerte er spannend findet und welcher ETF-Ansatz passt."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Russland mit Kraftstoffmangel: Ölpreise brechen ein: Warum Japan jetzt seine Reserven massiv ausbaut",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Bitcoin steigt wieder über 60.000 US-Dollar. Die feiertagsbedingte Handelspause an der Wall Street könnte dem Kryptomarkt zugutekommen."
-    },
-    {
-      "title": "Märkte am Morgen: DAX vor Erholung: Chip-Plus in Asien, Ölpreis steigt – Wall Street pausiert",
-      "url": "https://www.wallstreet-online.de/nachricht/21749734-maerkte-morgen-dax-erholung-chip-plus-asien-oelpreis-wall-street-pausiert",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der DAX dürfte nach dem Rutsch unter 25.000 Punkte laut IG rund 2 Prozent erholt starten, die Wall Street ruht an Thanksgiving. Zölle, Inflation und Ölpreis bremsen, Rheinmetall steht vor dem Kapitalmarkttag."
-    },
-    {
-      "title": "Vermögen von Geburt an: Musk verdoppelt SpaceX-Aktiengeschenk für US-Kinder",
-      "url": "https://www.wallstreet-online.de/nachricht/21749893-geburt-an-musk-verdoppelt-spacex-aktiengeschenk-us-kinder",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "SpaceX will Millionen amerikanischen Kindern eigene Aktien schenken. Elon Musk verdoppelt das Geschenk aus seinem Privatvermögen."
-    },
-    {
-      "title": "Thanksgiving: Wall Street bleibt heute geschlossen – wo Anleger trotzdem handeln können",
-      "url": "https://www.wallstreet-online.de/nachricht/21747064-thanksgiving-wall-street-bleibt-geschlossen-anleger-handeln",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Anlässlich des Feiertags Thanksgiving sind die US-Börsen am heutigen Donnerstag geschlossen. Wer Positionen anpassen möchte, hat jedoch Alternativen. Diese Börsen sind heute geöffnet."
     }
   ],
   "feedErrors": [
