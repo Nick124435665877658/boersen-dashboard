@@ -1,6 +1,34 @@
 {
-  "fetchedAt": "2026-12-01T18:03:10.091087+00:00",
+  "fetchedAt": "2026-12-01T20:05:22.335025+00:00",
   "articles": [
+    {
+      "title": "OpenAI: Diese Aussage lässt aufhorchen",
+      "url": "https://www.deraktionaer.de/artikel/aktien/chatgpt-diese-aussage-laesst-aufrochen-20457793.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 01 Dec 2026 19:47:00 GMT",
+      "description": "    OpenAI rechnet im kommenden Jahr offenbar mit einem deutlichen Umsatzanstieg. Das Technologieportal „The Information“ berichtet unter Berufung auf informierte Kreise, der ChatGPT-Entwickler strebe für 2027 Erlöse von 105 Milliarden US-Dollar an – umgerechnet knapp 97 Milliarden Euro.  "
+    },
+    {
+      "title": "Rheinmetall: Gute Nachricht, Aktie fällt trotzdem – das ist jetzt wichtig",
+      "url": "https://www.deraktionaer.de/artikel/aktien/rheinmetall-gute-nachricht-aktie-faellt-trotzdem-das-ist-jetzt-wichtig-20457118.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 01 Dec 2026 19:13:00 GMT",
+      "description": "   Nachdem sich die Aktie von Rheinmetall in der vergangenen Woche recht stark gezeigt hatte, muss sie in der laufenden Woche wieder Federn lassen. Bereits am Montag gehörte Rheinmetall mit einem Minus von gut zwei Prozent zu den schwächsten Werten des Tages im DAX.  "
+    },
+    {
+      "title": "US-Börsen überwiegend freundlich, Nvidia legt deutlich zu, Bloom Energy schießt nach oben",
+      "url": "https://www.deraktionaer.de/artikel/aktien/us-boersen-starten-freundlich-nvidia-legt-deutlich-zu-bloom-energy-schiesst-nach-oben-20457645.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 01 Dec 2026 18:16:00 GMT",
+      "description": "    Die Erholung der US-Technologieaktien setzte sich zum Start in den Dezember fort, allerdings mit weniger Schwung. Die Ausschläge im frühen Handel zeigten, dass die Nervosität nach dem turbulenten November noch nicht vollständig verflogen ist.  "
+    },
+    {
+      "title": "BYD: Jetzt wird es für VW und Co richtig übel",
+      "url": "https://www.deraktionaer.de/artikel/aktien/byd-jetzt-wird-es-fuer-vw-und-co-richtig-uebel-20456801.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 01 Dec 2026 18:15:00 GMT",
+      "description": "   Das sind keine guten Nachrichten für die deutschen Autohersteller. BYD plant im französischen Hambach eine ehemalige Mercedes-Benz-Fabrik zu übernehmen, um dort künftig Fahrzeuge für den europäischen Markt zu produzieren. Die Europa-Expansion des EV-Herstellers schreitet damit rasant fort.  "
+    },
     {
       "title": "DAX klar im Plus: Siemens Energy und Bayer ziehen an, PNE und Gerresheimer legen zweistellig zu",
       "url": "https://www.deraktionaer.de/artikel/aktien/dax-mit-starkem-wochenauftakt-20457751.html?feed=directrssfeed",
@@ -14,13 +42,6 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Tue, 01 Dec 2026 16:42:00 GMT",
       "description": "    Die Ölpreise haben am Dienstag deutlich angezogen. Auslöser waren neue Berichte über Angriffe im Nahen Osten, die am Markt die Sorge vor möglichen Störungen der Rohölexporte aus der Region verstärkten. Der Preis für Brent zur Lieferung im Februar stieg im Tagesverlauf weiter an: Nachdem er am Vormittag zeitweise bei rund 91 US-Dollar je Barrel "
-    },
-    {
-      "title": "US-Börsen starten freundlich, Nvidia legt deutlich zu, Bloom Energy schießt nach oben",
-      "url": "https://www.deraktionaer.de/artikel/aktien/us-boersen-starten-freundlich-nvidia-legt-deutlich-zu-bloom-energy-schiesst-nach-oben-20457645.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 01 Dec 2026 16:01:00 GMT",
-      "description": "    Die Erholung der US-Technologieaktien setzte sich zum Start in den Dezember fort, allerdings mit weniger Schwung. Die Ausschläge im frühen Handel zeigten, dass die Nervosität nach dem turbulenten November noch nicht vollständig verflogen ist.  "
     },
     {
       "title": "Nvidia: Trump-Plan verzückt die Bullen",
@@ -51,25 +72,32 @@
       "description": "   Starke Performance von Bavarian Nordic: Mit einem Plus von rund sieben Prozent steigt die Aktie des Impfstoffherstellers und -entwicklers auf den höchsten Stand seit dem September 2024. Rückenwind verleiht einmal mehr ein positiver Analystenkommentar.  "
     },
     {
-      "title": "Nvidia: Jensen Huang räumt Fehler ein – so reagiert die Aktie",
-      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-jensen-huang-raeumt-fehler-ein-so-reagiert-die-aktie-20457492.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 01 Dec 2026 14:25:00 GMT",
-      "description": "   Nvidia-Chef Jensen Huang hat vor einer wichtigen Anhörung im US-Kongress Stellung zu den Vorwürfen rund um die Geschäftskontakte mit Megaspeed-Managerin Alice Huang bezogen. Dabei wies er den Verdacht zurück, sie für eine chinesische Spionin gehalten oder mit vertraulichen Informationen versorgt zu haben.  "
+      "title": "Blick auf 2027: Anthropic unter Druck: Analysten setzen auf das nächste Börsenjahr",
+      "url": "https://www.wallstreet-online.de/nachricht/21775691-blick-2027-anthropic-druck-analysten-boersenjahr",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "KI-Aktien stehen unter Druck, doch Baird bleibt bei Anthropic optimistisch. Besonders das Geschäft mit Unternehmenskunden verspricht weiteres Wachstum."
     },
     {
-      "title": "Siemens Energy, Nordex und Vestas im Aufwind: Das ist der Grund",
-      "url": "https://www.deraktionaer.de/artikel/aktien/siemens-energy-nordex-und-vestas-im-aufwind-das-ist-der-grund-20457456.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 01 Dec 2026 14:21:00 GMT",
-      "description": "    Das sieht durchaus gut aus: Die Aktie von Siemens Energy gewinnt aktuell rund vier Prozent und gehört damit im freundlichen DAX zur Spitzengruppe. Nordex führt den MDAX mit einem Plus von 4,5 Prozent an. Und in Kopenhagen legt Vestas sogar fast sieben Prozent zu.  "
+      "title": "Der neue Online Broker - Smartbroker",
+      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
-      "title": "Opening Bell: Wall Street eröffnet mit leichten Kursgewinnen; Bitcoin, Nvidia, Marvell Technology, Disney, Robinhood, Bloom Energy im Fokus",
-      "url": "https://www.deraktionaer.de/artikel/aktien/opening-bell-wall-street-eroeffnet-mit-leichten-kursgewinnen-bitcoin-nvidia-marvell-technology-disney-robinhood-bloom-energy-im-fokus-20457486.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 01 Dec 2026 14:05:39 GMT",
-      "description": "   Die Aktienmärkte in New York beginnen den Dezember mit einer leicht positiven Note, nachdem sie im November teils kräftige Verluste eingefahren haben. 30 Minuten vor dem Handelsbeginn steigt der Nasdaq Composite um 0,4 Prozent. Für den Dow Jones geht es um 0,2 Prozent nach oben.  "
+      "title": "Gasspeicher könnten leerlaufen: IEA warnt vor Gas-Schock: Europa droht ein Winter der Extreme",
+      "url": "https://www.wallstreet-online.de/nachricht/21774629-gasspeicher-leerlaufen-iea-warnt-gas-schock-europa-droht-winter-extreme",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ein eisiger Winter könnte Europas Gasreserven dramatisch dezimieren. Die IEA warnt vor einem Szenario, das die Energiepreise erneut nach oben treiben und Millionen Haushalte teuer treffen könnte."
+    },
+    {
+      "title": "Hebel-Idee | Long-Chance: Chance auf 100 % und mehr: Das ist jetzt eine der aussichtsreichsten KI-Aktien!",
+      "url": "https://www.wallstreet-online.de/nachricht/21772805-hebel-idee-long-chance-chance-100-mehr-aussichtsreichsten-ki-aktien",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Aktie des US-amerikanischen Auftragsfertigers für Elektronikprodukte Jabil hat sich zuletzt halbiert. Jetzt bietet sie eine erstklassige Einstiegschance."
     },
     {
       "title": "Schwindendes Finanzpolster: Türkei unter Druck: Der Zentralbank schwindet der finanzielle Spielraum",
@@ -126,13 +154,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der Chipkonzern Marvell Technology legt heute seine Quartalszahlen vor. Neben dem rasanten Wachstum im KI-Geschäft steht die geplante Übernahme von Lumentum im Fokus der Anleger."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Wackelt der KI-Boom?: Eine Milliarde weniger: Google bekommt die Nervosität der Anleger zu spüren",
@@ -247,8 +268,8 @@
       "description": "Die Inflation im Euroraum fällt kräftiger als erwartet. Trotzdem steht die nächste Zinserhöhung so gut wie fest. Doch danach könnte sich einiges ändern, und an der Spitze der Notenbank kommt es zum großen Umbruch."
     },
     {
-      "title": "Trotz starker Zahlen: Rubrik-Aktie bricht zweistellig ein – den Dip jetzt kaufen?",
-      "url": "https://www.wallstreet-online.de/nachricht/21772226-trotz-starker-zahlen-rubrik-aktie-bricht-zweistellig-dip-kaufen",
+      "title": "Trotz starker Zahlen: Rubrik-Aktie bricht um 15 % ein – den Dip jetzt kaufen?",
+      "url": "https://www.wallstreet-online.de/nachricht/21772226-trotz-starker-zahlen-rubrik-aktie-bricht-15-dip-kaufen",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Anteile des Cybersecurity-Unternehmens sind am Montagabend um 15 Prozent eingebrochen und das trotz starker Zahlen. Sollte der Rücksetzer gekauft werden?"
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Noch nie haben so viele große Kraftstofftanker ihre ursprüngliche Aufgabe aufgegeben. Hinter dem historischen Wechsel steckt ein Geschäft, das den weltweiten Ölhandel nachhaltig verändern könnte."
-    },
-    {
-      "title": "Panik könnte teuer werden: KI-Sell-off: Wer jetzt aussteigt, könnte 25 Prozent Rendite verpassen!",
-      "url": "https://www.wallstreet-online.de/nachricht/21757678-panik-teuer-werden-ki-sell-off-aussteigt-25-prozent-rendite-verpassen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der KI-Ausverkauf hat die Börsen erschüttert. Doch die Deutsche Bank rechnet mit einer kräftigen Erholung. Ihr Stratege Binky Chadha sieht enormes Kurspotenzial – und nennt ein Kursziel, das aufhorchen lässt."
-    },
-    {
-      "title": "Bitcoin: Dieses Detail lässt bitcoin steigen?!",
-      "url": "https://www.wallstreet-online.de/nachricht/21758701-bitcoin-detail-laesst-bitcoin-steigen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Wir zeigen euch die spannendsten Setups, entscheidende Kursmarken und mögliche Szenarien für die nächste große Bewegung. All das jetzt im Video!"
-    },
-    {
-      "title": "Don't buy the dip!: KI-Crash: Warum jetzt Millionen Privatanleger besonders viel riskieren!",
-      "url": "https://www.wallstreet-online.de/nachricht/21758839-don-t-buy-the-dip-ki-crash-millionen-privatanleger-riskieren",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Goldman-Stratege Christian Mueller-Glissmann sieht nach dem KI-Ausverkauf noch keinen Börsenboden. Besonders alarmiert ihn ein Vergleich mit der Dotcom-Blase – und die Gefahr, dass Kursverluste die Konjunktur treffen."
     }
   ],
   "feedErrors": [
