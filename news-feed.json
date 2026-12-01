@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T01:51:09.289525+00:00",
+  "fetchedAt": "2026-12-01T04:07:59.339592+00:00",
   "articles": [
     {
       "title": "Schlussglocke: Dow und Nasdaq legen zu, Anthropic, Tesla, SpaceX und Sandisk geben richtig Gas",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 30 Nov 2026 17:01:00 GMT",
       "description": "   Sollte man die Aktien der besten Unternehmen der Welt einfach kaufen und langfristig halten? Oder sollte man sich den Hebeleffekt von Optionsscheinen zunutze machen, um von starken Trends zu profitieren? Warum nicht beide Ansätze miteinander verbinden?  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Spannende Zahlen-Updates von: Copart, Marvell, NetApp, Okta und Trip.com Group",
+      "url": "https://www.wallstreet-online.de/nachricht/21745471-wichtigsten-termine-spannende-zahlen-updates-von-copart-marvell-netapp-okta-trip-com-group",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Edelmetall-Prognose 2027: Gold fällt, Silber bricht ein – diese zwei Metalle trotzen dem Crash",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "UniCredit hat die letzte Genehmigung für die Commerzbank-Übernahme erhalten. Nun will die italienische Bank auch die Führung neu aufstellen."
-    },
-    {
-      "title": "Hilft gegen KI-Müdigkeit: Darum sehen Analysten jetzt gute Kurschancen bei Bayer",
-      "url": "https://www.wallstreet-online.de/nachricht/21750757-hilft-ki-muedigkeit-analysten-kurschancen-bayer",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nach dem jüngsten Kursrutsch empfehlen die Analysten von Berenerg Bayer zum Kauf. Die Glyphosat-Klagen gelten als weitgehend erledigt, die Pharmasparte überzeugt, und die Aktie bietet Schutz vor einer müden KI-Rallye."
     }
   ],
   "feedErrors": [
