@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-01T20:05:22.335025+00:00",
+  "fetchedAt": "2026-12-01T22:00:25.452421+00:00",
   "articles": [
+    {
+      "title": "Schlussglocke: Nasdaq auch dank Nvidia erneut stark, Marvell und Bloom Energy mit Kurssprüngen",
+      "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-20457834.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 01 Dec 2026 21:38:00 GMT",
+      "description": "    Die Erholung der US-Technologieaktien setzte sich am ersten Handelstag im Dezember fort. Nach einem zunächst richtungslosen Start sorgte die Anhörung von Nvidia-Chef Jensen Huang vor dem US-Kongress für keine neuen Belastungen. Seine Aussagen wirkten eher beruhigend.  "
+    },
+    {
+      "title": "Nvidia: Jensen Huang räumt Fehler ein – so reagiert die Aktie",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-jensen-huang-raeumt-fehler-ein-so-reagiert-die-aktie-20457492.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 01 Dec 2026 20:25:00 GMT",
+      "description": "   Nvidia-Chef Jensen Huang hat vor einer wichtigen Anhörung im US-Kongress Stellung zu den Vorwürfen rund um die Geschäftskontakte mit Megaspeed-Managerin Alice Huang bezogen. Dabei wies er den Verdacht zurück, sie für eine chinesische Spionin gehalten oder mit vertraulichen Informationen versorgt zu haben.  "
+    },
     {
       "title": "OpenAI: Diese Aussage lässt aufhorchen",
       "url": "https://www.deraktionaer.de/artikel/aktien/chatgpt-diese-aussage-laesst-aufrochen-20457793.html?feed=directrssfeed",
@@ -58,18 +72,11 @@
       "description": "   Die jüngsten Turbulenzen haben an den Märkten und in den Depots für spürbare Bewegung gesorgt. Nun mehren sich die Anzeichen einer Stabilisierung: Die großen Indizes drehen wieder nach oben. Die Jahresendrally rückt in den Blick. Der bewährte Trend-Signal-Indikator liefert gerade jetzt starke Investment-Impulse für Anleger.  "
     },
     {
-      "title": "Allianz-Aktie: Wo lauern jetzt die Gefahren?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/allianz-aktie-diese-marken-entscheiden-jetzt-20457518.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 01 Dec 2026 15:11:00 GMT",
-      "description": "   Die Allianz-Aktie präsentierte sich zuletzt wieder in starker Verfassung. Das DAX-Schwergewicht scheint erfolgreich einen Boden gefunden zu haben und nun wieder Anlauf auf das Mitte November aufgestellte Rekordhoch zu nehmen. DER AKTIONÄR zeigt, ab welchen Marken dennoch Gefahr droht?  "
-    },
-    {
-      "title": "AKTIONÄR-Tipp Bavarian Nordic wie entfesselt: Aktie sprintet auf neues Mehrjahreshoch",
-      "url": "https://www.deraktionaer.de/artikel/pharma-biotech/bavarian-nordic-20457289.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 01 Dec 2026 14:31:00 GMT",
-      "description": "   Starke Performance von Bavarian Nordic: Mit einem Plus von rund sieben Prozent steigt die Aktie des Impfstoffherstellers und -entwicklers auf den höchsten Stand seit dem September 2024. Rückenwind verleiht einmal mehr ein positiver Analystenkommentar.  "
+      "title": "Aktie nach Zahlen unter Druck: Marvell hebt den Ausblick an: KI-Boom treibt Chipspezialisten",
+      "url": "https://www.wallstreet-online.de/nachricht/21776840-aktie-zahlen-druck-marvell-hebt-ausblick-an-ki-boom-treibt-chipspezialisten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Marvell übertrifft im dritten Quartal knapp die Erwartungen und stellt für das Schlussquartal deutlich mehr in Aussicht als der Markt. Die Aktie gibt nachbörslich trotzdem nach."
     },
     {
       "title": "Blick auf 2027: Anthropic unter Druck: Analysten setzen auf das nächste Börsenjahr",
@@ -105,6 +112,13 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Türkei verfügt über milliardenschwere Währungsreserven. Doch das finanzielle Polster schmilzt rasant. Die Zentralbank steuert bereits gegen. Wie gefährlich ist die Lage?"
+    },
+    {
+      "title": "Irrer Vorschlag: VW an China verhökern: Auto-Experte Dudenhöffer hält das für Unsinn!",
+      "url": "https://www.wallstreet-online.de/video/21775121-irrer-vorschlag-vw-china-verhoekern-auto-experte-dudenhoeffer-haelt-unsinn",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ökonom Moritz Schularick will Volkswagen an China verkaufen. Autoexperte Ferdinand Dudenhöffer hält das für einen Irrweg und erklärt exklusiv bei wallstreetONLINE, warum das die Probleme des Konzerns nicht löst."
     },
     {
       "title": "Erwartungen für 2027: Dollar vor dem schwächsten Monat – doch die Deutsche Bank setzt auf Stärke",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "JPMorgan erwartet eine Erholung bei KI-Aktien. Doch die Strategen warnen: 2027 könnte eine neue Abwärtsbewegung an den Börsen drohen."
-    },
-    {
-      "title": "Gold: Darum habe ich gekauft und das sind meine Ziele!",
-      "url": "https://www.wallstreet-online.de/nachricht/21759298-gold-gekauft-ziele",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Warum ich jetzt Gold gekauft habe, welche Kursziele ich erwarte und welche Marken für die weitere Entwicklung entscheidend sind, erfahrt ihr in diesem Video."
-    },
-    {
-      "title": "Angriff auf das Ölkartell: Trump-Regierung wollte OPEC aufbrechen – einer der mächtigsten Männer griff ein!",
-      "url": "https://www.wallstreet-online.de/nachricht/21757543-angriff-oelkartell-trump-regierung-opec-aufbrechen-maechtigsten-maenner-griff-ein",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Noch nie haben so viele große Kraftstofftanker ihre ursprüngliche Aufgabe aufgegeben. Hinter dem historischen Wechsel steckt ein Geschäft, das den weltweiten Ölhandel nachhaltig verändern könnte."
     }
   ],
   "feedErrors": [
