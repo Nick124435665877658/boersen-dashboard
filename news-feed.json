@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T02:14:45.180170+00:00",
+  "fetchedAt": "2026-12-02T04:29:22.615486+00:00",
   "articles": [
     {
       "title": "Schlussglocke: Nasdaq auch dank Nvidia erneut stark, Marvell und Bloom Energy mit Kurssprüngen",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Tue, 01 Dec 2026 15:30:00 GMT",
       "description": "   Die jüngsten Turbulenzen haben an den Märkten und in den Depots für spürbare Bewegung gesorgt. Nun mehren sich die Anzeichen einer Stabilisierung: Die großen Indizes drehen wieder nach oben. Die Jahresendrally rückt in den Blick. Der bewährte Trend-Signal-Indikator liefert gerade jetzt starke Investment-Impulse für Anleger.  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Frische Zahlen von: Salesforce, Snowflake, Macy's, Aurubis, Inditex und Netskope",
+      "url": "https://www.wallstreet-online.de/nachricht/21746233-wichtigsten-termine-frische-zahlen-von-salesforce-snowflake-macy-s-aurubis-inditex-netskope",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Aktie nach Zahlen unter Druck: Marvell hebt den Ausblick an: KI-Boom treibt Chipspezialisten",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Jensen Huang ist zurück, Nvidia hebt ab und die wO-Community läuft zur Hochform auf: Zwischen Galgenhumor, bissigen Kommentaren und verpassten Gewinnen gibt es wieder reichlich Gesprächsstoff."
-    },
-    {
-      "title": "Warnung für 2027: Steht KI-Aktien der nächste große Absturz bevor?",
-      "url": "https://www.wallstreet-online.de/nachricht/21758236-warnung-2027-ki-aktien-grosse-absturz-bevor",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "JPMorgan erwartet eine Erholung bei KI-Aktien. Doch die Strategen warnen: 2027 könnte eine neue Abwärtsbewegung an den Börsen drohen."
     }
   ],
   "feedErrors": [
