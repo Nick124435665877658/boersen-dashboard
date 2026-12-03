@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T03:15:24.111415+00:00",
+  "fetchedAt": "2026-12-03T05:26:18.096970+00:00",
   "articles": [
     {
       "title": "US-Schlussglocke: Favoritenwechsel oder nur kurze Verschnaufpause?",
@@ -65,11 +65,32 @@
       "description": "   Warren Buffett hat die Börse geprägt wie niemand sonst. Von seinem Wissen werden noch Generationen profitieren.   "
     },
     {
-      "title": "Hochspannung fürs Depot",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/hochspannung-fuers-depot-20459036.html?feed=directrssfeed",
+      "title": "Silber: Die Kapitulation",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/silber-die-kapitulation-20458759.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 02 Dec 2026 18:00:00 GMT",
-      "description": "   Die Nummer 1 unter den US-Versorgern will durch eine Übernahme noch größer werden und könnte dadurch zum unverzichtbaren Energielieferanten für den KI-Boom werden. Die Aktie ist seit Kurzem auch im AKTIONÄR-Depot vertreten.  "
+      "publishedAt": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "description": "   Silver verliert rund 70 Prozent in zehn Monaten. Die Bullen haben kapituliert. Eine riesige Chance.  "
+    },
+    {
+      "title": "Immer mehr Experten überzeugt: Alarm an der Wall Street: Die Fed könnte noch härter durchgreifen!",
+      "url": "https://www.wallstreet-online.de/nachricht/21781382-experten-ueberzeugt-alarm-wall-street-fed-haerter-durchgreifen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Hoffnungen auf ein baldiges Ende der geldpolitischen Straffung werden deutlich kleiner. Immer mehr Ökonomen rechnen mit weiteren Zinserhöhungen der Fed und warnen, dass es noch schlimmer kommen könnte."
+    },
+    {
+      "title": "Gold nach der Korrektur: Gold korrigiert: Fury und Aurania bohren über 10 g/t, GoldMining startet die PFS!",
+      "url": "https://www.wallstreet-online.de/nachricht/21781073-gold-korrektur-gold-korrigiert-fury-aurania-bohren-10-g-t-goldmining-pfs",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gold liegt rund ein Drittel unter dem Rekord, Heraeus hält 2027 bis zu 5.000 US-Dollar für möglich. Fury, Aurania und GoldMining nutzen die Phase für Treffer, Kapital und Studien."
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Spannende Updates von Tesla, VDMA, Jenoptik, DocuSign, Kroger, Victoria's Secret",
+      "url": "https://www.wallstreet-online.de/nachricht/21746431-wichtigsten-termine-spannende-updates-tesla-vdma-jenoptik-docusign-kroger-victoria-s-secret",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Gold gegen alle Widerstände: Goldpreis-Prognose: US-Daten schüren Zinshoffnung – Gold legt jetzt kräftig zu",
@@ -749,27 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "War die vergangene Woche der Startschuss für die Jahresendrallye? Sie war weltweit die stärkste seit November 23. Ob die Kurse weiter steigen, hängt auch von den Terminen der Woche ab. Der wichtigste steht am Freitag an!"
-    },
-    {
-      "title": "Preisschock vorbei?: Deutsche Inflation fällt stärker als erwartet, doch der Zinshammer kommt",
-      "url": "https://www.wallstreet-online.de/nachricht/21768446-preisschock-vorbei-deutsche-inflation-faellt-staerker-erwartet-zinshammer",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Preise steigen langsamer, an der Börse macht sich Erleichterung breit. Doch die Notenbank hält Kurs, und ein Ökonom sieht schon den nächsten Schub kommen. Was Anlegerinnen und Anleger jetzt wissen müssen."
-    },
-    {
-      "title": "75-Millionen-facher Wert: SpaceX soll 128.000.000.000.000.000.000 Dollar wert sein – jetzt Tesla-Hochzeit?",
-      "url": "https://www.wallstreet-online.de/nachricht/21768380-75-millionen-facher-wert-spacex-128-000-000-000-000-000-000-dollar-wert-tesla-hochzeit",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Elon Musk hält für SpaceX einen Wert mit 18 Nullen für denkbar. Dahinter steckt eine Rechnung, die selbst die gesamte Weltwirtschaft winzig erscheinen lässt."
-    },
-    {
-      "title": "Anleihemärkte schlagen Alarm: Die KI-Party läuft – aber wer zahlt die Zeche?",
-      "url": "https://www.wallstreet-online.de/nachricht/21768032-anleihemaerkte-schlagen-alarm-ki-party-laeuft-zahlt-zeche",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Börse schaut auf Nvidia, aber der Markt für Unternehmensanleihen könnte früher Alarm schlagen."
     }
   ],
   "feedErrors": [
