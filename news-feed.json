@@ -1,19 +1,26 @@
 {
-  "fetchedAt": "2026-12-04T20:57:45.179961+00:00",
+  "fetchedAt": "2026-12-04T21:58:03.758938+00:00",
   "articles": [
     {
-      "title": "TSMC: Weitere 100 Milliarden Dollar in Chip-Fabrik",
-      "url": "https://www.deraktionaer.de/artikel/aktien/tsmc-weitere-100-milliarden-dollar-in-chip-fabrik-20461766.html?feed=directrssfeed",
+      "title": "Schlussglocke: Dow und Nasdaq sinken, Bitcoin, Nvidia und OpenAI bereiten Sorgen",
+      "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-20461772.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 20:36:00 GMT",
-      "description": "    Die Taiwan Semiconductor Manufacturing Company (TSMC) hat am Freitag den Grundstein für ihre fünfte Fabrik auf dem großen Campus in Phoenix, Arizona, gelegt. Bei der Zeremonie kündigte das Unternehmen weitere Investitionen von 100 Milliarden Dollar an.  "
+      "publishedAt": "Fri, 04 Dec 2026 21:38:00 GMT",
+      "description": "    Die anhaltenden Zweifel am KI-Boom haben die US-Börsen am Freitag belastet. Besonders Technologieaktien gerieten erneut unter Druck. Neben dem deutlichen Kursverlust bei Nvidia sorgte ein kritischer Bericht über die Geschäftsentwicklung von OpenAI für Verunsicherung.  "
     },
     {
       "title": "Nvidia: Trump fordert Ende von Huangs Befragungen",
       "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-trump-fordert-ende-von-huangs-befragungen-20461635.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 20:04:00 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 20:36:00 GMT",
       "description": "    US-Präsident Donald Trump sagte am Freitag, die deutliche Aussage von Nvidia-Chef Jensen Huang im Senat habe „nichts Kriminelles“ gezeigt. Zugleich erklärte Trump, der Kongress solle seine Anhörungen beenden, damit Huang „wieder an die Arbeit gehen kann“.  "
+    },
+    {
+      "title": "TSMC: Weitere 100 Milliarden Dollar in Chip-Fabrik",
+      "url": "https://www.deraktionaer.de/artikel/aktien/tsmc-weitere-100-milliarden-dollar-in-chip-fabrik-20461766.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 20:01:00 GMT",
+      "description": "    Die Taiwan Semiconductor Manufacturing Company (TSMC) hat am Freitag den Grundstein für ihre fünfte Fabrik auf dem großen Campus in Phoenix, Arizona, gelegt. Bei der Zeremonie kündigte das Unternehmen weitere Investitionen von 100 Milliarden Dollar an.  "
     },
     {
       "title": "Bitcoin fällt unter 50.000 Dollar",
@@ -65,11 +72,11 @@
       "description": "    Nach einer kurzen Pause am Donnerstag hat der Dax am Freitag seine Erholung vom Rückschlag im November fortgesetzt. Rückenwind kam von überraschend schwachen Beschäftigungszahlen aus den USA. Sie dämpften am Markt die Sorge vor weiter steigenden Zinsen.  "
     },
     {
-      "title": "+25%: Deutsche Bank schießt Singulus-Aktie nach SpaceX-Deal ins Weltall",
-      "url": "https://www.deraktionaer.de/artikel/aktien/25-deutsche-bank-schiesst-singulus-aktie-nach-spacex-deal-ins-weltall-20460956.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 17:33:00 GMT",
-      "description": "   Michael Kuhn von Deutsche Bank Research hat sich aus aktuellem Anlass mit der Aktie von Singulus beschäftigt. Das Fazit des Analysten kann sich sehen lassen: In seiner Kaufempfehlung nennt er ein Kursziel von 82 Euro und sieht damit annäherndes Verdreifachungspotenzial für die Aktie des Spezialmaschinenbauers aus Kahl am Main.  "
+      "title": "Kurssturz: Meinung: Bitcoin unter 49.000 – Warum nach dem Crash 200.000 USD drin sind",
+      "url": "https://www.wallstreet-online.de/nachricht/21794624-kurssturz-meinung-bitcoin-49-000-crash-200-000-usd",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Bitcoin hat rund 60 Prozent seit dem Rekordhoch verloren. Eine Quantenwarnung verschärft den Ausverkauf. Langfristig könnten ausgerechnet die US-Zinsen den nächsten Aufschwung begünstigen."
     },
     {
       "title": "Korrektur: Nvidia droht der nächste Kursrutsch – die 100-Dollar-Marke wackelt",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Neue Spannungen und Tankerangriffe in der Straße von Hormus lassen die Ölpreise wieder steigen. Jetzt könnte auch noch technischer Rückenwind dazukommen."
-    },
-    {
-      "title": "\"Wir enttäuschten die Welt\": Microsofts Versagen – eine halbe Milliarde Dollar als Quittung?",
-      "url": "https://www.wallstreet-online.de/nachricht/21778769-wir-enttaeuschten-welt-microsofts-versagen-halbe-milliarde-dollar-quittung",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der fast einen Tag andauernde Ausfall von Microsofts E-Mail-Dienst Outlook droht ein Umsatzloch von knapp 500 Millionen US-Dollar zu hinterlassen."
     }
   ],
   "feedErrors": [
