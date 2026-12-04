@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T09:19:17.336012+00:00",
+  "fetchedAt": "2026-12-04T10:37:53.937233+00:00",
   "articles": [
     {
       "title": "+25%: Deutsche Bank schießt Singulus-Aktie nach SpaceX-Deal ins Weltall",
@@ -79,6 +79,27 @@
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
+      "title": "Huang im Kreuzverhör: Wie Nvidia-Chips einem Iran-Satelliten geholfen haben sollen",
+      "url": "https://www.wallstreet-online.de/nachricht/21791189-huang-kreuzverhoer-nvidia-chips-iran-satelliten-geholfen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ein Satellit aus China, genutzt vom Iran, angelernt mit Nvidia-Chips? Ein Bericht bringt Jensen Huang im Senat in Erklärungsnot. Und die Senatoren werden immer ungeduldiger."
+    },
+    {
+      "title": "Saudi Aramco unter Druck: Ölmarkt überrascht: Warum die Preise trotz Hormus-Konflikt fallen",
+      "url": "https://www.wallstreet-online.de/nachricht/21791159-saudi-aramco-druck-oelmarkt-ueberrascht-preise-trotz-hormus-konflikt-fallen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trotz anhaltender Angriffe auf Öltanker im Nahen Osten geraten die Ölpreise unter Druck. Steigende US-Ölvorräte verändern die Marktlage. Für Saudi Aramco ergibt sich daraus eine doppelte Herausforderung."
+    },
+    {
+      "title": "Bullenmarkt: Call-Optionen: Es sieht heftig nach einer Jahresend-Rallye aus!",
+      "url": "https://www.wallstreet-online.de/nachricht/21791288-bullenmarkt-call-optionen-heftig-jahresend-rallye-aus",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Laut einer Mitteilung der Susquehanna Financial Group vom Donnerstag setzen Investoren Millionen von US-Dollar in Call-Optionen ein, die an den S&P 500, den Nasdaq-100, Halbleiteraktien und Tesla gekoppelt sind."
+    },
+    {
       "title": "Kospi bricht ein: Südkoreas Exporte brummen: Doch KI-Sorgen reißen SK Hynix und Co. in die Tiefe",
       "url": "https://www.wallstreet-online.de/nachricht/21791786-kospi-bricht-ein-suedkoreas-exporte-brummen-ki-sorgen-reissen-sk-hynix-co-tiefe",
       "publisher": "wallstreet:online",
@@ -86,7 +107,7 @@
       "description": "Ein Medienbericht über mögliche Umsatzlücken bei OpenAI belastet Asiens Tech-Werte. Der Kospi fällt um fast fünf Prozent, SK Hynix und Samsung verlieren mehr als sechs Prozent."
     },
     {
-      "title": "Sorge um Verschlüsselung: Cybersecurity-Aktien gehen steil – schon zu teuer?",
+      "title": "Sorge um Verschlüsselung: Cybersecurity-Aktien gehen steil – aber schon zu teuer?",
       "url": "https://www.wallstreet-online.de/nachricht/21790859-sorge-verschluesselung-cybersecurity-aktien-steil-teuer",
       "publisher": "wallstreet:online",
       "publishedAt": "",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Schwache Nachfrage zwingt die Beteiligten eines mit Alphabet verbundenen Anleihegeschäfts zum Umdenken. Die Finanzierung des milliardenschweren KI-Infrastrukturausbaus könnte zunehmend schwieriger werden."
-    },
-    {
-      "title": "Befragung vor dem US-Kongress: Jensen Huang: \"Ich übernehme die volle Verantwortung.\"",
-      "url": "https://www.wallstreet-online.de/nachricht/21774974-befragung-us-kongress-jensen-huang-ich-uebernehme-volle-verantwortung",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nvidia-Chef Jensen Huang muss sich vor dem US-Kongress erklären. Dabei geht es um China, Exportkontrollen und einen brisanten Spionageverdacht."
-    },
-    {
-      "title": "Der neue Sheriff der Börse!: Nvidia war gestern – dieser KI-Aktie gehört jetzt die Wall Street, sagt Cramer",
-      "url": "https://www.wallstreet-online.de/nachricht/21774467-sheriff-boerse-nvidia-ki-aktie-gehoert-wall-street-cramer",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nach fast 16 Prozent Kursplus erklärt Jim Cramer eine KI-Aktie zum neuen Taktgeber der Wall Street. Seine Einschätzung ist eine Kampfansage an Nvidia."
-    },
-    {
-      "title": "Börse, Baby!: Schluss mit dem KI-Hype: Diese 2 Aktien steigen auch ohne Nvidia!",
-      "url": "https://www.wallstreet-online.de/video/21774758-boerse-baby-schluss-ki-hype-2-aktien-nvidia",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Während Nvidia und andere Tech-Aktien die Schlagzeilen dominieren, liefern einige Unternehmen abseits des KI-Hypes beeindruckende Kursgewinne."
     }
   ],
   "feedErrors": [
