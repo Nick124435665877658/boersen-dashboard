@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-04T10:37:53.937233+00:00",
+  "fetchedAt": "2026-12-04T11:40:02.046074+00:00",
   "articles": [
+    {
+      "title": "Rheinmetall-Aktie an der DAX-Spitze: Kommt jetzt das neue Kaufsignal?",
+      "url": "https://www.deraktionaer.de/artikel/aktien/rheinmetall-aktie-an-der-dax-spitze-kommt-jetzt-das-neue-kaufsignal-20461282.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 11:01:00 GMT",
+      "description": "   Die Rheinmetall-Aktie hat ihre zuletzt ins Stocken geratene Erholung zum Wochenausklang fortgesetzt. Mit einem Plus von 3,5 Prozent übernahm das Papier von Deutschlands größtem Rüstungskonzern am Freitag die Spitzenposition im ansonsten kaum bewegten Leitindex DAX.  "
+    },
+    {
+      "title": "Comeback mit Hightech-Faktor: Startschuss für neue Kursfantasie?",
+      "url": "https://www.deraktionaer.de/artikel/aktien/comeback-mit-hightech-faktor-startschuss-fuer-neue-kursfantasie-20461262.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 10:55:00 GMT",
+      "description": "   Die Korrektur von rund 15 Prozent hat den Höhenflug zunächst gebremst. Doch an der 200-Tage-Linie fand die Aktie Halt: In der vergangenen Woche drehte sie nahezu punktgenau an dieser viel beachteten Marke nach oben. Jetzt beginnt eine der stärksten saisonalen Phasen des Jahres.  "
+    },
     {
       "title": "+25%: Deutsche Bank schießt Singulus-Aktie nach SpaceX-Deal ins Weltall",
       "url": "https://www.deraktionaer.de/artikel/aktien/25-deutsche-bank-schiesst-singulus-aktie-nach-spacex-deal-ins-weltall-20460956.html?feed=directrssfeed",
@@ -58,25 +72,25 @@
       "description": "   US-Präsident Donald Trump hat erneut Einblick in seinen direkten Draht zur US-Notenbank gegeben. Wenige Tage vor der nächsten Zinsentscheidung habe ihn Fed-Chef Kevin Warsh angerufen. Dabei sei es auch um die Wirtschaftslage gegangen. Trumps Darstellung des Gesprächs lässt aufhorchen.  "
     },
     {
-      "title": "30,7 Milliarden Euro im Auftragsbuch – und eine Fusion in Sicht",
-      "url": "https://www.deraktionaer.de/artikel/aktien/307-milliarden-euro-im-auftragsbuch-und-eine-fusion-in-sicht-20460901.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 07:22:00 GMT",
-      "description": "   Ein volles Auftragsbuch, steigende Gewinnerwartungen und eine geplante Fusion: Bei einem europäischen Offshore-Spezialisten kommen mehrere Kurstreiber zusammen. Nach dem jüngsten Ausbruch aus dem Abwärtstrend richtet sich der Blick auf 2027. Kann der Gewinnsprung der Aktie neuen Schwung verleihen?  "
-    },
-    {
-      "title": "BYD-CIO: \"Übernahmen sind sehr wahrscheinlich\"",
-      "url": "https://www.deraktionaer.de/artikel/aktien/byd-cio-uebernahmen-sind-sehr-wahrscheinlich-20460852.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 07:17:00 GMT",
-      "description": "   Es ist längst kein Geheimnis mehr, dass BYD im Ausland kräftig wachsen möchte. Nachdem der chinesische EV-Primus über Jahre hinweg fast ausschließlich auf Wachstum aus eigener Kraft gesetzt hatte, justiert das Management die Strategie nun nach, um dieses Ziel zu erreichen.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Erwartungen übertroffen: KI-Perle UiPath bricht ein – jetzt mit KGV 13 abstauben?",
+      "url": "https://www.wallstreet-online.de/nachricht/21792278-erwartungen-uebertroffen-ki-perle-uipath-bricht-kgv-13-abstauben",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Starke Zahlen, schwacher Ausblick: Charttechnisch verschärft sich die Lage, doch KGV 14,5 und ein Aktienrückkauf über 500 Millionen Dollar sprechen für eine antizyklische Einstiegschance."
+    },
+    {
+      "title": "Coinbase ruft \"Code Red\" aus: Bitcoin knapp vor dem Abgrund: Fällt diese Marke, droht Anlegern ein Desaster",
+      "url": "https://www.wallstreet-online.de/nachricht/21792140-coinbase-ruft-code-red-aus-bitcoin-knapp-abgrund-faellt-marke-droht-anlegern-desaster",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Angst am Optionsmarkt hat ein Niveau wie zuletzt nach dem FTX-Zusammenbruch erreicht. Eine Derivateexpertin warnt vor einem Absturzszenario, das Bitcoin-Anlegern weitere massive Verluste bescheren könnte."
     },
     {
       "title": "Huang im Kreuzverhör: Wie Nvidia-Chips einem Iran-Satelliten geholfen haben sollen",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Seit heute gilt die EU-Obergrenze für chinesische Hybride, BYD kämpft um sein Jahresziel. Zugleich droht Frankreich im Streit um \"Made in Europe\" mit einem Nein zu Vorteilen für Japan und Südkorea."
-    },
-    {
-      "title": "Nach 26 Prozent Kursverlust: Marvell vor den Earnings: Wall Street erwartet über 50 Prozent Wachstum!",
-      "url": "https://www.wallstreet-online.de/nachricht/21775238-26-prozent-kursverlust-marvell-earnings-wall-street-erwartet-50-prozent-wachstum",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Chipkonzern Marvell Technology legt heute seine Quartalszahlen vor. Neben dem rasanten Wachstum im KI-Geschäft steht die geplante Übernahme von Lumentum im Fokus der Anleger."
-    },
-    {
-      "title": "Wackelt der KI-Boom?: Eine Milliarde weniger: Google bekommt die Nervosität der Anleger zu spüren",
-      "url": "https://www.wallstreet-online.de/nachricht/21775226-wackelt-ki-boom-milliarde-weniger-google-bekommt-nervositaet-anleger-spueren",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Schwache Nachfrage zwingt die Beteiligten eines mit Alphabet verbundenen Anleihegeschäfts zum Umdenken. Die Finanzierung des milliardenschweren KI-Infrastrukturausbaus könnte zunehmend schwieriger werden."
     }
   ],
   "feedErrors": [
