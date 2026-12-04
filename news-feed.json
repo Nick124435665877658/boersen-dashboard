@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T11:40:02.046074+00:00",
+  "fetchedAt": "2026-12-04T12:47:43.963564+00:00",
   "articles": [
     {
       "title": "Rheinmetall-Aktie an der DAX-Spitze: Kommt jetzt das neue Kaufsignal?",
@@ -79,6 +79,27 @@
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
+      "title": "Lufthansa scheitert: DAX, MDAX, SDAX: Diese Aufsteiger kommen – und diese Aktien gehen",
+      "url": "https://www.wallstreet-online.de/nachricht/21792410-lufthansa-scheitert-dax-mdax-sdax-aufsteiger-aktien",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Lufthansa verpasst erneut den Aufstieg in den DAX. Im MDAX und SDAX gibt es dagegen mehrere Veränderungen. Ein Unternehmen schafft den Sprung nach oben."
+    },
+    {
+      "title": "Hier sehen Analysten Chancen!: Tech-Aktien nach dem Crash: Billig nur auf dem Papier?",
+      "url": "https://www.wallstreet-online.de/nachricht/21792860-analysten-chancen-tech-aktien-crash-billig-papier",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Tech-Aktien sind so stark eingebrochen wie seit 2008 nicht mehr. Billig sind sie laut UBS aber nur, wenn die Rekordrenditen halten. Die Experten raten daher zu Titeln mit verlässlichen Geldflüssen."
+    },
+    {
+      "title": "Starke Langzeitdaten: Wichtiger Pharma-Erfolg: AstraZeneca mit Krebs-Hammer",
+      "url": "https://www.wallstreet-online.de/nachricht/21792386-starke-langzeitdaten-wichtiger-pharma-erfolg-astrazeneca-krebs-hammer",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "AstraZeneca präsentiert starke Langzeitdaten für sein Krebsmedikament Tagrisso. Die Kombination mit Chemotherapie verbessert die Überlebenschancen deutlich."
+    },
+    {
       "title": "Erwartungen übertroffen: KI-Perle UiPath bricht ein – jetzt mit KGV 13 abstauben?",
       "url": "https://www.wallstreet-online.de/nachricht/21792278-erwartungen-uebertroffen-ki-perle-uipath-bricht-kgv-13-abstauben",
       "publisher": "wallstreet:online",
@@ -149,8 +170,8 @@
       "description": "Während Bitcoin aus Angst vor Quantenangriffen abstürzt, steigt Zcash zweistellig. Die Kryptowährung könnte als eine der ersten quantenresistent werden."
     },
     {
-      "title": "KI-Sorgen kehren zurück: OpenAI sorgt für Schockmoment – Nvidia, Nasdaq & Asien tiefrot, DAX wankt",
-      "url": "https://www.wallstreet-online.de/nachricht/21790379-ki-sorgen-kehren-zurueck-openai-sorgt-schockmoment-nvidia-nasdaq-asien-tiefrot-dax-wankt",
+      "title": "KI-Sorgen kehren zurück: OpenAI sorgt für Schockmoment – Nvidia, Nasdaq & Asien tiefrot, aber DAX stark!",
+      "url": "https://www.wallstreet-online.de/nachricht/21790379-ki-sorgen-kehren-zurueck-openai-sorgt-schockmoment-nvidia-nasdaq-asien-tiefrot-dax-stark",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Mit einem schwachen Umsatzbericht bringt OpenAI die KI-Sorgen zurück. Die weltweiten Aktienmärkte stehen am Freitag vor einer harten Bewährungsprobe."
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Lundbeck erzielt mit einem neuen Epilepsie-Wirkstoff starke Ergebnisse in einer Phase-III-Studie. Jetzt rückt ein möglicher Zulassungsantrag näher."
-    },
-    {
-      "title": "Goldpreis: Gold: Wenn diese Marke bricht, geht es unter 3.000 $",
-      "url": "https://www.wallstreet-online.de/nachricht/21775454-goldpreis-gold-marke-bricht-3-000",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Goldpreis hat sich seit seinem turbulentem Sturz der vergangenen Tage wieder etwas stabilisiert. Jetzt kaufen, oder lieber abwarten?"
-    },
-    {
-      "title": "Aktien: Goldminen (Barrick Gold): Drei Szenarien für den Kauf!",
-      "url": "https://www.wallstreet-online.de/nachricht/21775559-aktien-goldminen-barrick-gold-szenarien-kauf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Welche Szenarien sich daraus für uns ergeben, besprechen wir in dieser Ausgabe."
-    },
-    {
-      "title": "Ab heute gilt die Obergrenze: EU-Bollwerk gegen China-Autos: Kommen auch Japan und Südkorea unter die Räder?",
-      "url": "https://www.wallstreet-online.de/nachricht/21774560-gilt-obergrenze-eu-bollwerk-china-autos-japan-suedkorea-raeder",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Seit heute gilt die EU-Obergrenze für chinesische Hybride, BYD kämpft um sein Jahresziel. Zugleich droht Frankreich im Streit um \"Made in Europe\" mit einem Nein zu Vorteilen für Japan und Südkorea."
     }
   ],
   "feedErrors": [
