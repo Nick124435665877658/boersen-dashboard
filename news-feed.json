@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T02:24:22.504480+00:00",
+  "fetchedAt": "2026-12-04T03:59:06.454370+00:00",
   "articles": [
     {
       "title": "Dow schwächer, Nasdaq legt zu, Bitcoin stürzt ab – Nvidia, Cisco, Biogen, IonQ und Micron im Fokus",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Thu, 03 Dec 2026 18:05:00 GMT",
       "description": "   Eine Warnung der NSA und ein gemeinsamer Appell großer Tech-Konzerne, auf quantensichere Verschlüsselung umzustellen, haben am Kryptomarkt einen Ausverkauf ausgelöst. Ein Post von Elon Musk bei X konnte den Kursrutsch nicht stoppen, ganz im Gegenteil.  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Heute im Fokus: Verbio sowie US-Arbeitsmarkt und US-Verbraucherdaten!",
+      "url": "https://www.wallstreet-online.de/nachricht/21789452-wichtigsten-termine-fokus-verbio-us-arbeitsmarkt-us-verbraucherdaten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Einzelhandel: Rekord-Umsatz, gefallene Kurse: Das Black Friday-Paradoxon",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Saudi Aramco erhöht seine Flüssiggaspreise zum fünften Mal in Folge. Gleichzeitig droht beim saudischen Rohöl ein Rekordrabatt. Warum sich der globale Energiemarkt zunehmend spaltet."
-    },
-    {
-      "title": "Zähe Finanzierungsrunde: Investoren gehen auf Distanz zu OpenAI",
-      "url": "https://www.wallstreet-online.de/nachricht/21774026-zaehe-finanzierungsrunde-investoren-distanz-openai",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "OpenAI kommt bei einer Finanzierungsrunde über 20 Milliarden US-Dollar kaum voran. Der Rekord-Börsengang von Rivale Anthropic erhöht den Druck auf den ChatGPT-Entwickler spürbar."
     }
   ],
   "feedErrors": [
