@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-04T14:27:16.033354+00:00",
+  "fetchedAt": "2026-12-04T15:42:47.066266+00:00",
   "articles": [
+    {
+      "title": "Das Buffett-Vermächtnis: André Fischer warnt vor dem Börsenjahr 2027",
+      "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/das-buffett-vermaechtnis-andr-fischer-warnt-vor-dem-boersenjahr-2027-20461570.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 15:11:53 GMT",
+      "description": "   Das Orakel von Omaha ist verstummt. Doch welche Warnsignale hinterlässt die Börsenlegende? Und steht Anlegern 2027 eine gefährliche Zeit bevor?  "
+    },
+    {
+      "title": "Nvidia bricht ein – aber diese Zahl macht Mut",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-bricht-ein-aber-diese-zahl-macht-mut-20461522.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 14:25:00 GMT",
+      "description": "   Die Euphorie über das Huang-Comeback ist verflogen. Nvidia steht auch am Freitag unter Druck – die Aktie verliert acht Prozent. Die harte Anhörung des CEO macht den Anlegern Sorgen. Was zudem belastet: die OpenAI-News und die Meldung, dass Nvidia den 10-Q-Bericht verschiebt.  "
+    },
+    {
+      "title": "BYD-Aktie unter Druck",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/byd-aktie-unter-druck-20461023.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 14:23:00 GMT",
+      "description": "   BYD steht nach wie vor unter Druck. Die Kernprobleme sind der intensive Preiskampf in China, der auf die Margen drückt und die Frage, ob das Exportwachstum den schwachen Heimatmarkt ausgleichen kann. Hinzu kommen steigende Kosten und Risiken durch Zölle sowie andere Handelsbarrieren im Ausland.  "
+    },
     {
       "title": "Volkswagen: Weiter abwärts",
       "url": "https://www.deraktionaer.de/artikel/aktien/volkswagen-weiter-abwaerts-20461039.html?feed=directrssfeed",
@@ -51,25 +72,11 @@
       "description": "   Die Aktie der DWS Group schwang sich in den letzten Tagen über die 200-Tage-Linie und steht nun vor dem nächsten Kaufsignal. Zum Jahresende drehen die Papiere noch einmal auf, denn etliche Anleger erkennen, dass der Titel 2027 von verschiedenen Trends profitieren sollte.  "
     },
     {
-      "title": "Tesla: Großes Musk-Versprechen und SpaceX-Fusion – das ist der aktuelle Stand",
-      "url": "https://www.deraktionaer.de/artikel/mobilitaet-oel-energie/tesla-grosses-musk-versprechen-und-spacex-fusion-das-ist-der-aktuelle-stand-20461073.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 08:34:00 GMT",
-      "description": "   Elon Musk hat ein klares Versprechen. Bis Ende 2027 sollen Tesla-Autos weltweit selbstständig unterwegs sein können. Sollte die Software nächstes Jahr nicht überall funktionieren, wäre der Tesla-Chef nach eigenen Worten schockiert. Die tatsächliche Verfügbarkeit hängt aber von Freigaben ab.  "
-    },
-    {
-      "title": "Alphabet: Robotaxi-Tochter Waymo plant Milliarden-Aktienverkauf",
-      "url": "https://www.deraktionaer.de/artikel/aktien/alphabet-robotaxi-tochter-waymo-plant-milliarden-aktienverkauf-20460945.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 08:30:00 GMT",
-      "description": "   Alphabets Robotaxi-Tochter Waymo könnte schon bald deutlich höher bewertet werden. Das Unternehmen verhandelt aktuell über einen Aktienverkauf an Mitarbeiter. Dabei steht eine Bewertung von rund 140 Milliarden Dollar im Raum. Mit Blackstone und Sequoia Capital könnten zwei namhafte Investoren den Deal anführen.  "
-    },
-    {
-      "title": "DAX im Bann der US-Arbeitsmarktdaten – KI-Trade wackelt wegen OpenAI",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-im-bann-der-us-arbeitsmarktdaten-ki-trade-wackelt-wegen-openai-20460953.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "description": "   Der DAX hat seine jüngste Erholung unterbrochen und gestern kaum verändert bei 25.813 Punkten geschlossen. Im Vormittagshandel hatte der deutsche Leitindex noch zugelegt, im Tagesverlauf rutschte er jedoch ins Minus.  "
+      "title": "Goldpreis: Gold: Wenn diese Marke bricht, geht es unter 3.000 $",
+      "url": "https://www.wallstreet-online.de/nachricht/21793496-goldpreis-gold-marke-bricht-3-000",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Goldpreis hat sich seit seinem turbulentem Sturz der vergangenen Tage wieder etwas stabilisiert. Jetzt kaufen, oder lieber abwarten?"
     },
     {
       "title": "Der neue Online Broker - Smartbroker",
@@ -77,6 +84,20 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Buy or Goodbye?: Thyssenkrupp, Hellofresh, Jenoptik und Commerzbank – Analystenstimmen des Tages",
+      "url": "https://www.wallstreet-online.de/nachricht/21793166-buy-or-goodbye-thyssenkrupp-hellofresh-jenoptik-commerzbank-analystenstimmen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Thyssenkrupp, Hellofresh, Jenoptik und Commerzbank: Die wichtigsten Analysten-Updates im Überblick."
+    },
+    {
+      "title": "Mitten im Krypto-Crash: Elon Musk sagt, eure Bitcoin sind sicher – wäre da nicht dieses eine Wort!",
+      "url": "https://www.wallstreet-online.de/nachricht/21791819-mitten-krypto-crash-elon-musk-sagt-bitcoin-wort",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Tesla-Chef meldet sich in der Debatte über die Sicherheit der Kryptowährung zu Wort. Seine vermeintliche Entwarnung enthält eine Einschränkung, die es in sich hat."
     },
     {
       "title": "Depot absichern?:  Nvidia: Huang unter Druck | SEALSQ: Neuer Highflyer | Singulus: To the moon",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
-    },
-    {
-      "title": "Blick auf 2027: Anthropic unter Druck: Analysten setzen auf das nächste Börsenjahr",
-      "url": "https://www.wallstreet-online.de/nachricht/21775691-blick-2027-anthropic-druck-analysten-boersenjahr",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "KI-Aktien stehen unter Druck, doch Baird bleibt bei Anthropic optimistisch. Besonders das Geschäft mit Unternehmenskunden verspricht weiteres Wachstum."
-    },
-    {
-      "title": "Gasspeicher könnten leerlaufen: IEA warnt vor Gas-Schock: Europa droht ein Winter der Extreme",
-      "url": "https://www.wallstreet-online.de/nachricht/21774629-gasspeicher-leerlaufen-iea-warnt-gas-schock-europa-droht-winter-extreme",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ein eisiger Winter könnte Europas Gasreserven dramatisch dezimieren. Die IEA warnt vor einem Szenario, das die Energiepreise erneut nach oben treiben und Millionen Haushalte teuer treffen könnte."
-    },
-    {
-      "title": "Hebel-Idee | Long-Chance: Chance auf 100 % und mehr: Das ist jetzt eine der aussichtsreichsten KI-Aktien!",
-      "url": "https://www.wallstreet-online.de/nachricht/21772805-hebel-idee-long-chance-chance-100-mehr-aussichtsreichsten-ki-aktien",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Aktie des US-amerikanischen Auftragsfertigers für Elektronikprodukte Jabil hat sich zuletzt halbiert. Jetzt bietet sie eine erstklassige Einstiegschance."
     }
   ],
   "feedErrors": [
