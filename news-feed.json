@@ -1,19 +1,33 @@
 {
-  "fetchedAt": "2026-12-04T15:42:47.066266+00:00",
+  "fetchedAt": "2026-12-04T16:38:43.229700+00:00",
   "articles": [
+    {
+      "title": "Dow im Plus, Nasdaq verliert deutlich: Bitcoin, Nvidia, SentinelOne und Microsoft im Fokus",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nasdaq-20461622.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 16:18:00 GMT",
+      "description": "    Nach der jüngsten Erholung haben US-Technologieaktien am Freitag wieder kräftig nachgegeben. Anleger reagierten auf einen kritischen Bericht über OpenAI und die anhaltenden Turbulenzen an der Spitze von Nvidia. Damit rückten Zweifel an den Wachstumsaussichten des KI-Geschäfts erneut in den Vordergrund.  "
+    },
+    {
+      "title": "+25%: Deutsche Bank schießt Singulus-Aktie nach SpaceX-Deal ins Weltall",
+      "url": "https://www.deraktionaer.de/artikel/aktien/25-deutsche-bank-schiesst-singulus-aktie-nach-spacex-deal-ins-weltall-20460956.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 15:25:00 GMT",
+      "description": "   Michael Kuhn von Deutsche Bank Research hat sich aus aktuellem Anlass mit der Aktie von Singulus beschäftigt. Das Fazit des Analysten kann sich sehen lassen: In seiner Kaufempfehlung nennt er ein Kursziel von 82 Euro und sieht damit annäherndes Verdreifachungspotenzial für die Aktie des Spezialmaschinenbauers aus Kahl am Main.  "
+    },
+    {
+      "title": "Nvidia bricht ein – aber diese Zahl macht Mut",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-bricht-ein-aber-diese-zahl-macht-mut-20461522.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 15:23:00 GMT",
+      "description": "   Die Euphorie über das Huang-Comeback ist verflogen. Nvidia steht auch am Freitag unter Druck – die Aktie verliert acht Prozent. Die harte Anhörung des CEO macht den Anlegern Sorgen. Was zudem belastet: die OpenAI-News und die Meldung, dass Nvidia den 10-Q-Bericht verschiebt.  "
+    },
     {
       "title": "Das Buffett-Vermächtnis: André Fischer warnt vor dem Börsenjahr 2027",
       "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/das-buffett-vermaechtnis-andr-fischer-warnt-vor-dem-boersenjahr-2027-20461570.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Fri, 04 Dec 2026 15:11:53 GMT",
       "description": "   Das Orakel von Omaha ist verstummt. Doch welche Warnsignale hinterlässt die Börsenlegende? Und steht Anlegern 2027 eine gefährliche Zeit bevor?  "
-    },
-    {
-      "title": "Nvidia bricht ein – aber diese Zahl macht Mut",
-      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-bricht-ein-aber-diese-zahl-macht-mut-20461522.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 14:25:00 GMT",
-      "description": "   Die Euphorie über das Huang-Comeback ist verflogen. Nvidia steht auch am Freitag unter Druck – die Aktie verliert acht Prozent. Die harte Anhörung des CEO macht den Anlegern Sorgen. Was zudem belastet: die OpenAI-News und die Meldung, dass Nvidia den 10-Q-Bericht verschiebt.  "
     },
     {
       "title": "BYD-Aktie unter Druck",
@@ -58,18 +72,25 @@
       "description": "   Die Korrektur von rund 15 Prozent hat den Höhenflug zunächst gebremst. Doch an der 200-Tage-Linie fand die Aktie Halt: In der vergangenen Woche drehte sie nahezu punktgenau an dieser viel beachteten Marke nach oben. Jetzt beginnt eine der stärksten saisonalen Phasen des Jahres.  "
     },
     {
-      "title": "+25%: Deutsche Bank schießt Singulus-Aktie nach SpaceX-Deal ins Weltall",
-      "url": "https://www.deraktionaer.de/artikel/aktien/25-deutsche-bank-schiesst-singulus-aktie-nach-spacex-deal-ins-weltall-20460956.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 08:55:00 GMT",
-      "description": "   Michael Kuhn von Deutsche Bank Research hat sich aus aktuellem Anlass mit der Aktie von Singulus beschäftigt. Das Fazit des Analysten kann sich sehen lassen: In seiner Kaufempfehlung nennt er ein Kursziel von 82 Euro und sieht damit annäherndes Verdreifachungspotenzial für die Aktie des Spezialmaschinenbauers aus Kahl am Main.  "
+      "title": "Novo Nordisk unter Druck: Eli Lilly greift im China-Boom nach einem entscheidenden Vorteil",
+      "url": "https://www.wallstreet-online.de/nachricht/21793685-novo-nordisk-druck-eli-lilly-greift-china-boom-entscheidenden-vorteil",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Eli Lilly bringt seine Abnehmpille in China auf den Markt und sichert sich einen wichtigen Vorsprung. Für Novo Nordisk wächst der Konkurrenzdruck."
     },
     {
-      "title": "DWS-Aktie: Ordentlich Rückenwind 2027 + Sonderdividende?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/dws-aktie-ordentlich-rueckenwind-2027-sonderdividende-20461080.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 08:34:46 GMT",
-      "description": "   Die Aktie der DWS Group schwang sich in den letzten Tagen über die 200-Tage-Linie und steht nun vor dem nächsten Kaufsignal. Zum Jahresende drehen die Papiere noch einmal auf, denn etliche Anleger erkennen, dass der Titel 2027 von verschiedenen Trends profitieren sollte.  "
+      "title": "Der US-Arbeitsmarkt bröckelt: Die Fed könnte die \"Mutter aller Finanzkrisen\" heraufbeschwören!",
+      "url": "https://www.wallstreet-online.de/nachricht/21793682-us-arbeitsmarkt-broeckelt-fed-mutter-finanzkrisen-heraufbeschwoeren",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die US-Wirtschaft verliert überraschend Arbeitsplätze, während eine weitere Zinserhöhung erwartet wird. Makrostratege Luke Gromen sieht ausgerechnet im Goldpreis ein fatales Warnsignal."
+    },
+    {
+      "title": "Nach 28 % Verlust: Ford-Aktie abgeschrieben? Diese Milliarden-Chance übersehen Anleger",
+      "url": "https://www.wallstreet-online.de/nachricht/21793520-28-verlust-ford-aktie-abgeschrieben-milliarden-chance-uebersehen-anleger",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Ford-Aktie hat kräftig verloren, doch Morgan Stanley sieht weiterhin Potenzial. Ein neues Geschäft könnte zum entscheidenden Treiber werden."
     },
     {
       "title": "Goldpreis: Gold: Wenn diese Marke bricht, geht es unter 3.000 $",
@@ -301,13 +322,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Micron hat kräftig verloren. Doch Goldman Sachs sieht eine attraktive Einstiegschance und traut dem Speicherchiphersteller eine deutliche Erholung zu."
-    },
-    {
-      "title": "Gold verrät es bereits: Die Fed könnte die \"Mutter aller Finanzkrisen\" auslösen",
-      "url": "https://www.wallstreet-online.de/nachricht/21786299-gold-verraet-bereits-fed-mutter-finanzkrisen-ausloesen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ausgerechnet der Absturz des vermeintlich sicheren Hafens ist für Makrostratege Luke Gromen der Vorbote einer historischen Katastrophe. Der US-Notenbank wirft er einen folgenschweren Fehler vor."
     },
     {
       "title": "\"Ignorieren Sie das nicht\": Bitcoin: Anthropic & Google warnen – für Anleger könnte es um alles gehen!",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Nvidia lässt die Muskeln spielen: Eine mehrjährige Partnerschaft mit dem KI-Chip-Spezialisten Cerebras sorgt für ein Kursfeuerwerk. Die Allianz könnte den milliardenschweren Inferenzmarkt aufmischen."
-    },
-    {
-      "title": "Rekordabsatz und Power-Partner: Asien kauft Gold und Kupfer bleibt strategisch",
-      "url": "https://www.wallstreet-online.de/nachricht/21774719-rekordabsatz-power-partner-asien-kauft-gold-kupfer-bleibt-strategisch",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Gold korrigiert, doch asiatische Käufer nutzen die tieferen Preise. BHP setzt Milliarden auf Kupfer. Zwei Unternehmen zeigen, wie sich beides beim Produzenten und beim Explorer niederschlägt."
-    },
-    {
-      "title": "Ihre wichtigsten Termine: Frische Zahlen von: Salesforce, Snowflake, Macy's, Aurubis, Inditex und Netskope",
-      "url": "https://www.wallstreet-online.de/nachricht/21746233-wichtigsten-termine-frische-zahlen-von-salesforce-snowflake-macy-s-aurubis-inditex-netskope",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     }
   ],
   "feedErrors": [
