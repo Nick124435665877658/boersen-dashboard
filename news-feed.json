@@ -1,11 +1,39 @@
 {
-  "fetchedAt": "2026-12-04T16:38:43.229700+00:00",
+  "fetchedAt": "2026-12-04T17:38:06.463090+00:00",
   "articles": [
+    {
+      "title": "DAX im Plus: Rheinmetall steigt, Siemens Energy und Infineon schwächeln, Singulus hebt ab",
+      "url": "https://www.deraktionaer.de/artikel/aktien/dax-im-plus-rheinmetall-steigt-siemens-energy-und-infineon-schwaecheln-singulus-hebt-ab-20461682.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 17:33:00 GMT",
+      "description": "    Nach einer kurzen Pause am Donnerstag hat der Dax am Freitag seine Erholung vom Rückschlag im November fortgesetzt. Rückenwind kam von überraschend schwachen Beschäftigungszahlen aus den USA. Sie dämpften am Markt die Sorge vor weiter steigenden Zinsen.  "
+    },
+    {
+      "title": "Nvidia: Trump fordert Ende von Huangs Befragungen",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-trump-fordert-ende-von-huangs-befragungen-20461635.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 17:02:00 GMT",
+      "description": "    US-Präsident Donald Trump sagte am Freitag, die deutliche Aussage von Nvidia-Chef Jensen Huang im Senat habe „nichts Kriminelles“ gezeigt. Zugleich erklärte Trump, der Kongress solle seine Anhörungen beenden, damit Huang „wieder an die Arbeit gehen kann“.  "
+    },
+    {
+      "title": "KI-Agent greift unser Geld an",
+      "url": "https://www.deraktionaer.de/artikel/aktien/ki-agent-greift-unser-geld-an--20461575.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 17:00:00 GMT",
+      "description": "   Bereits im Jahr 2023 hat Warren Buffett in einem Interview gesagt, dass die US-Holding Berkshire „für die Ewigkeit“ gebaut sei. Er habe den Konzern stets so geführt, dass Berkshire in einer schweren Krise „als Letzter übrig bleibt“.  "
+    },
+    {
+      "title": "BYD-CIO: \"Übernahmen sind sehr wahrscheinlich\"",
+      "url": "https://www.deraktionaer.de/artikel/aktien/byd-cio-uebernahmen-sind-sehr-wahrscheinlich-20460852.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 16:18:00 GMT",
+      "description": "   Es ist längst kein Geheimnis mehr, dass BYD im Ausland kräftig wachsen möchte. Nachdem der chinesische EV-Primus über Jahre hinweg fast ausschließlich auf Wachstum aus eigener Kraft gesetzt hatte, justiert das Management die Strategie nun nach, um dieses Ziel zu erreichen.  "
+    },
     {
       "title": "Dow im Plus, Nasdaq verliert deutlich: Bitcoin, Nvidia, SentinelOne und Microsoft im Fokus",
       "url": "https://www.deraktionaer.de/artikel/aktien/nasdaq-20461622.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 16:18:00 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 16:04:00 GMT",
       "description": "    Nach der jüngsten Erholung haben US-Technologieaktien am Freitag wieder kräftig nachgegeben. Anleger reagierten auf einen kritischen Bericht über OpenAI und die anhaltenden Turbulenzen an der Spitze von Nvidia. Damit rückten Zweifel an den Wachstumsaussichten des KI-Geschäfts erneut in den Vordergrund.  "
     },
     {
@@ -16,18 +44,18 @@
       "description": "   Michael Kuhn von Deutsche Bank Research hat sich aus aktuellem Anlass mit der Aktie von Singulus beschäftigt. Das Fazit des Analysten kann sich sehen lassen: In seiner Kaufempfehlung nennt er ein Kursziel von 82 Euro und sieht damit annäherndes Verdreifachungspotenzial für die Aktie des Spezialmaschinenbauers aus Kahl am Main.  "
     },
     {
-      "title": "Nvidia bricht ein – aber diese Zahl macht Mut",
-      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-bricht-ein-aber-diese-zahl-macht-mut-20461522.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 15:23:00 GMT",
-      "description": "   Die Euphorie über das Huang-Comeback ist verflogen. Nvidia steht auch am Freitag unter Druck – die Aktie verliert acht Prozent. Die harte Anhörung des CEO macht den Anlegern Sorgen. Was zudem belastet: die OpenAI-News und die Meldung, dass Nvidia den 10-Q-Bericht verschiebt.  "
-    },
-    {
       "title": "Das Buffett-Vermächtnis: André Fischer warnt vor dem Börsenjahr 2027",
       "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/das-buffett-vermaechtnis-andr-fischer-warnt-vor-dem-boersenjahr-2027-20461570.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Fri, 04 Dec 2026 15:11:53 GMT",
       "description": "   Das Orakel von Omaha ist verstummt. Doch welche Warnsignale hinterlässt die Börsenlegende? Und steht Anlegern 2027 eine gefährliche Zeit bevor?  "
+    },
+    {
+      "title": "Nvidia bricht ein – aber diese Zahl macht Mut",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-bricht-ein-aber-diese-zahl-macht-mut-20461522.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 04 Dec 2026 14:40:00 GMT",
+      "description": "   Die Euphorie über das Huang-Comeback ist verflogen. Nvidia steht auch am Freitag unter Druck – die Aktie verliert acht Prozent. Die harte Anhörung des CEO macht den Anlegern Sorgen. Was zudem belastet: die OpenAI-News und die Meldung, dass Nvidia den 10-Q-Bericht verschiebt.  "
     },
     {
       "title": "BYD-Aktie unter Druck",
@@ -44,32 +72,25 @@
       "description": "   Die früheren Stärken – Marke, Qualität und Verbrenner-Know-how – reichen im Elektroauto-Zeitalter für Volkswagen nicht mehr aus. Chinesische Hersteller haben sich insbesondere bei Elektrofahrzeugen, Software und digitalen Funktionen erhebliche Wettbewerbsvorteile erarbeitet.  "
     },
     {
-      "title": "Wall Street: Die frischen Zahlen sind da – mit Einordnung",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/wall-street-die-frischen-zahlen-sind-da-mit-einordnung-20461429.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 13:44:00 GMT",
-      "description": "   Der US-Arbeitsmarkt hat im November unter dem Strich 6.000 Stellen außerhalb der Landwirtschaft verloren. Das meldete das Bureau of Labor Statistics (BLS) gerade. Volkswirte hatten mit einem Plus von 90.000 gerechnet. Die Zahl liegt damit 96.000 Stellen unter der Prognose.  "
+      "title": "Gigantische Vorkommen: Indonesien startet bei Seltenen Erden durch – Chance für Europa?",
+      "url": "https://www.wallstreet-online.de/nachricht/21793310-gigantische-vorkommen-indonesien-seltenen-erden-chance-europa",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Indonesien meldet gewaltige Rohstofffunde. Nach dem Siegeszug auf dem Nickelmarkt könnte das Land nun auch bei Seltenen Erden eine Schlüsselrolle spielen – mit weitreichenden Folgen für China und den Westen."
     },
     {
-      "title": "Death Cross! Panikverkäufe bei Strategy",
-      "url": "https://www.deraktionaer.de/artikel/technische-analyse/strategy-anleger-in-alarmstimmung-death-cross-ausgeloest-20461388.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 13:30:00 GMT",
-      "description": "   Die Strategy-Aktie bricht um 15 Prozent ein und liefert zugleich ein starkes Verkaufssignal: Das Death Cross ist da. Das Papier notiert nur noch bei knapp 71 Dollar und damit rund 80 Prozent unter dem Hoch von 2025. DER AKTIONÄR zeigt, welche Marken jetzt entscheidend sind.  "
+      "title": "Nach drei Jahren Talfahrt: Autobauer vor möglichem Comeback in 2027",
+      "url": "https://www.wallstreet-online.de/nachricht/21792713-jahren-talfahrt-autobauer-moeglichem-comeback-2027",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die großen deutschen Autokonzerne haben einen heftigen Börseneinbruch hinter sich. Doch steigende Nachfrage, neue EU-Handelsbarrieren und der extreme Pessimismus der Anleger eröffnen interessante Chancen für 2027."
     },
     {
-      "title": "Rheinmetall-Aktie an der DAX-Spitze: Kommt jetzt das neue Kaufsignal?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/rheinmetall-aktie-an-der-dax-spitze-kommt-jetzt-das-neue-kaufsignal-20461282.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 11:01:00 GMT",
-      "description": "   Die Rheinmetall-Aktie hat ihre zuletzt ins Stocken geratene Erholung zum Wochenausklang fortgesetzt. Mit einem Plus von 3,5 Prozent übernahm das Papier von Deutschlands größtem Rüstungskonzern am Freitag die Spitzenposition im ansonsten kaum bewegten Leitindex DAX.  "
-    },
-    {
-      "title": "Comeback mit Hightech-Faktor: Startschuss für neue Kursfantasie?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/comeback-mit-hightech-faktor-startschuss-fuer-neue-kursfantasie-20461262.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 10:55:00 GMT",
-      "description": "   Die Korrektur von rund 15 Prozent hat den Höhenflug zunächst gebremst. Doch an der 200-Tage-Linie fand die Aktie Halt: In der vergangenen Woche drehte sie nahezu punktgenau an dieser viel beachteten Marke nach oben. Jetzt beginnt eine der stärksten saisonalen Phasen des Jahres.  "
+      "title": "Korrektur: Nvidia vor dem nächsten Absturz – Warum die Aktie unter 100 USD fallen könnte",
+      "url": "https://www.wallstreet-online.de/nachricht/21793796-korrektur-nvidia-naechsten-absturz-aktie-100-usd-fallen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Exportskandal und drohendes Ende der KI-Euphorie. Nvidia könnte vor einem Absturz in zweistellige Kursregionen stehen."
     },
     {
       "title": "Novo Nordisk unter Druck: Eli Lilly greift im China-Boom nach einem entscheidenden Vorteil",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Fast zwölf Stunden Anhörung, acht Anwälte und ein schwerer Vorwurf: Brian Mast wirft Nvidia-Chef Jensen Huang bewusstes Wegsehen vor. Zudem sorgt eine Spende während der Prüfung der Chip-Exportpolitik für weitere Fragen."
-    },
-    {
-      "title": "Wird der Wall Street fehlen: Warren Buffett ist tot, doch die Legende lebt weiter!",
-      "url": "https://www.wallstreet-online.de/nachricht/21777812-wall-street-fehlen-warren-buffett-tot-legende-lebt-weiter",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Im hohen Alter von 96 ist Warren Buffett nach Angaben von Berkshire Hathaway am Dienstag verstorben. An der Wall Street wird er jedoch auf ewig weiterleben."
-    },
-    {
-      "title": "Doppeltes Kaufsignal: Palantir hat das Erfolgsrezept für den KI-Boom gefunden",
-      "url": "https://www.wallstreet-online.de/nachricht/21774857-doppeltes-kaufsignal-palantir-erfolgsrezept-ki-boom-gefunden",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Gleich zwei Investmentbanken sprechen sich für einen Kauf der Palantir-Aktie aus. Analysten sehen einen kaum kopierbaren Vorteil."
-    },
-    {
-      "title": "Angriff auf AWS & Google!: Diesen Glanz hat Nvidia nicht verloren – Cerebras-Aktie hebt ab!",
-      "url": "https://www.wallstreet-online.de/nachricht/21775301-angriff-aws-google-glanz-nvidia-verloren-cerebras-aktie-hebt-ab",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nvidia lässt die Muskeln spielen: Eine mehrjährige Partnerschaft mit dem KI-Chip-Spezialisten Cerebras sorgt für ein Kursfeuerwerk. Die Allianz könnte den milliardenschweren Inferenzmarkt aufmischen."
     }
   ],
   "feedErrors": [
