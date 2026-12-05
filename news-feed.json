@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-05T08:59:20.508220+00:00",
+  "fetchedAt": "2026-12-05T10:00:15.570723+00:00",
   "articles": [
+    {
+      "title": "Geht Oracle pleite?",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/geht-oracle-pleite-20458912.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "description": "   Das milliardenschwere Stargate-Bündnis soll Amerikas KI-Vorsprung sichern. Doch an der Börse ist die erste Euphorie längst verpufft und die Oracle-Aktie steht massiv unter Druck.  "
+    },
+    {
+      "title": "Cannabis-Hype war nur Schall und Rauch",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/cannabis-hype-war-nur-schall-und-rauch-20458884.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "description": "   Auf die Kursrekorde der Cannabis-Aktien 2018 folgte der Crash. Heute sind die Aktien extrem im Minus, Erwartungen waren überzogen.  "
+    },
     {
       "title": "Kering: Milliarden-Plan gegen die Gucci-Krise – reicht das?",
       "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/kering-milliarden-plan-gegen-die-gucci-krise-reicht-das-20461217.html?feed=directrssfeed",
@@ -58,25 +72,18 @@
       "description": "    Die Sorge vor Sicherheitslücken bei Kryptowährungen hat den Bitcoin am Freitag weiter belastet. Erstmals seit mehr als zwei Jahren fiel der Kurs unter die psychologisch wichtige Marke von 50.000 Dollar.  Auf der Handelsplattform Bitstamp sank Bitcoin am Abend zeitweise auf 49.  "
     },
     {
-      "title": "Silber: Die Kapitulation",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/silber-die-kapitulation-20458759.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 18:44:00 GMT",
-      "description": "   Silver verliert rund 70 Prozent in zehn Monaten. Die Bullen haben kapituliert. Eine riesige Chance.  "
-    },
-    {
-      "title": "Death Cross! Panikverkäufe bei Strategy",
-      "url": "https://www.deraktionaer.de/artikel/technische-analyse/strategy-anleger-in-alarmstimmung-death-cross-ausgeloest-20461388.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 18:36:00 GMT",
-      "description": "   Die Strategy-Aktie bricht um 15 Prozent ein und liefert zugleich ein starkes Verkaufssignal: Das Death Cross ist da. Das Papier notiert nur noch bei knapp 71 Dollar und damit rund 80 Prozent unter dem Hoch von 2025. DER AKTIONÄR zeigt, welche Marken jetzt entscheidend sind.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Goldrausch: Meinung: Anthropic, OpenAI und Co. – Das Milliardengeschäft mit der Angst",
+      "url": "https://www.wallstreet-online.de/nachricht/21796187-goldrausch-meinung-anthropic-openai-co-milliardengeschaeft-angst",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die KI-Branche entdeckt Cybersicherheit als Milliardenmarkt. Der Investitionswahnsinn nimmt dabei immer absurdere Züge an."
     },
     {
       "title": "SMI und ATX - bei Holcim baut sich etwas auf",
@@ -156,8 +163,8 @@
       "description": "Indonesien meldet gewaltige Rohstofffunde. Nach dem Siegeszug auf dem Nickelmarkt könnte das Land nun auch bei Seltenen Erden eine Schlüsselrolle spielen – mit weitreichenden Folgen für China und den Westen."
     },
     {
-      "title": "Nach drei Jahren Talfahrt: Autobauer vor möglichem Comeback in 2027",
-      "url": "https://www.wallstreet-online.de/nachricht/21792713-jahren-talfahrt-autobauer-moeglichem-comeback-2027",
+      "title": "Nach drei Jahren Talfahrt: Deutsche Autobauer stehen vor Comeback in 2027",
+      "url": "https://www.wallstreet-online.de/nachricht/21792713-jahren-talfahrt-deutsche-autobauer-stehen-comeback-2027",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die großen deutschen Autokonzerne haben einen heftigen Börseneinbruch hinter sich. Doch steigende Nachfrage, neue EU-Handelsbarrieren und der extreme Pessimismus der Anleger eröffnen interessante Chancen für 2027."
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Cisco und Thales Alenia Space wollen Europas erste Recheninfrastruktur im All entwickeln. Bis Anfang der 2030er-Jahre soll das Projekt einsatzbereit sein."
-    },
-    {
-      "title": "Vor Warren Buffetts Tod: Bei diesen Aktien griff Berkshire zu",
-      "url": "https://www.wallstreet-online.de/nachricht/21779156-warren-buffetts-tod-aktien-griff-berkshire",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Berkshire stockte vor Warren Buffetts Tod mehrere Beteiligungen auf. Ein Unternehmen war neu im Depot, bei einem anderen wurde der Bestand fast verdoppelt. Diese vier Aktien standen im Fokus."
     }
   ],
   "feedErrors": [
