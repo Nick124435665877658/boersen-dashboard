@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-05T05:36:22.111915+00:00",
+  "fetchedAt": "2026-12-05T06:34:23.917233+00:00",
   "articles": [
+    {
+      "title": "Türchen 5 – 5 % auf TSI Premium",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/tuerchen-5-5-auf-tsi-premium-20453844.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sat, 05 Dec 2026 06:00:00 GMT",
+      "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Hinter Türchen 5 erwartet Sie ein Angebot für Ihre Adventszeit: Sie erhalten 5 % Rabatt auf TSI Premium im Monats- oder Jahresabo. Entdecken Sie die Möglichkeiten und finden Sie heraus, welche Laufzeit zu Ihnen passt.  "
+    },
     {
       "title": "Schlussglocke: Dow und Nasdaq sinken, Bitcoin, Nvidia und OpenAI bereiten Sorgen",
       "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-20461772.html?feed=directrssfeed",
@@ -65,11 +72,11 @@
       "description": "   Stanley Druckenmiller trennte sich im dritten Quartal 2026 – noch vor den Abstürzen im Tech- und KI-Sektor – vollständig von den Tech-Werten AMD, Sandisk und Alphabet. Parallel hierzu stieß der Starinvestor über sein Duquesne Family Office aber auch die Beteiligungen an Kupfer-, Stahl- und Aluminiumkonzernen ab.  "
     },
     {
-      "title": "DAX im Plus: Rheinmetall steigt, Siemens Energy und Infineon schwächeln, Singulus hebt ab",
-      "url": "https://www.deraktionaer.de/artikel/aktien/dax-im-plus-rheinmetall-steigt-siemens-energy-und-infineon-schwaecheln-singulus-hebt-ab-20461682.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 17:33:00 GMT",
-      "description": "    Nach einer kurzen Pause am Donnerstag hat der Dax am Freitag seine Erholung vom Rückschlag im November fortgesetzt. Rückenwind kam von überraschend schwachen Beschäftigungszahlen aus den USA. Sie dämpften am Markt die Sorge vor weiter steigenden Zinsen.  "
+      "title": "Community Rückblick: wO-Nutzer zu Anhörung von Jensen Huang: \"Das war ein ganz erbärmlicher Eiertanz\"",
+      "url": "https://www.wallstreet-online.de/nachricht/21793016-community-rueckblick-wo-nutzer-anhoerung-jensen-huang-das-erbaermlicher-eiertanz",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Jensen Huang vor dem US-Kongress: Während einige wO-Nutzer seinen Auftritt feiern, fordern andere seinen Rücktritt. Im Nvidia-Forum gehen die Meinungen über die Glaubwürdigkeit des CEO weit auseinander."
     },
     {
       "title": "Kurssturz: Meinung: Bitcoin unter 49.000 – Warum nach dem Crash 200.000 USD drin sind",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "BYD nimmt Abschied von Warren Buffett. Seine legendäre China-Wette wurde zum Milliarden-Erfolg. Doch nach dem vollständigen Ausstieg nahm die Aktie eine bittere Wendung – mit schmerzhaften Folgen für spätere Anleger."
-    },
-    {
-      "title": "Ölpreis zieht an: Brent schießt über die 200-Tage-Linie – geht es jetzt noch weiter hoch?",
-      "url": "https://www.wallstreet-online.de/nachricht/21778568-oelpreis-an-brent-schiesst-200-tage-linie-hoch",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Neue Spannungen und Tankerangriffe in der Straße von Hormus lassen die Ölpreise wieder steigen. Jetzt könnte auch noch technischer Rückenwind dazukommen."
     }
   ],
   "feedErrors": [
