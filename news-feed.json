@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T10:00:15.570723+00:00",
+  "fetchedAt": "2026-12-05T11:00:18.422601+00:00",
   "articles": [
     {
       "title": "Geht Oracle pleite?",
@@ -77,6 +77,20 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Das entscheidet über ALLES! | Wochenbriefing",
+      "url": "https://www.wallstreet-online.de/nachricht/21796514-entscheidet-alles-wochenbriefing",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Markt verkauft wieder einmal panisch die Chipwerte und den KI-Trade. Aber ist das wirklich begründet oder herrscht noch immer Panik?"
+    },
+    {
+      "title": "Margin-Call erhalten: Trump Media muss Millionen zahlen, um Bitcoin-Zwangsverkäufe zu verhindern!",
+      "url": "https://www.wallstreet-online.de/nachricht/21796490-margin-call-erhalten-trump-media-millionen-zahlen-bitcoin-zwangsverkaeufe-verhindern",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Laut Bloomberg verlor die Familie Trump zuletzt 650 Millionen US-Dollar auf dem Papier, Bitcoin brach binnen eines Tages um 11,5 Prozent ein. Hält der Crash an, droht eine Margin- und Liquidationsspirale."
     },
     {
       "title": "Goldrausch: Meinung: Anthropic, OpenAI und Co. – Das Milliardengeschäft mit der Angst",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Infineon hat sich vom Hoch fast halbiert, Take-Two spielt mit GTA 6 am ersten Tag knapp 4 Milliarden Dollar ein. Benjamin Feingold von IK Invest zeigt, mit welchen Scheinen Anleger jetzt auf beide Aktien setzen können."
-    },
-    {
-      "title": "Die mächtigsten Männer trauern: Warren Buffett: Er prägte Börsenlegenden – jetzt packen sie aus!",
-      "url": "https://www.wallstreet-online.de/nachricht/21780320-maechtigsten-maenner-trauern-warren-buffett-praegte-boersenlegenden-packen-aus",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Von Michael Burry über Bill Gates bis Ray Dalio: Die Finanzelite nimmt Abschied von Warren Buffett. Ihre außergewöhnlich persönlichen Bekenntnisse zeigen, wie tief er selbst die größten Börsenstars geprägt hat."
-    },
-    {
-      "title": "Cisco und Thales kooperieren: Rechenzentren im All: Europas nächste KI-Revolution?",
-      "url": "https://www.wallstreet-online.de/nachricht/21779045-cisco-thales-kooperieren-rechenzentren-all-europas-ki-revolution",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Cisco und Thales Alenia Space wollen Europas erste Recheninfrastruktur im All entwickeln. Bis Anfang der 2030er-Jahre soll das Projekt einsatzbereit sein."
     }
   ],
   "feedErrors": [
