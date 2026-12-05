@@ -107,13 +107,33 @@ footer.bottom .nav,footer.bottom .nav button{position:relative;z-index:21;pointe
 details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color:#b8d2f6;padding:2px 0 6px}
 .news-disclaimer{font-size:11px;color:var(--muted);line-height:1.4;margin-top:10px}
 .news-refresh:disabled{opacity:.55;cursor:default}
+/* Login und Konto */
+.header-right{display:flex;flex-direction:column;align-items:flex-end;gap:5px;min-width:0}
+.user-line{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.user-line button{padding:5px 10px;font-size:12px;border-radius:9px}
+#userEmail{max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.save-state.saved{color:var(--green)}.save-state.error{color:var(--red);font-weight:700}
+.login-overlay{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;padding:20px;background:var(--bg)}
+.login-overlay.show{display:flex}
+.login-box{width:min(100%,430px);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px;box-shadow:0 18px 60px #0007}
+.login-box h2{margin:6px 0 0;font-size:24px}
+.login-box p{margin:0;line-height:1.5;font-size:14px}
+.login-box label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)}
+.login-box input{padding:12px;border-radius:11px;border:1px solid var(--line);background:#0b1423;color:#fff;font-size:16px}
+.login-box button[type=submit]{margin-top:4px;padding:12px;background:#245c49;border-color:#37d39a;font-weight:700}
+.login-box button:disabled{opacity:.6;cursor:default}
+.login-error{min-height:20px;font-size:13px;color:#ffb0b8;line-height:1.4}
+.login-checking{display:none;color:var(--muted)}
+.login-overlay.checking .login-checking{display:block}
+.login-overlay.checking .login-box>:not(.brand):not(.login-checking){display:none}
+@media(max-width:700px){#userEmail{display:none}}
 @media(max-width:700px){.news-grid{grid-template-columns:1fr}.news-panel{padding:11px}.news-section{padding:10px}.total{padding:13px;gap:8px}.total-values{gap:10px}.total-value-block>small{font-size:9px;line-height:1.3}.total strong{font-size:clamp(18px,4.5vw,28px)}.total .note{display:none}}
 
 </style>
 </head>
 <body>
 <div id="app">
-<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 19.11.26-B</span></div></div><div id="status">Lade Kurse …</div></header>
+<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 05.12.26-A</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
 <main id="pages">
 <section class="page active" id="overview">
  <div class="overview-top"><div><h1>Mein Depot</h1><div class="muted">Bestand und Investment-Watchlist</div><div class="mode-switch"><button id="modeBestand" class="active">Bestand sehen</button><button id="modePlan">Invest planen</button><button id="modeFavorites">Favoriten auswählen</button></div></div><button id="refresh">↻ Aktualisieren</button></div>
@@ -131,7 +151,20 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
   <button id="alertClose">Alles klar</button>
  </div>
 </div>
+<div id="loginOverlay" class="login-overlay show checking" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+ <form id="loginForm" class="login-box" autocomplete="on">
+  <div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div>
+  <div class="login-checking">Prüfe Anmeldung …</div>
+  <h2 id="loginTitle">Anmelden</h2>
+  <p class="muted">Mit deinem BLANKMANN-Konto, also dem gleichen Login wie im Essensplaner. Deine Anteile, Einstiegskurse und Favoriten werden in deinem Konto gespeichert, nicht auf diesem Gerät.</p>
+  <label>E-Mail<input id="loginEmail" name="email" type="email" autocomplete="username" inputmode="email" required></label>
+  <label>Passwort<input id="loginPassword" name="password" type="password" autocomplete="current-password" required></label>
+  <button type="submit" id="loginSubmit">Anmelden</button>
+  <div id="loginError" class="login-error" role="alert"></div>
+ </form>
+</div>
 <script src="https://unpkg.com/lightweight-charts@4.2.2/dist/lightweight-charts.standalone.production.js"></script>
+<script src="vendor/supabase-2.120.0.js"></script>
 <script>
 const assets=[{"id":"QBTS","name":"D-Wave Quantum","symbol":"QBTS","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"ADN1","name":"adesso","symbol":"ADN1.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"ADS","name":"Adidas","symbol":"ADS.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"ADBE","name":"Adobe","symbol":"ADBE","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"ABNB","name":"Airbnb","symbol":"ABNB","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"AIR","name":"Airbus","symbol":"AIR.PA","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"BABA","name":"Alibaba","symbol":"BABA","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"0241","name":"Alibaba Health","symbol":"0241.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"ALV","name":"Allianz","symbol":"ALV.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"GOOGL","name":"Alphabet","symbol":"GOOGL","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"AMZN","name":"Amazon","symbol":"AMZN","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"AMC","name":"AMC Entertainment","symbol":"AMC","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"AMD","name":"AMD","symbol":"AMD","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"AMKBY","name":"A.P. Møller-Mærsk B","symbol":"MAERSK-B.CO","currency":"DKK","fx":"DKKEUR=X","kind":"stock","category":"Aktien"},{"id":"AMKA","name":"A.P. Møller-Mærsk A","symbol":"MAERSK-A.CO","currency":"DKK","fx":"DKKEUR=X","kind":"stock","category":"Aktien"},{"id":"ASML","name":"ASML","symbol":"ASML","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"T","name":"AT&T","symbol":"T","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"ADSK","name":"Autodesk","symbol":"ADSK","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"BIDU","name":"Baidu","symbol":"BIDU","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"3988","name":"Bank of China","symbol":"3988.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"BAYN","name":"Bayer","symbol":"BAYN.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"BYND","name":"Beyond Meat","symbol":"BYND","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"BLK","name":"BlackRock","symbol":"BLK","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"BMW","name":"BMW","symbol":"BMW.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"BA","name":"Boeing","symbol":"BA","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"BP","name":"BP","symbol":"BP.L","currency":"GBP","fx":"GBPEUR=X","kind":"stock","category":"Aktien"},{"id":"1211","name":"BYD","symbol":"1211.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"WEED","name":"Canopy Growth","symbol":"WEED","currency":"CAD","fx":"CADEUR=X","kind":"stock","category":"Aktien"},{"id":"AFX","name":"Carl Zeiss Meditec","symbol":"AFX.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"CVNA","name":"Carvana","symbol":"CVNA","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"CAT","name":"Caterpillar","symbol":"CAT","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"1378","name":"China Hongqiao Group","symbol":"1378.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"CMG","name":"Chipotle Mexican Grill","symbol":"CMG","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"CSCO","name":"Cisco","symbol":"CSCO","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"KO","name":"Coca-Cola","symbol":"KO","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"CON","name":"Continental","symbol":"CON.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"CROX","name":"Crocs","symbol":"CROX","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"CRWD","name":"CrowdStrike","symbol":"CRWD","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"EVD","name":"CTS Eventim","symbol":"EVD.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"DTG","name":"Daimler Truck","symbol":"DTG.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"DAC","name":"Danaos","symbol":"DAC","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"DSY","name":"Dassault Systèmes","symbol":"DSY.PA","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"DHL","name":"DHL Group","symbol":"DHL.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"DTE","name":"Deutsche Telekom","symbol":"DTE.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"DPZ","name":"Domino's Pizza","symbol":"DPZ","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"0489","name":"Dongfeng Motor Group","symbol":"0489.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"DUE","name":"Dürr","symbol":"DUE.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"EGO","name":"Eldorado Gold","symbol":"EGO","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"RACE","name":"Ferrari","symbol":"RACE","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"GME","name":"GameStop","symbol":"GME","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"GELY","name":"Geely Automobile","symbol":"0175.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"GT","name":"Goodyear","symbol":"GT","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"2238","name":"Guangzhou Automobile","symbol":"2238.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"HLAG","name":"Hapag-Lloyd","symbol":"HLAG.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"HOG","name":"Harley-Davidson","symbol":"HOG","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"HEN3","name":"Henkel Vz.","symbol":"HEN3.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"HAG","name":"Hensoldt","symbol":"HAG.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"RMS","name":"Hermès","symbol":"RMS.PA","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"BOSS","name":"Hugo Boss","symbol":"BOSS.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"HUSQ","name":"Husqvarna B","symbol":"HUSQ-B.ST","currency":"SEK","fx":"SEKEUR=X","kind":"stock","category":"Aktien"},{"id":"IBM","name":"IBM","symbol":"IBM","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"INGA","name":"ING Group","symbol":"INGA.AS","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"INTC","name":"Intel","symbol":"INTC","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"IONQ","name":"IonQ","symbol":"IONQ","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"JD","name":"JD.com","symbol":"9618.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"JPM","name":"JPMorgan Chase","symbol":"JPM","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"KMB","name":"Kimberly-Clark","symbol":"KMB","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"KDK","name":"Kodiak Copper","symbol":"KDK.V","currency":"CAD","fx":"CADEUR=X","kind":"stock","category":"Aktien"},{"id":"PNG","name":"Kraken Robotics","symbol":"PNG.V","currency":"CAD","fx":"CADEUR=X","kind":"stock","category":"Aktien"},{"id":"0992","name":"Lenovo","symbol":"0992.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"LIN","name":"Linde","symbol":"LIN","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"LMT","name":"Lockheed Martin","symbol":"LMT","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"LCID","name":"Lucid","symbol":"LCID","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"MC","name":"LVMH","symbol":"MC.PA","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"6586","name":"Makita","symbol":"6586.T","currency":"JPY","fx":"JPYEUR=X","kind":"stock","category":"Aktien"},{"id":"MCD","name":"McDonald's","symbol":"MCD","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"MCK","name":"McKesson","symbol":"MCK","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"MBG","name":"Mercedes-Benz Group","symbol":"MBG.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"META","name":"Meta Platforms","symbol":"META","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"MP","name":"MP Materials","symbol":"MP","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"ML","name":"Michelin","symbol":"ML.PA","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"MVST","name":"Microvast","symbol":"MVST","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"MRNA","name":"Moderna","symbol":"MRNA","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"3350","name":"Metaplanet","symbol":"3350.T","currency":"JPY","fx":"JPYEUR=X","kind":"stock","category":"Aktien"},{"id":"NVDA","name":"NVIDIA","symbol":"NVDA","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"OPRA","name":"Opera","symbol":"OPRA","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"ORCL","name":"Oracle","symbol":"ORCL","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"OEL","name":"Otto Energy","symbol":"OEL.AX","currency":"AUD","fx":"AUDEUR=X","kind":"stock","category":"Aktien"},{"id":"PLTR","name":"Palantir","symbol":"PLTR","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"PK","name":"Park Hotels & Resorts","symbol":"PK","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"1913","name":"Prada","symbol":"1913.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"PSM","name":"ProSiebenSat.1","symbol":"PSM.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"PUM","name":"Puma","symbol":"PUM.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"QUBT","name":"Quantum Computing Inc.","symbol":"QUBT","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"QNC","name":"Quantum eMotion","symbol":"34Q0.F","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"R3NK","name":"RENK Group","symbol":"R3NK.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"RHM","name":"Rheinmetall","symbol":"RHM.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"RGTI","name":"Rigetti Computing","symbol":"RGTI","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"RIO","name":"Rio Tinto","symbol":"RIO","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"RIVN","name":"Rivian","symbol":"RIVN","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"RKLB","name":"Rocket Lab","symbol":"RKLB","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"RR","name":"Rolls-Royce","symbol":"RR.L","currency":"GBP","fx":"GBPEUR=X","kind":"stock","category":"Aktien"},{"id":"RWE","name":"RWE","symbol":"RWE.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"SAAB","name":"Saab B","symbol":"SAAB-B.ST","currency":"SEK","fx":"SEKEUR=X","kind":"stock","category":"Aktien"},{"id":"005930","name":"Samsung Electronics","symbol":"005930.KS","currency":"KRW","fx":"KRWEUR=X","kind":"stock","category":"Aktien"},{"id":"SAP","name":"SAP","symbol":"SAP.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"SHOP","name":"Shopify","symbol":"SHOP","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"SW","name":"Smith & Wesson","symbol":"SWBI","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"SPOT","name":"Spotify","symbol":"SPOT","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"STM","name":"Stabilus","symbol":"STM.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"SBUX","name":"Starbucks","symbol":"SBUX","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"STLAM","name":"Stellantis","symbol":"STLAM.MI","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"SYR","name":"Steyr Motors","symbol":"SYR.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"SNPS","name":"Synopsys","symbol":"SNPS","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"TTWO","name":"Take-Two Interactive","symbol":"TTWO","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"0700","name":"Tencent Holdings","symbol":"0700.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"TSLA","name":"Tesla","symbol":"TSLA","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"TKA","name":"thyssenkrupp","symbol":"TKA.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"TKMS","name":"TKMS","symbol":"TKMS.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"TM","name":"Toyota","symbol":"TM","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"DJT","name":"Trump Media & Technology","symbol":"DJT","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"TUI1","name":"TUI","symbol":"TUI1.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"UNP","name":"Union Pacific","symbol":"UNP","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"UPS","name":"UPS","symbol":"UPS","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"UNH","name":"UnitedHealth Group","symbol":"UNH","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"VOW3","name":"Volkswagen Vz.","symbol":"VOW3.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"VOLV","name":"Volvo B","symbol":"VOLV-B.ST","currency":"SEK","fx":"SEKEUR=X","kind":"stock","category":"Aktien"},{"id":"VNA","name":"Vonovia","symbol":"VNA.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"VUL","name":"Vulcan Energy Resources","symbol":"VUL.AX","currency":"AUD","fx":"AUDEUR=X","kind":"stock","category":"Aktien"},{"id":"WMT","name":"Walmart","symbol":"WMT","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"1810","name":"Xiaomi","symbol":"1810.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"XPEV","name":"XPeng","symbol":"9868.HK","currency":"HKD","fx":"HKDEUR=X","kind":"stock","category":"Aktien"},{"id":"YUMC","name":"Yum China","symbol":"YUMC","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"ZIM","name":"ZIM Integrated Shipping","symbol":"ZIM","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"NB2","name":"Northern Data","symbol":"NB2.DE","currency":"EUR","fx":"","kind":"stock","category":"Aktien"},{"id":"CRML","name":"Critical Metals Corp.","symbol":"CRML","currency":"USD","fx":"EURUSD=X","kind":"stock","category":"Aktien"},{"id":"URTH","name":"MSCI World (iShares ETF)","symbol":"URTH","currency":"USD","fx":"EURUSD=X","kind":"index","category":"ETFs & Indizes"},{"id":"SPY","name":"S&P 500 (SPDR ETF)","symbol":"SPY","currency":"USD","fx":"EURUSD=X","kind":"index","category":"ETFs & Indizes"},{"id":"QQQ","name":"Nasdaq-100 (Invesco ETF)","symbol":"QQQ","currency":"USD","fx":"EURUSD=X","kind":"index","category":"ETFs & Indizes"},{"id":"KWEB","name":"MSCI China Tech (KraneShares ETF)","symbol":"KWEB","currency":"USD","fx":"EURUSD=X","kind":"index","category":"ETFs & Indizes"},{"id":"REMX","name":"Kritische Metalle (VanEck ETF)","symbol":"REMX","currency":"USD","fx":"EURUSD=X","kind":"index","category":"ETFs & Indizes"},{"id":"CC","name":"Kakao","symbol":"CC=F","currency":"USD","fx":"EURUSD=X","kind":"commodity","category":"Rohstoffe"},{"id":"HG","name":"Kupfer","symbol":"HG=F","currency":"USD","fx":"EURUSD=X","kind":"commodity","category":"Rohstoffe"},{"id":"GC","name":"Gold","symbol":"GC=F","currency":"USD","fx":"EURUSD=X","kind":"commodity","category":"Rohstoffe"},{"id":"PA","name":"Palladium","symbol":"PA=F","currency":"USD","fx":"EURUSD=X","kind":"commodity","category":"Rohstoffe"},{"id":"SI","name":"Silber","symbol":"SI=F","currency":"USD","fx":"EURUSD=X","kind":"commodity","category":"Rohstoffe"}];
 const ranges={ '1D':{period:'1d',interval:'5m'},'1W':{period:'5d',interval:'30m'},'1M':{period:'1mo',interval:'1d'},'1Y':{period:'1y',interval:'1d'},'5Y':{period:'5y',interval:'1wk'} };
@@ -306,9 +339,110 @@ function showSelection(a,value,time){
  }
  el.innerHTML=html;
 }
-let dashboardMode=localStorage.getItem('dashboard_mode')||'bestand';
-function getShares(a){return Number(localStorage.getItem('shares_'+a.id)||0);}
-function isFavorite(a){return localStorage.getItem('favorite_'+a.id)==='1';}
+// ---------- Persönliche Depotdaten im Benutzerkonto (Supabase, Projekt FoodPlanner) ----------
+// Anteile, Einstiegskurse, Favoriten und Ansicht liegen in den Tabellen depot_positions/depot_settings.
+// Zugriff nur auf eigene Zeilen (Row Level Security). Im Browser bleibt nur das Login-Token.
+const SUPABASE_URL='https://rrjsolyytdktfmrykdca.supabase.co';
+const SUPABASE_KEY='sb_publishable_v66KgLKqMrY-UknWgXR-7Q_lDGBHTvF';
+const sb=window.supabase&&window.supabase.createClient
+ ?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:'boersen-dashboard-auth'}})
+ :null;
+let currentUser=null;
+const userData={positions:{},mode:'bestand'};
+let dashboardMode='bestand';
+function position(id){return userData.positions[id]||null;}
+function getShares(a){const p=position(a.id);return p?Number(p.shares)||0:0;}
+function getEntry(a){const p=position(a.id);return p&&p.entry_price!=null?Number(p.entry_price)||0:0;}
+function isFavorite(a){const p=position(a.id);return !!(p&&p.favorite);}
+function parseAmount(value){
+ if(value===''||value==null)return null;
+ const n=Number(String(value).replace(',','.'));
+ return Number.isFinite(n)&&n>=0?n:null;
+}
+function updatePosition(id,patch){
+ const p=userData.positions[id]||{asset_id:id,shares:0,entry_price:null,favorite:false};
+ Object.assign(p,patch);userData.positions[id]=p;queueSave(id);
+}
+const pendingSaves=new Set();let saveTimer=null,saveInFlight=null;
+function setSaveState(state,detail){
+ const el=document.getElementById('saveState');if(!el)return;
+ el.className='save-state '+(state||'');
+ el.textContent={pending:'☁ Änderung …',saving:'☁ speichere …',saved:'☁ gespeichert',error:'⚠ nicht gespeichert'}[state]||'';
+ el.title=detail||'';
+}
+function queueSave(id){
+ pendingSaves.add(id);setSaveState('pending');
+ clearTimeout(saveTimer);saveTimer=setTimeout(flushSaves,700);
+}
+async function flushSaves(){
+ clearTimeout(saveTimer);saveTimer=null;
+ if(saveInFlight)await saveInFlight;
+ if(!pendingSaves.size||!currentUser||!sb)return;
+ const ids=[...pendingSaves];pendingSaves.clear();
+ const rows=ids.map(id=>{const p=userData.positions[id];return {user_id:currentUser.id,asset_id:id,shares:p.shares||0,entry_price:p.entry_price,favorite:!!p.favorite};});
+ setSaveState('saving');
+ saveInFlight=(async()=>{
+  let error=null;
+  try{({error}=await sb.from('depot_positions').upsert(rows,{onConflict:'user_id,asset_id'}));}catch(e){error=e;}
+  if(error){
+   ids.forEach(id=>pendingSaves.add(id));
+   setSaveState('error',(error&&error.message)||String(error));
+   saveTimer=setTimeout(flushSaves,8000);
+  }else if(!pendingSaves.size)setSaveState('saved');
+ })();
+ try{await saveInFlight;}finally{saveInFlight=null;}
+}
+async function saveSettings(){
+ if(!currentUser||!sb)return;
+ setSaveState('saving');
+ let error=null;
+ try{({error}=await sb.from('depot_settings').upsert({user_id:currentUser.id,dashboard_mode:userData.mode},{onConflict:'user_id'}));}catch(e){error=e;}
+ setSaveState(error?'error':(pendingSaves.size?'pending':'saved'),error&&(error.message||String(error)));
+}
+async function loadUserData(){
+ const [pos,set]=await Promise.all([
+  sb.from('depot_positions').select('asset_id,shares,entry_price,favorite'),
+  sb.from('depot_settings').select('dashboard_mode').maybeSingle()
+ ]);
+ if(pos.error)throw pos.error;
+ if(set.error)throw set.error;
+ userData.positions={};
+ (pos.data||[]).forEach(r=>{userData.positions[r.asset_id]={asset_id:r.asset_id,shares:Number(r.shares)||0,entry_price:r.entry_price==null?null:Number(r.entry_price),favorite:!!r.favorite};});
+ userData.mode=set.data&&set.data.dashboard_mode||'bestand';
+ const imported=await importLocalData(!(pos.data||[]).length&&!set.data);
+ dashboardMode=userData.mode;
+ return imported;
+}
+// Einmalige Übernahme der früher lokal gespeicherten Daten, solange das Konto noch leer ist.
+function readLegacyLocalData(){
+ const positions={};let mode=null;
+ try{
+  assets.forEach(a=>{
+   const s=parseAmount(localStorage.getItem('shares_'+a.id)),e=parseAmount(localStorage.getItem('entry_'+a.id)),f=localStorage.getItem('favorite_'+a.id)==='1';
+   if((s&&s>0)||(e&&e>0)||f)positions[a.id]={asset_id:a.id,shares:s||0,entry_price:e&&e>0?e:null,favorite:f};
+  });
+  mode=localStorage.getItem('dashboard_mode');
+ }catch(_){}
+ return {positions,mode};
+}
+function clearLegacyLocalData(){
+ try{Object.keys(localStorage).filter(k=>/^(shares_|entry_|favorite_)/.test(k)||k==='dashboard_mode').forEach(k=>localStorage.removeItem(k));}catch(_){}
+}
+async function importLocalData(accountIsEmpty){
+ const legacy=readLegacyLocalData(),list=Object.values(legacy.positions);
+ if(!accountIsEmpty||(!list.length&&!legacy.mode))return 0;
+ if(list.length){
+  const {error}=await sb.from('depot_positions').upsert(list.map(p=>({...p,user_id:currentUser.id})),{onConflict:'user_id,asset_id'});
+  if(error)throw error;
+ }
+ const mode=['bestand','planen','favoriten'].includes(legacy.mode)?legacy.mode:'bestand';
+ const {error}=await sb.from('depot_settings').upsert({user_id:currentUser.id,dashboard_mode:mode},{onConflict:'user_id'});
+ if(error)throw error;
+ list.forEach(p=>{userData.positions[p.asset_id]=p;});
+ userData.mode=mode;
+ clearLegacyLocalData();
+ return list.length;
+}
 function visibleAssets(){
  if(dashboardMode==='favoriten')return [];
  return dashboardMode==='bestand'?assets.filter(a=>getShares(a)>0):assets.filter(a=>isFavorite(a));
@@ -480,8 +614,9 @@ function buildOverview(){
   const heading=document.createElement('tr');heading.className='category-row';heading.innerHTML=`<td colspan="${columns}">${category} · ${group.length}</td>`;tbody.appendChild(heading);
   group.forEach(a=>{
    const tr=document.createElement('tr');tr.dataset.asset=a.id;
-   const qty=localStorage.getItem('shares_'+a.id)||'';
-   const entry=localStorage.getItem('entry_'+a.id)||'';
+   const saved=position(a.id);
+   const qty=saved&&saved.shares?String(saved.shares):'';
+   const entry=saved&&saved.entry_price!=null?String(saved.entry_price):'';
    const favorite=isFavorite(a);
    let controls;
    if(allMode){
@@ -503,11 +638,11 @@ function buildOverview(){
    tr.innerHTML=`<td><div class="asset-name">${a.name}</div><div class="ticker">${a.symbol}</div></td>
     <td id="ov-price-${a.id}">${lastValues[a.id]==null?'—':eur(lastValues[a.id])}</td>${controls}`;
    const sharesInput=tr.querySelector('.shares');
-   if(sharesInput)sharesInput.addEventListener('input',()=>{localStorage.setItem('shares_'+a.id,sharesInput.value);updatePortfolio();});
+   if(sharesInput)sharesInput.addEventListener('input',()=>{updatePosition(a.id,{shares:parseAmount(sharesInput.value)||0});updatePortfolio();});
    const entryInput=tr.querySelector('.entry-price');
-   if(entryInput)entryInput.addEventListener('input',()=>{localStorage.setItem('entry_'+a.id,entryInput.value);updatePortfolio();});
+   if(entryInput)entryInput.addEventListener('input',()=>{updatePosition(a.id,{entry_price:parseAmount(entryInput.value)});updatePortfolio();});
    const check=tr.querySelector('.favorite-check');
-   check.addEventListener('change',()=>{localStorage.setItem('favorite_'+a.id,check.checked?'1':'0');buildOverview();refreshAll();});
+   check.addEventListener('change',()=>{updatePosition(a.id,{favorite:check.checked});buildOverview();refreshAll();});
    tbody.appendChild(tr);
   });
  });
@@ -523,7 +658,7 @@ function buildOverview(){
  updatePortfolio();
 }
 function changeMode(mode){
- dashboardMode=mode;localStorage.setItem('dashboard_mode',mode);currentPage=0;
+ dashboardMode=mode;userData.mode=mode;saveSettings();currentPage=0;
  buildOverview();showPage(0);refreshAll();
 }
 document.getElementById('modeBestand').onclick=()=>changeMode('bestand');
@@ -536,7 +671,7 @@ function updatePortfolio(){
   const sharesInput=row?.querySelector('input.shares');
   const qty=sharesInput?Number(sharesInput.value||0):getShares(a);
   const entryInput=row?.querySelector('input.entry-price');
-  const entry=entryInput?Number(entryInput.value||0):Number(localStorage.getItem('entry_'+a.id)||0);
+  const entry=entryInput?Number(entryInput.value||0):getEntry(a);
   const price=lastValues[a.id],value=price==null?null:qty*price;
   if(value!=null)total+=value;
   const p=document.getElementById('ov-price-'+a.id),v=document.getElementById('ov-value-'+a.id);
@@ -563,6 +698,7 @@ let alertQueue=[],alertShowing=false;
 function renderAlert(){
  const overlay=document.getElementById('alertOverlay');
  if(!alertQueue.length){overlay.classList.remove('show');alertShowing=false;return;}
+ document.getElementById('alertTitle').textContent='📈 Kursalarm: +5 % in 4 Stunden';
  document.getElementById('alertMessage').textContent=alertQueue.map(x=>x.name+': '+eur(x.price)+' (+'+x.pct.toFixed(2).replace('.',',')+' % in 4 Stunden)').join('\n');
  overlay.classList.add('show');alertShowing=true;
 }
@@ -570,8 +706,8 @@ document.getElementById('alertClose').addEventListener('click',()=>{alertQueue=[
 function checkFourHourAlerts(){
  const fourHours=4*60*60;
  assets.forEach(a=>{
-  const input=document.querySelector('#holdings tr[data-asset="'+a.id+'"] input.shares');
-  const qty=Number(input?.value||0),data=intradayCache[a.id]||[];
+  // Bestand aus dem Konto statt aus dem Eingabefeld: so greift der Alarm auch in der Ansicht „Bestand sehen“.
+  const qty=getShares(a),data=intradayCache[a.id]||[];
   const latest=data[data.length-1];
   if(!(qty>0)||!latest){if(!(qty>0))localStorage.removeItem('alerted_4h_'+a.id);return;}
   const base=nearestValue(data,latest.time-fourHours);
@@ -650,7 +786,7 @@ function nextQuoteBatch(){
  return batch;
 }
 async function refreshAll(manual=false){
- if(refreshInFlight)return;
+ if(refreshInFlight||!currentUser)return;
  refreshInFlight=true;
  const status=document.getElementById('status');
  status.textContent='Aktualisiere Kurse …';
@@ -684,20 +820,94 @@ async function refreshAll(manual=false){
   refreshInFlight=false;
  }
 }
+// ---------- Login ----------
+function showLogin(message){
+ const overlay=document.getElementById('loginOverlay');
+ overlay.classList.remove('checking');overlay.classList.add('show');
+ document.getElementById('loginError').textContent=message||'';
+ document.getElementById('loginSubmit').disabled=false;
+}
+function hideLogin(){document.getElementById('loginOverlay').classList.remove('show','checking');}
+function showNotice(title,message){
+ document.getElementById('alertTitle').textContent=title;
+ document.getElementById('alertMessage').textContent=message;
+ document.getElementById('alertOverlay').classList.add('show');
+}
+function authErrorText(error){
+ const m=String(error&&error.message||error||'');
+ if(/invalid login credentials/i.test(m))return 'E-Mail oder Passwort stimmt nicht.';
+ if(/email not confirmed/i.test(m))return 'Die E-Mail-Adresse ist noch nicht bestätigt.';
+ if(/failed to fetch|networkerror|load failed|network request failed/i.test(m))return 'Keine Verbindung zum Server. Internet prüfen und nochmal versuchen.';
+ if(/rate limit|too many/i.test(m))return 'Zu viele Versuche. Bitte kurz warten.';
+ return m||'Unbekannter Fehler';
+}
+async function startSession(user){
+ if(currentUser&&currentUser.id===user.id)return;
+ currentUser=user;
+ document.getElementById('userEmail').textContent=user.email||'';
+ document.getElementById('status').textContent='Lade deine Depotdaten …';
+ try{
+  const imported=await loadUserData();
+  hideLogin();setSaveState('saved');
+  currentPage=0;buildOverview();showPage(0);
+  document.getElementById('status').textContent=window.LightweightCharts?'Dashboard-Version 05.12.26-A · starte Kursabruf …':'Chart-Bibliothek nicht geladen';
+  if(imported)showNotice('✓ Daten übernommen',imported+' Werte von diesem Gerät sind jetzt in deinem Konto gespeichert. Ab sofort siehst du sie auf jedem Gerät, auf dem du dich anmeldest.');
+  refreshAll();
+  if(!refreshTimer)refreshTimer=setInterval(()=>refreshAll(),30000);
+ }catch(error){
+  currentUser=null;
+  document.getElementById('userEmail').textContent='';
+  showLogin('Deine Depotdaten konnten nicht geladen werden: '+authErrorText(error));
+ }
+}
+function endSession(message){
+ currentUser=null;pendingSaves.clear();clearTimeout(saveTimer);
+ userData.positions={};userData.mode='bestand';dashboardMode='bestand';
+ document.getElementById('userEmail').textContent='';setSaveState('');
+ document.getElementById('status').textContent='Abgemeldet';
+ currentPage=0;buildOverview();showPage(0);
+ showLogin(message);
+}
+document.getElementById('loginForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(!sb){showLogin('Die Login-Bibliothek wurde nicht geladen. Bitte Seite neu laden.');return;}
+ const email=document.getElementById('loginEmail').value.trim(),password=document.getElementById('loginPassword').value;
+ document.getElementById('loginSubmit').disabled=true;
+ document.getElementById('loginError').textContent='Melde an …';
+ let result;
+ try{result=await sb.auth.signInWithPassword({email,password});}catch(error){result={error};}
+ if(result.error||!result.data||!result.data.user){showLogin(authErrorText(result.error));return;}
+ document.getElementById('loginPassword').value='';
+ await startSession(result.data.user);
+});
+document.getElementById('logoutBtn').addEventListener('click',async()=>{
+ await flushSaves();
+ try{if(sb)await sb.auth.signOut({scope:'local'});}catch(_){} // nur dieses Gerät, Essensplaner-Sitzungen bleiben
+ endSession('Du bist abgemeldet.');
+});
+// Offene Änderungen sofort speichern, wenn die Seite in den Hintergrund geht.
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flushSaves();});
+async function initAuth(){
+ if(!sb){showLogin('Die Login-Bibliothek wurde nicht geladen. Bitte Seite neu laden.');return;}
+ // Keine Supabase-Aufrufe direkt im Callback (sonst blockiert die Auth-Sperre), deshalb setTimeout.
+ sb.auth.onAuthStateChange(event=>{
+  if(event==='SIGNED_OUT')setTimeout(()=>{if(currentUser)endSession('Deine Sitzung ist abgelaufen. Bitte melde dich neu an.');},0);
+ });
+ let session=null;
+ try{const {data}=await sb.auth.getSession();session=data&&data.session;}catch(_){}
+ if(session&&session.user)await startSession(session.user);
+ else showLogin();
+}
 renderChartPages();
 buildOverview();
-// Seitenzähler direkt anhand des tatsächlich gespeicherten Bestands initialisieren.
 showPage(0);
-document.getElementById('status').textContent='Dashboard-Version 19.11.26-B geladen · starte Kursabruf …';
-if(!window.LightweightCharts){document.getElementById('status').textContent='Chart-Bibliothek nicht geladen';}
-refreshAll();
-refreshTimer=setInterval(()=>refreshAll(),30000);
+initAuth();
 // Service Worker automatisch aktualisieren; neue Dashboard-Version ohne manuelles Cache-Löschen übernehmen.
 if('serviceWorker'in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload());
  window.addEventListener('load',async()=>{
   try{
-   const reg=await navigator.serviceWorker.register('./sw.js?v=20261119B',{updateViaCache:'none'});
+   const reg=await navigator.serviceWorker.register('./sw.js?v=20261205A',{updateViaCache:'none'});
    await reg.update();
   }catch(e){console.warn('Service-Worker-Update nicht möglich:',e);}
  });
