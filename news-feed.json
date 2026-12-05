@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-05T07:55:36.124407+00:00",
+  "fetchedAt": "2026-12-05T08:59:20.508220+00:00",
   "articles": [
+    {
+      "title": "Kering: Milliarden-Plan gegen die Gucci-Krise – reicht das?",
+      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/kering-milliarden-plan-gegen-die-gucci-krise-reicht-das-20461217.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "description": "   16 schwache Quartale in Folge bei Gucci: Bei Kering liegen die Nerven blank. Die Aktie dümpelt nahe ihrem Tief aus 2017. Mit einer groß angelegten Schmuck-Offensive will Konzernchef Luca de Meo den strauchelnden Luxuskonzern nun wieder auf Kurs bringen.  "
+    },
     {
       "title": "Kommentar: Deutschlands Autoindustrie muss mehr China wagen",
       "url": "https://www.deraktionaer.de/artikel/aktien/kommentar-deutschlands-autoindustrie-muss-mehr-china-wagen-20461383.html?feed=directrssfeed",
@@ -65,11 +72,39 @@
       "description": "   Die Strategy-Aktie bricht um 15 Prozent ein und liefert zugleich ein starkes Verkaufssignal: Das Death Cross ist da. Das Papier notiert nur noch bei knapp 71 Dollar und damit rund 80 Prozent unter dem Hoch von 2025. DER AKTIONÄR zeigt, welche Marken jetzt entscheidend sind.  "
     },
     {
-      "title": "BYD-CIO: \"Übernahmen sind sehr wahrscheinlich\"",
-      "url": "https://www.deraktionaer.de/artikel/aktien/byd-cio-uebernahmen-sind-sehr-wahrscheinlich-20460852.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 18:33:00 GMT",
-      "description": "   Es ist längst kein Geheimnis mehr, dass BYD im Ausland kräftig wachsen möchte. Nachdem der chinesische EV-Primus über Jahre hinweg fast ausschließlich auf Wachstum aus eigener Kraft gesetzt hatte, justiert das Management die Strategie nun nach, um dieses Ziel zu erreichen.  "
+      "title": "Der neue Online Broker - Smartbroker",
+      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "SMI und ATX - bei Holcim baut sich etwas auf",
+      "url": "https://www.wallstreet-online.de/video/21795773-smi-atx-holcim-baut",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "10 % vom Gewinn für Franziskaner Helfen spenden und Spendenquittung bekommen: https://franziskaner-helfen.de/spendenaktionen/?cfd=lxfme\n\n\n  Börsenstammtisch Rheingau-Taunuskreis Mail an info@christophgeyer.de\n\n\n  Link zur unverbindlichen Einladungsmail zur Chart-Show: https://share.hsforms.com/1fweJc8r1SB-T5H33trX-vwt1vcw\n\n\n  Hier finden Sie eine L"
+    },
+    {
+      "title": "DAX - läuft weiter, Bitcoin mit Crash",
+      "url": "https://www.wallstreet-online.de/video/21795770-dax-laeuft-weiter-bitcoin-crash",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "10 % vom Gewinn für Franziskaner Helfen spenden und Spendenquittung bekommen: https://franziskaner-helfen.de/spendenaktionen/?cfd=lxfme\n\n\n  Börsenstammtisch Rheingau-Taunuskreis Mail an info@christophgeyer.de\n\n\n  Link zur unverbindlichen Einladungsmail zur Chart-Show: https://share.hsforms.com/1fweJc8r1SB-T5H33trX-vwt1vcw\n\n\n  Hier finden Sie eine L"
+    },
+    {
+      "title": "Sie bleiben dabei: Notenbanken kaufen weiter! Fortuna, Skeena und U.S. GoldMining machen Tempo!",
+      "url": "https://www.wallstreet-online.de/nachricht/21793748-dabei-notenbanken-kaufen-weiter-fortuna-skeena-u-s-goldmining-tempo",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "82 % der Zentralbanken wollen weiter Gold kaufen. Fortuna steuert auf 60 % mehr Produktion zu, Skeena auf den Start von Eskay Creek 2027, U.S. GoldMining auf Bohrdaten."
+    },
+    {
+      "title": "Abschied der Mittelstandsbank: Made in Mailand: Was wird aus der Commerzbank?",
+      "url": "https://www.wallstreet-online.de/nachricht/21794936-abschied-mittelstandsbank-made-mailand-commerzbank",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Machtkampf um Vorstand und Aufsichtsrat verdeckt, was Deutschland verliert: Die Commerzbank, wichtiger Finanzierer des Mittelstandes, wird künftig aus Mailand gesteuert. Feste Garantien dafür gibt es bis heute keine."
     },
     {
       "title": "Community Rückblick: wO-Nutzer zu Anhörung von Jensen Huang: \"Das war ein ganz erbärmlicher Eiertanz\"",
@@ -93,8 +128,8 @@
       "description": "Exportskandal und drohendes Ende der KI-Euphorie. Nvidia könnte vor einem Absturz in zweistellige Kursregionen stehen."
     },
     {
-      "title": "Arbeitsmarkt: Die Umbrüche durch KI werden gewaltig und wir haben keine Ahnung",
-      "url": "https://www.wallstreet-online.de/nachricht/21792578-arbeitsmarkt-umbrueche-ki-gewaltig-ahnung",
+      "title": "Arbeitsmarkt: Sprich die Wahrheit ChatGPT: Wirst du meinen Beruf killen?",
+      "url": "https://www.wallstreet-online.de/nachricht/21792578-arbeitsmarkt-sprich-wahrheit-chatgpt-beruf-killen",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Zahlen des Future of Jobs Report 2027 des Weltwirtschaftsforums sehen gar nicht so schlecht aus: KI soll demnach netto mehr Stellen schaffen als kürzen. Aber hinter den nackten Zahlen stehen gewaltige Veränderungen."
@@ -742,34 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Berkshire stockte vor Warren Buffetts Tod mehrere Beteiligungen auf. Ein Unternehmen war neu im Depot, bei einem anderen wurde der Bestand fast verdoppelt. Diese vier Aktien standen im Fokus."
-    },
-    {
-      "title": "Fünf Öltanker getroffen: Eskalation in der Straße von Hormus: Die Angst vor der Ölkrise wächst",
-      "url": "https://www.wallstreet-online.de/nachricht/21779072-oeltanker-getroffen-eskalation-strasse-hormus-angst-oelkrise-waechst",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Fünf Öltanker sollen in der Straße von Hormus auf Minen gelaufen sein. Gleichzeitig geraten Irans Öleinnahmen unter Druck. Am Rohstoffmarkt wächst die Angst vor einer weiteren Eskalation."
-    },
-    {
-      "title": "Orakel von Omaha: Warren Buffett: Sei gierig, wenn andere ängstlich sind",
-      "url": "https://www.wallstreet-online.de/nachricht/21779012-orakel-omaha-warren-buffett-gierig-aengstlich",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Irgendwann musste ja der Tag kommen, jetzt ist die Nachricht da: Warren Buffett ist verstorben. Zeit, ein wenig in seinen Zitaten zu schwelgen."
-    },
-    {
-      "title": "US-Jobdaten heute: DAX legt zu: Airbus-Aktie startet durch",
-      "url": "https://www.wallstreet-online.de/nachricht/21779939-us-jobdaten-heute-dax-legt-zu-airbus-aktie",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der DAX legt zu, angeführt von Airbus, Daimler Truck und Siemens Energy. Tech-Aktien feiern ein Comeback. Gleichzeitig sorgen steigende Ölpreise, ein starker Dollar und hohe US-Renditen für Nervosität."
-    },
-    {
-      "title": "Aus 230 Mio. wurden 9 Mrd.: Warren Buffett: Sein spektakulärer BYD-Coup – für späte Anleger ein Albtraum",
-      "url": "https://www.wallstreet-online.de/nachricht/21778751-230-mio-9-mrd-warren-buffett-spektakulaerer-byd-coup-spaete-anleger-albtraum",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "BYD nimmt Abschied von Warren Buffett. Seine legendäre China-Wette wurde zum Milliarden-Erfolg. Doch nach dem vollständigen Ausstieg nahm die Aktie eine bittere Wendung – mit schmerzhaften Folgen für spätere Anleger."
     }
   ],
   "feedErrors": [
