@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T17:53:34.757835+00:00",
+  "fetchedAt": "2026-12-05T18:59:09.865884+00:00",
   "articles": [
     {
       "title": "Trumps Projekt im freien Fall",
@@ -72,6 +72,13 @@
       "description": "    Die Taiwan Semiconductor Manufacturing Company (TSMC) hat am Freitag den Grundstein für ihre fünfte Fabrik auf dem großen Campus in Phoenix, Arizona, gelegt. Bei der Zeremonie kündigte das Unternehmen weitere Investitionen von 100 Milliarden Dollar an.  "
     },
     {
+      "title": "Neue Favoriten für 2027: Wall-Street-Gigant schlägt zu: Diese Aktien versprechen enorme Gewinne",
+      "url": "https://www.wallstreet-online.de/nachricht/21781514-favoriten-2027-wall-street-gigant-schlaegt-zu-aktien-versprechen-enorme-gewinne",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "JPMorgan hat seine Favoritenliste aktualisiert. Eine Aktie könnte laut der US-Bank um über 100 Prozent steigen. Welche Titel jetzt überzeugen."
+    },
+    {
       "title": "Kurssturz: Meinung: Bitcoin bei 40.000 – Die Kanonen donnern!",
       "url": "https://www.wallstreet-online.de/nachricht/21796679-kurssturz-meinung-bitcoin-40-000-kanonen-donnern",
       "publisher": "wallstreet:online",
@@ -114,7 +121,7 @@
       "description": "Der Markt verkauft wieder einmal panisch die Chipwerte und den KI-Trade. Aber ist das wirklich begründet oder herrscht noch immer Panik?"
     },
     {
-      "title": "Margin-Call erhalten: Trump Media muss Millionen zahlen, um Bitcoin-Zwangsverkäufe zu verhindern!",
+      "title": "Margin-Call erhalten: Trump Media muss Millionen zahlen, um Bitcoin-Zwangsverkäufe zu verhindern",
       "url": "https://www.wallstreet-online.de/nachricht/21796490-margin-call-erhalten-trump-media-millionen-zahlen-bitcoin-zwangsverkaeufe-verhindern",
       "publisher": "wallstreet:online",
       "publishedAt": "",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Europas Rüstungs- und Raumfahrtindustrie steht vor einer milliardenschweren Übernahme. Der finnische Satellitenspezialist ICEYE kommt Italien entgegen. Auch Leonardo spielt dabei eine Schlüsselrolle."
-    },
-    {
-      "title": "Rotation Nasdaq 100: Anthropic vor dem nächsten Kursschub – CoreWeave droht der nächste Tiefschlag!",
-      "url": "https://www.wallstreet-online.de/nachricht/21779021-rotation-nasdaq-100-anthropic-naechsten-kursschub-coreweave-droht-tiefschlag",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "\"Des einen Freud, ist des anderen Leid\": JPMorgan rechnet mit der Aufnahme von Anthropic in den Nasdaq 100. Milliarden könnten in die KI-Aktie fließen, während CoreWeave der Index-Rauswurf droht."
     }
   ],
   "feedErrors": [
