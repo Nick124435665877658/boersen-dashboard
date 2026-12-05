@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T13:10:19.326172+00:00",
+  "fetchedAt": "2026-12-05T14:15:22.766595+00:00",
   "articles": [
     {
       "title": "Trumps Projekt im freien Fall",
@@ -77,6 +77,13 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Dividende verdreifacht: Diese Post-Aktie ist eine Dividendenperle",
+      "url": "https://www.wallstreet-online.de/nachricht/21775283-dividende-verdreifacht-post-aktie-dividendenperle",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Mehr als verdreifacht hat Italiens Post ihre Dividende innerhalb von neun Jahren. Nun erschließt der Konzern mit einer Milliardenübernahme neue Wachstumsfelder. Was die Aktie für Anleger interessant macht."
     },
     {
       "title": "Gold stürmt ins Wochenende!: Goldpreis-Prognose: Trendwende läuft – Treibt die Fed Gold jetzt über 4.000 USD?",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Airbus liefert drei H215 Hubschrauber an die Slowakei. Die Maschinen sollen bei Waldbränden, Überschwemmungen und Rettungseinsätzen helfen."
-    },
-    {
-      "title": "Kommt die Kursverdopplung?: Siemens Energy nimmt Fahrt auf: Diese Turbinen wollen alle haben!",
-      "url": "https://www.wallstreet-online.de/nachricht/21780788-kursverdopplung-siemens-energy-fahrt-auf-turbinen-haben",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Bank of America sieht bei Siemens Energy mehr als 100 Prozent Kurspotenzial. Das Wachstum reiche nach Ansicht der Analysten weit über den Boom bei Rechenzentren hinaus."
     }
   ],
   "feedErrors": [
