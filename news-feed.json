@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T13:05:26.652281+00:00",
+  "fetchedAt": "2026-12-06T14:10:08.797803+00:00",
   "articles": [
     {
       "title": "KI-Euphorie kippt: Die besten Kaufgelegenheiten fühlen sich selten gut an",
@@ -77,6 +77,20 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Rohstoffe vs. Bitcoin: Wochenrückblick KW 49-2026! Bitcoin stürzt ab, Gold und Silber legen zu!",
+      "url": "https://www.wallstreet-online.de/nachricht/21798851-rohstoffe-vs-bitcoin-wochenrueckblick-kw-49-2026-bitcoin-stuerzt-ab-gold-silber-zu",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Bitcoin verliert fast ein Viertel, Silber steigt, und auch Goldminen legen weiter zu. Schwache US-Jobdaten rücken vor der letzten Fed-Sitzung des Jahres die Zinsen für 2027 in den Fokus."
+    },
+    {
+      "title": "Trotz KI-Absturz: Citis gewagte Prognose: So hoch soll der S&P 500 2027 steigen",
+      "url": "https://www.wallstreet-online.de/nachricht/21788477-trotz-ki-absturz-citis-gewagte-prognose-s-p-500-2027",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trotz KI-Sorgen und Nvidia-Absturz rechnet Citi mit steigenden Aktienkursen. Das Kursziel für den S&P 500 fällt überraschend optimistisch aus."
     },
     {
       "title": "Diese Zahlen werden wichtig: Nvidia wankt erneut, jetzt muss es Broadcom richten! Außerdem: Adobe & Lululemon",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Fabriken, Stromnetze, Rüstung: Morgan Stanley erwartet in Asien einen Investitionsboom wie seit einer Generation nicht mehr. Ein Land soll besonders profitieren. Doch die Bank sieht auch eine gefährliche Kehrseite."
-    },
-    {
-      "title": "Aktien: +10% Bis Ende des Jahres für den Nasdaq!?",
-      "url": "https://www.wallstreet-online.de/nachricht/21781838-aktien-10-jahres-nasdaq",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Welche Gründe das sind und was dafür passieren muss, ist Gegenstand der heutigen Ausgabe"
-    },
-    {
-      "title": "Grizzly-Report : Shortseller-Attacke auf OHB: Ist der SpaceX-Hype nur eine Blase?",
-      "url": "https://www.wallstreet-online.de/nachricht/21781829-grizzly-report-shortseller-attacke-ohb-spacex-hype-blase",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Grizzly Research nimmt OHB ins Visier. Die Kursrallye beruhe vor allem auf dem SpaceX-Hype, das Wachstum hinke hinterher. Firmenchef Marco Fuchs erinnere die Autoren eher an Trevor Milton als an Elon Musk."
     }
   ],
   "feedErrors": [
