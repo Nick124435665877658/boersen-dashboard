@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T15:53:51.130103+00:00",
+  "fetchedAt": "2026-12-06T16:56:10.335299+00:00",
   "articles": [
+    {
+      "title": "Robinhood: Weniger Krypto, als viele denken",
+      "url": "https://www.deraktionaer.de/artikel/fintech-versicherung-banken/robinhood-weniger-krypto-als-viele-denken-20462120.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 06 Dec 2026 16:00:00 GMT",
+      "description": "   Fällt Bitcoin, gerät meist auch Robinhood unter Druck. Für viele Anleger ist der US-Broker noch immer eine Krypto-Aktie. In seinen Zahlen spielt Krypto inzwischen aber nur noch eine Nebenrolle – das Geld verdient Robinhood heute woanders.  "
+    },
     {
       "title": "KI-Euphorie kippt: Die besten Kaufgelegenheiten fühlen sich selten gut an",
       "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/ki-euphorie-kippt-die-besten-kaufgelegenheiten-fuehlen-sich-selten-gut-an-20458777.html?feed=directrssfeed",
@@ -65,11 +72,18 @@
       "description": "   Ein Kredit auf den eigenen Token wird World Liberty Financial zum Verhängnis. Nun droht dem Trump-Projekt auch ein politisches Nachspiel.  "
     },
     {
-      "title": "Geht Oracle pleite?",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/geht-oracle-pleite-20458912.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "description": "   Das milliardenschwere Stargate-Bündnis soll Amerikas KI-Vorsprung sichern. Doch an der Börse ist die erste Euphorie längst verpufft und die Oracle-Aktie steht massiv unter Druck.  "
+      "title": "Aktien: 50% in wenigen Monaten? Nvidia, Siemens Energym Infosys, GSK",
+      "url": "https://www.wallstreet-online.de/nachricht/21796547-aktien-50-wenigen-monaten-nvidia-siemens-energym-infosys-gsk",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Auf welche Marken es ankommt, besprechen wir in dieser Ausgabe."
+    },
+    {
+      "title": "Nvidia vor 65%-Crash?: Ausgerechnet die beliebtesten Aktien könnten ETF-Anleger 2027 ruinieren",
+      "url": "https://www.wallstreet-online.de/nachricht/21792947-nvidia-65-crash-ausgerechnet-beliebtesten-aktien-etf-anleger-2027-ruinieren",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Saxo Bank entwirft für 2027 ein Extremszenario, das die bisherige Erfolgsformel vieler Privatanleger auf den Kopf stellt. Ausgerechnet die größten Börsengewinner könnten ihnen zum Verhängnis werden."
     },
     {
       "title": "Der neue Online Broker - Smartbroker",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Goldman Sachs baut seine Favoritenliste um. Eine Großbank fliegt raus, eine andere rückt nach, und vier Aktien sollen ihren Wert fast verdoppeln oder mehr. Doch bei einem Tipp hat Goldman selbst ein Eisen im Feuer."
-    },
-    {
-      "title": "Ein Milliardär voller Extreme: Warren Buffett: Beim Frühstück zählte er Münzen – doch hier flossen Millionen!",
-      "url": "https://www.wallstreet-online.de/nachricht/21781448-milliardaer-voller-extreme-warren-buffett-fruehstueck-zaehlte-muenzen-flossen-millionen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "158 Milliarden US-Dollar schwer und beim Frühstück ein Sparfuchs: Warren Buffett lebte nach ganz eigenen Regeln. Bei einer Anschaffung warf er seine Sparsamkeit über Bord – und verspottete sich dafür sogar selbst."
-    },
-    {
-      "title": "Größer als der Chip-Hype: Dieser Superzyklus könnte Asiens Börsen neu ordnen",
-      "url": "https://www.wallstreet-online.de/nachricht/21780482-groesser-chip-hype-superzyklus-asiens-boersen-ordnen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Fabriken, Stromnetze, Rüstung: Morgan Stanley erwartet in Asien einen Investitionsboom wie seit einer Generation nicht mehr. Ein Land soll besonders profitieren. Doch die Bank sieht auch eine gefährliche Kehrseite."
     }
   ],
   "feedErrors": [
