@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T05:38:03.374622+00:00",
+  "fetchedAt": "2026-12-06T06:35:02.865789+00:00",
   "articles": [
+    {
+      "title": "Türchen 6 – Nikolaus-Gewinnspiel: 5 Probeabos",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/tuerchen-6-nikolaus-gewinnspiel-5-probeabos-20453852.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 06 Dec 2026 06:00:00 GMT",
+      "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Zum Nikolaustag wartet ein besonderes Gewinnspiel auf Sie: Zu gewinnen gibt es 5 Probeabos eines Börsenbriefs nach Wahl. Entdecken Sie das Gewinnspiel, informieren Sie sich über die Teilnahmebedingungen und machen Sie mit.  "
+    },
     {
       "title": "Trumps Projekt im freien Fall",
       "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/trumps-projekt-im-freien-fall-20458911.html?feed=directrssfeed",
@@ -65,11 +72,11 @@
       "description": "    US-Präsident Donald Trump sagte am Freitag, die deutliche Aussage von Nvidia-Chef Jensen Huang im Senat habe „nichts Kriminelles“ gezeigt. Zugleich erklärte Trump, der Kongress solle seine Anhörungen beenden, damit Huang „wieder an die Arbeit gehen kann“.  "
     },
     {
-      "title": "TSMC: Weitere 100 Milliarden Dollar in Chip-Fabrik",
-      "url": "https://www.deraktionaer.de/artikel/aktien/tsmc-weitere-100-milliarden-dollar-in-chip-fabrik-20461766.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 20:01:00 GMT",
-      "description": "    Die Taiwan Semiconductor Manufacturing Company (TSMC) hat am Freitag den Grundstein für ihre fünfte Fabrik auf dem großen Campus in Phoenix, Arizona, gelegt. Bei der Zeremonie kündigte das Unternehmen weitere Investitionen von 100 Milliarden Dollar an.  "
+      "title": "Die Rettung ist das Problem: Polleit: \"Notenbanken gießen Benzin ins Feuer\"",
+      "url": "https://www.wallstreet-online.de/nachricht/21797576-rettung-problem-polleit-notenbanken-giessen-benzin-feuer",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Zentralbanken gelten in Finanzkrisen als Retter in der Not. Ökonom Thorsten Polleit sieht das anders: Mit ihren Eingriffen heizten sie die Inflation an und legten den Grundstein für die nächste Krise, warnt er."
     },
     {
       "title": "Neue Favoriten für 2027: Wall-Street-Gigant schlägt zu: Diese Aktien versprechen enorme Gewinne",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Obwohl Marvell gute Zahlen und einen guten Ausblick veröffentlicht hat, belastet die Lumentum-Übernahme weiter die Aktie. Das trübt auch die Stimmung an der Nasdaq ein. Sehen wir nur einen kurzen Verschnaufer oder mehr?"
-    },
-    {
-      "title": "Europas neuer Rüstungsriese?: Zwei Milliarden Euro: Mega-Übernahme mischt Europas Rüstungsbranche auf",
-      "url": "https://www.wallstreet-online.de/nachricht/21779933-europas-ruestungsriese-milliarden-euro-mega-uebernahme-mischt-europas-ruestungsbranche",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Europas Rüstungs- und Raumfahrtindustrie steht vor einer milliardenschweren Übernahme. Der finnische Satellitenspezialist ICEYE kommt Italien entgegen. Auch Leonardo spielt dabei eine Schlüsselrolle."
     }
   ],
   "feedErrors": [
