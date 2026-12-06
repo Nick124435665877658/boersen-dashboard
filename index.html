@@ -164,7 +164,7 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
 </head>
 <body>
 <div id="app">
-<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 06.12.26-B</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
+<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 06.12.26-C</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
 <main id="pages">
 <section class="page active" id="overview">
  <div class="overview-top"><div><h1>Mein Depot</h1><div class="muted">Bestand und Investment-Watchlist</div><div class="mode-switch"><button id="modeBestand" class="active">Bestand sehen</button><button id="modePlan">Invest planen</button><button id="modeFavorites">Favoriten auswählen</button></div></div><div class="top-actions"><button id="historyOpenBtn">📜 Historie</button><button id="refresh">↻ Aktualisieren</button></div></div>
@@ -863,7 +863,7 @@ async function refreshAll(manual=false){
 // Bewertung: Aktien/Krypto mit Yahoo-Schlusskursen (Zuordnung in depot_instruments), Derivate zum Buchwert.
 const TR_REQUIRED=['datetime','date','category','type','asset_class','name','symbol','shares','price','amount','fee','tax','transaction_id'];
 const FX_SYMBOL={USD:'EURUSD=X',HKD:'HKDEUR=X',JPY:'JPYEUR=X',DKK:'DKKEUR=X',CHF:'CHFEUR=X',AUD:'AUDEUR=X',CAD:'CADEUR=X',GBP:'GBPEUR=X',SEK:'SEKEUR=X',KRW:'KRWEUR=X'};
-const history={tx:null,instruments:{},ledger:null,curve:null,raw:{},eurSeries:{},chart:null,series:null,chartEl:null,year:'alle',loading:false,pricesLoaded:false};
+const history={tx:null,instruments:{},ledger:null,curve:null,returns:null,raw:{},eurSeries:{},chart:null,series:null,chartEl:null,year:'alle',loading:false,pricesLoaded:false};
 const escHtml=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const toNum=v=>{if(v===''||v==null)return 0;const n=Number(v);return Number.isFinite(n)?n:0;};
 const signed=(v,f=eur2)=>(v>0?'+':'')+f(v);
@@ -1070,6 +1070,36 @@ function historyCurve(ledger){
  }
  return {pts,byDate,bookValued:[...bookValued]};
 }
+// Rendite nach Kapital × Zeit (Modified Dietz, tageweise):
+// Kapital je Tag = Kontowert (Depot + Cash) am Ende des Vortags vor dem Zeitraum + Ein-/Auszahlungen seither.
+// Kapital × Zeit = Summe(Kapital je Tag ÷ Tage des Kalenderjahres) → „€-Jahre“. Rendite p.a. = Gewinn ÷ Kapital × Zeit.
+const RETURN_MIN_DAYS=60;
+function yearLength(y){return (y%4===0&&y%100!==0)||y%400===0?366:365;}
+function returnPeriod(pts,iS,iE,label){
+ const prev=iS>0?pts[iS-1]:null,v0=prev?prev.total:0,n0=prev?prev.net:0;
+ let capSum=0,capYears=0,years=0;
+ for(let i=iS;i<=iE;i++){
+  const len=yearLength(+pts[i].time.slice(0,4)),cap=v0+(pts[i].net-n0);
+  capSum+=cap;capYears+=cap/len;years+=1/len;
+ }
+ const days=iE-iS+1,avgCap=capSum/days,gain=(pts[iE].total-pts[iE].net)-(v0-n0);
+ return {label,from:pts[iS].time,to:pts[iE].time,days,years,avgCap,capYears,gain,
+  periodPct:avgCap>0?gain/avgCap*100:null,pa:capYears>0?gain/capYears*100:null};
+}
+function historyReturns(curve){
+ const pts=curve&&curve.pts;if(!pts||!pts.length)return null;
+ const today=todayBerlinIso(),running=pts[pts.length-1].time>=today;
+ const byYear=new Map();
+ pts.forEach((p,i)=>{const y=p.time.slice(0,4),r=byYear.get(y);if(r)r.iE=i;else byYear.set(y,{iS:i,iE:i});});
+ const years=[],skipped=[];
+ for(const [y,{iS,iE}] of byYear){
+  const r=returnPeriod(pts,iS,iE,y);
+  r.running=running&&iE===pts.length-1;
+  if(r.days>=RETURN_MIN_DAYS)years.push(r);else skipped.push(r);
+ }
+ const total=returnPeriod(pts,0,pts.length-1,'Gesamt');total.running=running;
+ return {years,skipped,total};
+}
 
 // --- Darstellung ---
 function historyName(sym){return (history.ledger&&history.ledger.names[sym])||sym;}
@@ -1108,6 +1138,8 @@ function renderHistorySkeleton(){
    <button data-hrange="1M">1 Monat</button><button data-hrange="3M">3 Monate</button><button data-hrange="6M">6 Monate</button><button data-hrange="1J">1 Jahr</button><button data-hrange="alle" class="active">Alles</button></div></div>
    <div class="h-note">0-Linie = dein eingesetztes Kapital (Einzahlungen minus Auszahlungen). Die Kurve zeigt deinen Gewinn bzw. Verlust in € an jedem Tag: Depotwert + Cash − eingesetztes Kapital, nach Gebühren und Steuern.</div>
    <div id="historyChart"></div><div class="h-selected" id="historySelected"></div></div>
+  <div class="h-section"><h2>Rendite pro Jahr</h2><div class="h-tiles" id="historyReturnTiles"></div>
+   <div class="h-table-wrap" id="historyReturns" style="margin-top:10px"></div><div class="h-note" id="historyReturnNote"></div></div>
   <div class="h-section"><h2>Offene Positionen</h2><div class="h-table-wrap" id="historyOpen"></div></div>
   <div class="h-section"><h2>Abgeschlossene Trades</h2><div class="h-filter" id="historyYears"></div><div class="h-table-wrap" id="historyClosed"></div></div>
   <div class="h-section"><h2>Steuern</h2><div class="h-table-wrap" id="historyTaxes"></div></div>
@@ -1120,12 +1152,29 @@ function renderHistoryTiles(){
  document.getElementById('historyTiles').innerHTML=
   tile('EINGESETZTES KAPITAL',eur2(s.netDeposits),'eingezahlt '+eur2(s.deposits)+' · ausgezahlt '+eur2(s.withdrawals))+
   tile('DEPOT + CASH HEUTE',eur2(last.total),'Depot '+eur2(last.depot)+' · Cash '+eur2(last.cash))+
-  tile('GESAMTERGEBNIS',signed(result),pctText(pct)+' auf das eingesetzte Kapital',cls(result))+
+  tile('GESAMTERGEBNIS',signed(result),pctText(pct)+' auf das eingesetzte Kapital'+(history.returns&&history.returns.total.pa!=null?' · '+pctText(history.returns.total.pa)+' p.a.':''),cls(result))+
   tile('REALISIERT NACH STEUERN',signed(s.realizedAfterTax),'Handel vor Steuern '+signed(s.tradingPre),cls(s.realizedAfterTax))+
   tile('NICHT REALISIERT',signed(unrealized),'offene Positionen zum letzten Schlusskurs',cls(unrealized))+
   tile('STEUERN NETTO',signed(s.taxesNet),'einbehalten '+eur2(-s.withheld)+' · erstattet '+eur2(s.refunded),cls(s.taxesNet))+
   tile('GEBÜHREN',signed(s.fees),'zzgl. Finanztransaktionssteuer '+eur2(-s.transactionTax),cls(s.fees))+
   tile('DIVIDENDEN & ZINSEN',signed(s.dividends+s.interest+s.otherIncome),'Dividenden '+eur2(s.dividends)+' · Zinsen '+eur2(s.interest),cls(s.dividends+s.interest));
+}
+function renderHistoryReturns(){
+ const R=history.returns,tilesEl=document.getElementById('historyReturnTiles'),el=document.getElementById('historyReturns'),noteEl=document.getElementById('historyReturnNote');
+ if(!el||!tilesEl)return;
+ if(!R){tilesEl.innerHTML='';el.innerHTML='<div class="h-empty">Noch zu wenig Daten.</div>';noteEl.innerHTML='';return;}
+ const yrs=n=>n.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' J.';
+ const span=r=>fmtDay(r.from)+' – '+(r.running?'heute':fmtDay(r.to));
+ const tile=(label,r)=>`<div class="h-tile"><small>${label}</small><strong class="${cls(r.gain)}">${r.pa!=null?pctText(r.pa)+' p.a.':'—'}</strong><span>${signed(r.gain)} auf Ø ${eur2(r.avgCap)} Kapital${r.running?' · bis heute, aufs Jahr gerechnet':''}</span></div>`;
+ tilesEl.innerHTML=R.years.slice().reverse().map(r=>tile('RENDITE '+r.label,r)).join('')+tile('GESAMT SEIT '+fmtDay(R.total.from),R.total);
+ const row=(r,total)=>`<tr${total?' class="h-total"':''}><td><div class="h-name">${r.label}</div><div class="h-sub">${span(r)}</div></td>
+  <td>${eur2(r.avgCap)}</td><td>${yrs(r.years)}</td><td>${eur2(r.capYears)}</td><td class="${cls(r.gain)}">${signed(r.gain)}</td>
+  <td class="${cls(r.gain)}">${pctText(r.periodPct)}</td><td class="${cls(r.gain)}"><strong>${r.pa!=null?pctText(r.pa):'—'}</strong></td></tr>`;
+ el.innerHTML=`<table class="h-table h-returns"><thead><tr><th>Zeitraum</th><th>Ø Kapital im Einsatz</th><th>Dauer</th><th>Kapital × Zeit (€-Jahre)</th><th>Gewinn</th><th>Rendite im Zeitraum</th><th>Rendite p.a.</th></tr></thead><tbody>${R.years.slice().reverse().map(r=>row(r,false)).join('')}${row(R.total,true)}</tbody></table>`;
+ const notes=['So wird gerechnet: Jeder Tag zählt mit dem Kapital, das an dem Tag im Spiel war – Depot + Cash zu Jahresbeginn plus alle Ein- und Auszahlungen seitdem. Das ergibt „Kapital × Zeit“: 10.000 € ein halbes Jahr lang zählen wie 5.000 € ein ganzes Jahr. Rendite p.a. = Gewinn ÷ Kapital × Zeit, also immer auf ein Jahr hochgerechnet.',
+  'Gewinne aus dem Vorjahr zählen im Folgejahr als Kapital mit, weil du mit ihnen weiterhandelst. Bei „Gesamt“ zählt nur dein eingesetztes Kapital (die 0-Linie). Gewinn = Veränderung der Kurve im Zeitraum, also inklusive nicht realisierter Kursgewinne, nach Gebühren und Steuern. Das laufende Jahr ändert sich mit jedem Kurs.'];
+ if(R.skipped.length)notes.push(R.skipped.map(r=>r.label+' ('+r.days+' Tage)').join(', ')+' ist zu kurz für eine eigene Jahresrendite und steckt nur in „Gesamt“.');
+ noteEl.innerHTML=notes.map(n=>'<p>'+escHtml(n)+'</p>').join('');
 }
 function renderHistoryOpen(){
  const L=history.ledger,today=todayBerlinIso(),[y,m,d]=today.split('-').map(Number),ts=berlinLocalEpoch(y,m,d,23,59);
@@ -1179,7 +1228,8 @@ function renderHistoryNotes(){
 function renderHistoryAll(){
  if(!history.ledger)return;
  history.curve=historyCurve(history.ledger);
- renderHistoryTiles();renderHistoryOpen();renderHistoryClosed();renderHistoryTaxes();renderHistoryNotes();
+ history.returns=historyReturns(history.curve);
+ renderHistoryTiles();renderHistoryReturns();renderHistoryOpen();renderHistoryClosed();renderHistoryTaxes();renderHistoryNotes();
  ensureHistoryChart();
  if(history.series){history.series.setData(history.curve.pts.map(p=>({time:p.time,value:p.value})));history.chart.timeScale().fitContent();}
  showHistoryPoint(null);
@@ -1213,7 +1263,7 @@ function closeHistory(){document.getElementById('historyView').classList.remove(
 function resetHistory(){
  closeHistory();
  if(history.chart){try{history.chart.remove();}catch(_){}}
- Object.assign(history,{tx:null,instruments:{},ledger:null,curve:null,raw:{},eurSeries:{},chart:null,series:null,chartEl:null,year:'alle',pricesLoaded:false});
+ Object.assign(history,{tx:null,instruments:{},ledger:null,curve:null,returns:null,raw:{},eurSeries:{},chart:null,series:null,chartEl:null,year:'alle',pricesLoaded:false});
  const body=document.getElementById('historyBody');if(body)body.innerHTML='';
 }
 document.getElementById('historyOpenBtn').addEventListener('click',openHistory);
@@ -1261,7 +1311,7 @@ async function startSession(user){
   const imported=await loadUserData();
   hideLogin();setSaveState('saved');
   currentPage=0;buildOverview();showPage(0);
-  document.getElementById('status').textContent=window.LightweightCharts?'Dashboard-Version 06.12.26-B · starte Kursabruf …':'Chart-Bibliothek nicht geladen';
+  document.getElementById('status').textContent=window.LightweightCharts?'Dashboard-Version 06.12.26-C · starte Kursabruf …':'Chart-Bibliothek nicht geladen';
   if(imported)showNotice('✓ Daten übernommen',imported+' Werte von diesem Gerät sind jetzt in deinem Konto gespeichert. Ab sofort siehst du sie auf jedem Gerät, auf dem du dich anmeldest.');
   refreshAll();
   if(!refreshTimer)refreshTimer=setInterval(()=>refreshAll(),30000);
