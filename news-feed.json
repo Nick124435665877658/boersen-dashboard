@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T07:55:11.898535+00:00",
+  "fetchedAt": "2026-12-06T08:58:38.736459+00:00",
   "articles": [
     {
       "title": "Opa zahlt die Rendite",
@@ -72,11 +72,32 @@
       "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Hinter Türchen 5 erwartet Sie ein Angebot für Ihre Adventszeit: Sie erhalten 5 % Rabatt auf TSI Premium im Monats- oder Jahresabo. Entdecken Sie die Möglichkeiten und finden Sie heraus, welche Laufzeit zu Ihnen passt.  "
     },
     {
-      "title": "Die Rettung ist das Problem: Polleit: \"Notenbanken gießen Benzin ins Feuer\"",
-      "url": "https://www.wallstreet-online.de/nachricht/21797576-rettung-problem-polleit-notenbanken-giessen-benzin-feuer",
+      "title": "Der neue Online Broker - Smartbroker",
+      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Die Rettung ist das Problem: Polleit – \"Notenbanken gießen Benzin ins Feuer\"",
+      "url": "https://www.wallstreet-online.de/nachricht/21798161-rettung-problem-polleit-notenbanken-giessen-benzin-feuer",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Zentralbanken gelten in Finanzkrisen als Retter in der Not. Ökonom Thorsten Polleit sieht das anders: Mit ihren Eingriffen heizten sie die Inflation an und legten den Grundstein für die nächste Krise, warnt er."
+    },
+    {
+      "title": "Goldrausch: Wie Ende 1999 – Der KI-Boom nimmt immer absurdere Dimensionen an",
+      "url": "https://www.wallstreet-online.de/nachricht/21798155-goldrausch-1999-ki-boom-absurdere-dimensionen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die KI-Branche entdeckt Cybersicherheit als Milliardenmarkt. Der Investitionswahnsinn nimmt dabei immer absurdere Züge an."
+    },
+    {
+      "title": "Öko-Invest-Papst Max Deml: Demokraten-Sieg 2028: Kommt dann die große Rallye bei grünen Aktien?",
+      "url": "https://www.wallstreet-online.de/nachricht/21780101-oeko-invest-papst-max-deml-demokraten-sieg-2028-grosse-rallye-gruenen-aktien",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Was passiert, wenn die Demokraten die Präsidentschaftswahl 2028 gewinnen? Kommt dann die große Rallye bei grünen Aktien? Antworten für Anleger hat Öko-Invest-Papst Max Deml im Interview mit wallstreetONLINE."
     },
     {
       "title": "Neue Favoriten für 2027: Wall-Street-Gigant schlägt zu: Diese Aktien versprechen enorme Gewinne",
@@ -126,13 +147,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Laut Bloomberg verlor die Familie Trump zuletzt 650 Millionen US-Dollar auf dem Papier, Bitcoin brach binnen eines Tages um 11,5 Prozent ein. Hält der Crash an, droht eine Margin- und Liquidationsspirale."
-    },
-    {
-      "title": "Goldrausch: Meinung: Anthropic, OpenAI und Co. – Das Milliardengeschäft mit der Angst",
-      "url": "https://www.wallstreet-online.de/nachricht/21796187-goldrausch-meinung-anthropic-openai-co-milliardengeschaeft-angst",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die KI-Branche entdeckt Cybersicherheit als Milliardenmarkt. Der Investitionswahnsinn nimmt dabei immer absurdere Züge an."
     },
     {
       "title": "SMI und ATX - bei Holcim baut sich etwas auf",
@@ -763,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Während Jensen Huang in Washington Rede und Antwort stehen muss, entdeckt Starinvestor Gary Black bei Nvidia eine historische Bewertung. Sein Vergleich mit einem berüchtigten US-Skandal macht die Sache noch explosiver."
-    },
-    {
-      "title": "3 Rohstoff-Tipps für 2027: Cerebras: Nvidia-Deal | argenx: Studienerfolg | Aurubis: Dividende rauf",
-      "url": "https://www.wallstreet-online.de/video/21780833-3-rohstoff-tipps-2027-cerebras-nvidia-deal-argenx-studienerfolg-aurubis-dividende-rauf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Obwohl Marvell gute Zahlen und einen guten Ausblick veröffentlicht hat, belastet die Lumentum-Übernahme weiter die Aktie. Das trübt auch die Stimmung an der Nasdaq ein. Sehen wir nur einen kurzen Verschnaufer oder mehr?"
     }
   ],
   "feedErrors": [
