@@ -164,7 +164,7 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
 </head>
 <body>
 <div id="app">
-<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 06.12.26-A</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
+<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 06.12.26-B</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
 <main id="pages">
 <section class="page active" id="overview">
  <div class="overview-top"><div><h1>Mein Depot</h1><div class="muted">Bestand und Investment-Watchlist</div><div class="mode-switch"><button id="modeBestand" class="active">Bestand sehen</button><button id="modePlan">Invest planen</button><button id="modeFavorites">Favoriten auswählen</button></div></div><div class="top-actions"><button id="historyOpenBtn">📜 Historie</button><button id="refresh">↻ Aktualisieren</button></div></div>
@@ -1206,7 +1206,8 @@ async function refreshHistory(forceReload=false,statusPrefix=''){
 }
 function openHistory(){
  document.getElementById('historyView').classList.add('show');
- refreshHistory(false);
+ // Leere oder noch nicht geladene Historie bei jedem Öffnen neu vom Server holen (z. B. nach Import auf einem anderen Gerät)
+ refreshHistory(!history.tx||!history.tx.length);
 }
 function closeHistory(){document.getElementById('historyView').classList.remove('show');}
 function resetHistory(){
@@ -1260,7 +1261,7 @@ async function startSession(user){
   const imported=await loadUserData();
   hideLogin();setSaveState('saved');
   currentPage=0;buildOverview();showPage(0);
-  document.getElementById('status').textContent=window.LightweightCharts?'Dashboard-Version 06.12.26-A · starte Kursabruf …':'Chart-Bibliothek nicht geladen';
+  document.getElementById('status').textContent=window.LightweightCharts?'Dashboard-Version 06.12.26-B · starte Kursabruf …':'Chart-Bibliothek nicht geladen';
   if(imported)showNotice('✓ Daten übernommen',imported+' Werte von diesem Gerät sind jetzt in deinem Konto gespeichert. Ab sofort siehst du sie auf jedem Gerät, auf dem du dich anmeldest.');
   refreshAll();
   if(!refreshTimer)refreshTimer=setInterval(()=>refreshAll(),30000);
@@ -1318,7 +1319,7 @@ if('serviceWorker'in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload());
  window.addEventListener('load',async()=>{
   try{
-   const reg=await navigator.serviceWorker.register('./sw.js?v=20261206A',{updateViaCache:'none'});
+   const reg=await navigator.serviceWorker.register('./sw.js?v=20261206B',{updateViaCache:'none'});
    await reg.update();
   }catch(e){console.warn('Service-Worker-Update nicht möglich:',e);}
  });
