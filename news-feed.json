@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T17:53:14.526332+00:00",
+  "fetchedAt": "2026-12-06T18:58:39.840529+00:00",
   "articles": [
     {
       "title": "Robinhood: Weniger Krypto, als viele denken",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sat, 05 Dec 2026 11:00:00 GMT",
       "description": "   Ein Kredit auf den eigenen Token wird World Liberty Financial zum Verhängnis. Nun droht dem Trump-Projekt auch ein politisches Nachspiel.  "
+    },
+    {
+      "title": "Feierabend abgeschafft: US-Handel startet ab jetzt um 3:00 Uhr morgens – das ändert sich für Anleger",
+      "url": "https://www.wallstreet-online.de/nachricht/21793523-feierabend-abgeschafft-us-handel-3-00-uhr-morgens-aendert-anleger",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Wall Street weitet den Aktienhandel auf 23 Stunden täglich aus. Deutsche Anleger dürften die Folgen spüren, selbst wenn sie ihre US-Aktien ausschließlich an deutschen Börsen handeln."
     },
     {
       "title": "Aktien: 50% in wenigen Monaten? Nvidia, Siemens Energym Infosys, GSK",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der deutsche Chipausrüster Aixtron setzt auf Wachstum und investiert kräftig. Neben einer Übernahme in Südkorea kündigt der Konzern einen millionenschweren Aktienrückkauf an. Gelingt die Trendwende?"
-    },
-    {
-      "title": "272 % Potenzial: 1 Bank, 4 Kursraketen und 1 pikanter Haken",
-      "url": "https://www.wallstreet-online.de/nachricht/21779999-272-potenzial-1-bank-4-kursraketen-1-pikanter-haken",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Goldman Sachs baut seine Favoritenliste um. Eine Großbank fliegt raus, eine andere rückt nach, und vier Aktien sollen ihren Wert fast verdoppeln oder mehr. Doch bei einem Tipp hat Goldman selbst ein Eisen im Feuer."
     }
   ],
   "feedErrors": [
