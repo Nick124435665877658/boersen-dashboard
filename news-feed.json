@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-06T06:35:02.865789+00:00",
+  "fetchedAt": "2026-12-06T07:55:11.898535+00:00",
   "articles": [
+    {
+      "title": "Opa zahlt die Rendite",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/opa-zahlt-die-rendite-20458561.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 06 Dec 2026 07:30:00 GMT",
+      "description": "   Die Babyboomer gehen bald scharenweise in Rente. Zum Wohle von Welltower –  dem klaren Wachstumschampion des Sektors.   "
+    },
+    {
+      "title": "Der stille Gewinner der Boomer-Welle",
+      "url": "https://www.deraktionaer.de/artikel/aktien/der-stille-gewinner-der-boomer-welle-20452126.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 06 Dec 2026 07:00:00 GMT",
+      "description": "   Immer mehr Senioren, zu wenig Neubauten: Für einen großen Anbieter von Seniorenwohnungen entsteht kräftiger Rückenwind. Mit datenbasierter Auswahl und Milliardenkäufen baut er seine Position aus. Die FFO-Prognosen steigen deutlich. Welche Chancen eröffnet dieser demografische Rückenwind jetzt für Anleger?  "
+    },
     {
       "title": "Türchen 6 – Nikolaus-Gewinnspiel: 5 Probeabos",
       "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/tuerchen-6-nikolaus-gewinnspiel-5-probeabos-20453852.html?feed=directrssfeed",
@@ -56,20 +70,6 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sat, 05 Dec 2026 06:00:00 GMT",
       "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Hinter Türchen 5 erwartet Sie ein Angebot für Ihre Adventszeit: Sie erhalten 5 % Rabatt auf TSI Premium im Monats- oder Jahresabo. Entdecken Sie die Möglichkeiten und finden Sie heraus, welche Laufzeit zu Ihnen passt.  "
-    },
-    {
-      "title": "Schlussglocke: Dow und Nasdaq sinken, Bitcoin, Nvidia und OpenAI bereiten Sorgen",
-      "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-20461772.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 21:38:00 GMT",
-      "description": "    Die anhaltenden Zweifel am KI-Boom haben die US-Börsen am Freitag belastet. Besonders Technologieaktien gerieten erneut unter Druck. Neben dem deutlichen Kursverlust bei Nvidia sorgte ein kritischer Bericht über die Geschäftsentwicklung von OpenAI für Verunsicherung.  "
-    },
-    {
-      "title": "Nvidia: Trump fordert Ende von Huangs Befragungen",
-      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-trump-fordert-ende-von-huangs-befragungen-20461635.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 04 Dec 2026 20:36:00 GMT",
-      "description": "    US-Präsident Donald Trump sagte am Freitag, die deutliche Aussage von Nvidia-Chef Jensen Huang im Senat habe „nichts Kriminelles“ gezeigt. Zugleich erklärte Trump, der Kongress solle seine Anhörungen beenden, damit Huang „wieder an die Arbeit gehen kann“.  "
     },
     {
       "title": "Die Rettung ist das Problem: Polleit: \"Notenbanken gießen Benzin ins Feuer\"",
