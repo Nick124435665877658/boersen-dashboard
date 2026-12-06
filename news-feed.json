@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T09:59:09.410894+00:00",
+  "fetchedAt": "2026-12-06T10:58:22.263613+00:00",
   "articles": [
+    {
+      "title": "Thomas Gebert: Ich habe sogar VW gekauft",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/thomas-gebert-ich-habe-sogar-vw-gekauft-20458823.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 06 Dec 2026 10:00:00 GMT",
+      "description": "   Die letzten Wochen an der Börse waren anstrengend. Thomas Gebert bleibt optimistisch.  "
+    },
     {
       "title": "DER AKTIONÄR Wochenradar: 7. Dezember bis 13. Dezember 2026",
       "url": "https://www.deraktionaer.de/artikel/aktien/der-aktionaer-wochenradar-7dezember-bis-13-dezember-2026-20462056.html?feed=directrssfeed",
@@ -65,18 +72,25 @@
       "description": "   16 schwache Quartale in Folge bei Gucci: Bei Kering liegen die Nerven blank. Die Aktie dümpelt nahe ihrem Tief aus 2017. Mit einer groß angelegten Schmuck-Offensive will Konzernchef Luca de Meo den strauchelnden Luxuskonzern nun wieder auf Kurs bringen.  "
     },
     {
-      "title": "Kommentar: Deutschlands Autoindustrie muss mehr China wagen",
-      "url": "https://www.deraktionaer.de/artikel/aktien/kommentar-deutschlands-autoindustrie-muss-mehr-china-wagen-20461383.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 05 Dec 2026 07:00:00 GMT",
-      "description": "   Die deutsche Autoindustrie war jahrzehntelang ein Maßstab. In China hat sie ihren Vorsprung bereits verspielt. Die Verkäufe deutscher Hersteller im Reich der Mitte lagen im Jahr 2025 bei 3,9 Millionen Fahrzeugen – ein Viertel weniger als noch fünf Jahre zuvor.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Silber bricht nach oben aus: Silberpreis könnte jetzt bis Jahresende auf 60 US-Dollar steigen, wenn…",
+      "url": "https://www.wallstreet-online.de/nachricht/21798878-silber-bricht-aus-silberpreis-jahresende-60-us-dollar-steigen-wenn",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Spektakuläre Wende bei den Edelmetallen! Der Goldpreis schießt hoch und reißt Silber mit. Am Mittwoch entscheidet die Fed über die Jahresendrallye und ein mögliches Preisziel von 60 US-Dollar für Silber."
+    },
+    {
+      "title": "Geyers Marktkommentar: DAX – Eher Knecht Ruprecht statt Nikolaus?",
+      "url": "https://www.wallstreet-online.de/nachricht/21798887-geyers-marktkommentar-dax-knecht-ruprecht-nikolaus",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Weihnachtszeit sollte ja besinnlich sein. Die Märkte dürfte dagegen eher mit Überraschungen aufwarten. Noch kann es weiter nach oben laufen, neue Rekorde sind eher nicht zu erwarten. Der Bitcoin mit Crash."
     },
     {
       "title": "Die Rettung ist das Problem: Polleit – \"Notenbanken gießen Benzin ins Feuer\"",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Amazon investiert bis zu 100 Millionen US-Dollar in KI-gestützte Forschung. Mit dem Start-up Lila Sciences will der Konzern neue Materialien entwickeln."
-    },
-    {
-      "title": "Aktie nach Zahlen unter Druck: Starker Ausblick, schwache Aktie: Marvell kämpft mit hohen Erwartungen",
-      "url": "https://www.wallstreet-online.de/nachricht/21781511-aktie-zahlen-druck-starker-ausblick-schwache-aktie-marvell-kaempft-hohen-erwartungen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Marvell übertrifft im dritten Quartal knapp die Erwartungen und stellt für das Schlussquartal deutlich mehr in Aussicht als der Markt. Die Aktie gibt nachbörslich trotzdem nach."
-    },
-    {
-      "title": "Während man Huang grillt: Nvidia: Starinvestor traut seinen Augen kaum – so etwas hat er nie gesehen!",
-      "url": "https://www.wallstreet-online.de/nachricht/21781274-huang-grillt-nvidia-starinvestor-traut-augen-gesehen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Während Jensen Huang in Washington Rede und Antwort stehen muss, entdeckt Starinvestor Gary Black bei Nvidia eine historische Bewertung. Sein Vergleich mit einem berüchtigten US-Skandal macht die Sache noch explosiver."
     }
   ],
   "feedErrors": [
