@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T11:55:12.879765+00:00",
+  "fetchedAt": "2026-12-06T13:05:26.652281+00:00",
   "articles": [
+    {
+      "title": "KI-Euphorie kippt: Die besten Kaufgelegenheiten fühlen sich selten gut an",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/ki-euphorie-kippt-die-besten-kaufgelegenheiten-fuehlen-sich-selten-gut-an-20458777.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 06 Dec 2026 12:00:00 GMT",
+      "description": "   Jeder Börsenboom schafft die Voraussetzung für den nächsten Abschwung selbst. KI-Aktien geben zurzeit einen Vorgeschmack darauf. Investorenlegende Howard Marks erklärt, wie Anleger die Marktzyklen zu ihrem Vorteil nutzen können.  "
+    },
     {
       "title": "10,0 Prozent Dividende in 2027: Diese Aktien machen’s möglich!",
       "url": "https://www.deraktionaer.de/artikel/aktien/100-prozent-dividende-in-2027-diese-aktien-machens-moeglich-20462075.html?feed=directrssfeed",
@@ -65,18 +72,18 @@
       "description": "   Das milliardenschwere Stargate-Bündnis soll Amerikas KI-Vorsprung sichern. Doch an der Börse ist die erste Euphorie längst verpufft und die Oracle-Aktie steht massiv unter Druck.  "
     },
     {
-      "title": "Cannabis-Hype war nur Schall und Rauch",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/cannabis-hype-war-nur-schall-und-rauch-20458884.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "description": "   Auf die Kursrekorde der Cannabis-Aktien 2018 folgte der Crash. Heute sind die Aktien extrem im Minus, Erwartungen waren überzogen.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Diese Zahlen werden wichtig: Nvidia wankt erneut, jetzt muss es Broadcom richten! Außerdem: Adobe & Lululemon",
+      "url": "https://www.wallstreet-online.de/nachricht/21767462-zahlen-wichtig-nvidia-wankt-erneut-broadcom-richten-ausserdem-adobe-lululemon",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Diese in den kommenden Tagen (KW50) anstehenden US-Quartalszahlen müssen Anlegerinnen und Anleger kennen: Herausforderungen, Erwartungen und die aktuell eingepreisten Kursreaktionen – alles auf einen Blick!"
     },
     {
       "title": "Silber bricht nach oben aus: Silberpreis könnte jetzt bis Jahresende auf 60 US-Dollar steigen, wenn…",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Grizzly Research nimmt OHB ins Visier. Die Kursrallye beruhe vor allem auf dem SpaceX-Hype, das Wachstum hinke hinterher. Firmenchef Marco Fuchs erinnere die Autoren eher an Trevor Milton als an Elon Musk."
-    },
-    {
-      "title": "100 Millionen US-Dollar: Amazon startet ein neues KI-Projekt mit gewaltigem Potenzial",
-      "url": "https://www.wallstreet-online.de/nachricht/21781136-100-millionen-us-dollar-amazon-ki-projekt-gewaltigem-potenzial",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Amazon investiert bis zu 100 Millionen US-Dollar in KI-gestützte Forschung. Mit dem Start-up Lila Sciences will der Konzern neue Materialien entwickeln."
     }
   ],
   "feedErrors": [
