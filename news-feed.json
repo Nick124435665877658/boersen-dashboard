@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-07T15:14:54.882271+00:00",
+  "fetchedAt": "2026-12-07T16:21:09.523145+00:00",
   "articles": [
+    {
+      "title": "Trotz neuem China-Meilenstein: Tesla-Aktie unter Druck",
+      "url": "https://www.deraktionaer.de/artikel/aktien/tesla-aktie-neuer-meilenstein-in-china-20462789.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 15:19:00 GMT",
+      "description": "   Tesla hat in China die nächste Produktionsmarke geknackt. Im Werk Giga Shanghai lief das fünfmillionste Fahrzeug vom Band. Dafür benötigte der Elektroautobauer nur zwölf Monate seit dem letzten Millionen-Meilenstein. Auch Konzernchef Elon Musk gratulierte.  "
+    },
+    {
+      "title": "Panik bei Nvidia – schlimmster Crash seit 2018",
+      "url": "https://www.deraktionaer.de/artikel/aktien/panik-bei-nvidia-schlimmster-crash-seit-2018-20463227.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 15:10:44 GMT",
+      "description": "   Nvidia-Aktionäre machen eine harte Zeit durch. Am Montag setzt die Aktie des Chipgiganten ihren Sturzflug fort, verliert sechs Prozent auf 130 Dollar. Damit steht der Kurs nun tiefer als vor Jensen Huangs Rücktritt. Der Börsenwert ist auf 3,3 Billionen Dollar zusammengeschmolzen.  "
+    },
     {
       "title": "Bitcoin-Panik und „sofortige“ Quanten-Reaktion!  Hot-Stocks SentinelOne und CrowdStrike explodieren",
       "url": "https://www.deraktionaer.de/artikel/aktien/bitcoin-panik-und-sofortige-quanten-reaktion-hot-stocks-sentinelone-und-crowdstrike-explodieren-20463211.html?feed=directrssfeed",
@@ -58,18 +72,18 @@
       "description": "   Der KI-Boom kostet immer mehr Geld. Tech-Konzerne wie Softbank, Oracle und Co nehmen dafür Milliarden über den Kapitalmarkt auf. Doch die steigende Kreditnachfrage trifft auf hoch verschuldete Staaten. Die Bank für Internationalen Zahlungsausgleich (BIZ) warnt vor wachsenden Risiken für die Finanzmärkte.  "
     },
     {
-      "title": "Lufthansa: Jetzt ist es fix",
-      "url": "https://www.deraktionaer.de/artikel/aktien/lufthansa-jetzt-ist-es-fix-20462980.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 12:26:00 GMT",
-      "description": "    Lufthansa drängt auf eine vollständige Übernahme der portugiesischen Fluggesellschaft TAP und hat dafür ein Angebot vorgelegt. Ein Unternehmenssprecher bestätigte den Vorstoß in Frankfurt, nannte aber keinen Preis. Zuvor hatte Portugals Staatssekretär für Infrastruktur, Hugo Espírito Santo, die Offerte öffentlich mit 2,552 Milliarden Euro bezif"
+      "title": "Abnehm-Sensation: Eli Lilly übertrifft seinen eigenen Milliarden-Blockbuster",
+      "url": "https://www.wallstreet-online.de/nachricht/21804077-abnehm-sensation-eli-lilly-uebertrifft-milliarden-blockbuster",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Eli Lillys neue Abnehmspritze übertrifft in einer Vergleichsstudie sogar Zepbound. Das könnte dem Pharmakonzern einen entscheidenden Vorteil verschaffen."
     },
     {
-      "title": "Eli Lilly Aktie: Top News aus China – heute Showdown auf wichtigem Event?",
-      "url": "https://www.deraktionaer.de/artikel/pharma-biotech/eli-lilly-aktie-top-news-aus-china-heute-showdown-auf-wichtigem-event-20462987.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 12:20:00 GMT",
-      "description": "   Die Aktie von Eli Lilly hat in den vergangenen Monaten und Jahren eine beeindruckende Entwicklung hingelegt. Derzeit konsolidiert die Aktie etwas, am Freitag ging sie aber bereits wieder mit einem ordentlichen Plus aus dem Handel. Unterstützend wirken positive News aus China sowie Optimismus im Vorfeld des heutigen Innovation Day.  "
+      "title": "Hat Nvidia die Panik entfacht?: Bitcoin: Für Michael Burry ist die Kryptowährung nicht mal 1.000 US-Dollar wert",
+      "url": "https://www.wallstreet-online.de/nachricht/21802640-nvidia-panik-entfacht-bitcoin-michael-burry-kryptowaehrung-1-000-us-dollar-wert",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ausgerechnet ein technologischer Fortschritt von Nvidia könnte Bitcoin zum Verhängnis werden. Während Michael Burry den Wert der Kryptowährung infrage stellt, ziehen andere prominente Investoren Konsequenzen."
     },
     {
       "title": "Der neue Online Broker - Smartbroker",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der Bitcoin-Crash reißt ein Milliardenloch in die Bilanz von Strategy. Doch gefährlicher als die Buchverluste ist die schwindende finanzielle Flexibilität."
-    },
-    {
-      "title": "Sie lässt Taten folgen: Nvidia: Cathie Wood verkauft Aktien und erwartet einen gewaltigen Machtverlust!",
-      "url": "https://www.wallstreet-online.de/nachricht/21786320-laesst-taten-folgen-nvidia-cathie-wood-verkauft-aktien-erwartet-gewaltigen-machtverlust",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ausgerechnet einer der bekanntesten KI-Bullen der Wall Street rechnet mit massiven Marktanteilsverlusten beim Chipriesen. Gleichzeitig droht Jensen Huang neuer Ärger in Washington."
-    },
-    {
-      "title": "Raffinerie-Krise: Russland: Vom Diesel-Prinzen zum Bettelknaben",
-      "url": "https://www.wallstreet-online.de/nachricht/21787289-raffinerie-krise-russland-diesel-prinzen-bettelknaben",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Russland ist eine der größten Ölmachten der Welt und muss immer mehr Diesel und Benzin importieren. Die Folgen der ukrainischen Angriffe auf Raffinerien könnten bald Verbraucher weltweit treffen."
     }
   ],
   "feedErrors": [
