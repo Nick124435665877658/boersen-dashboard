@@ -1,6 +1,41 @@
 {
-  "fetchedAt": "2026-12-07T12:37:54.312415+00:00",
+  "fetchedAt": "2026-12-07T14:01:27.221080+00:00",
   "articles": [
+    {
+      "title": "Xiaomi: Aufatmen?",
+      "url": "https://www.deraktionaer.de/artikel/aktien/xiaomi-20462678.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 13:55:00 GMT",
+      "description": "   Die Aktie von Xiaomi hat bei 24,28 Hongkong-Dollar (umgerechnet 2,86 Euro) wieder nach oben gedreht. Damit wurde das Tief vom 8. Oktober erneut getestet. Jetzt gilt es, die 50-Tage-Linie bei 26,82 Hongkong-Dollar (3,15 Euro ) und die 100-Tage-Linie bei 27,10 Hongkong-Dollar (3,19 Euro) nach oben zu überwinden.  "
+    },
+    {
+      "title": "Dividendenaristokrat Coca-Cola vor neuen Rekorden?",
+      "url": "https://www.deraktionaer.de/artikel/aktien/coca-cola-20463088.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 13:34:00 GMT",
+      "description": "    Die Aktie von Coca-Cola hat sich im Börsenjahr 2026 sehr gut entwickelt und kletterte auf neue Rekordstände. Und geht es nach zahlreichen Analysten, so hat der Dividendenaristokrat immer noch Luft nach oben. So hat heute etwa die  kanadische Bank RBC das Kursziel für Coca-Cola von 96 auf 105 Dollar erhöht.  "
+    },
+    {
+      "title": "Nvidia-Aktie unter Druck: Jetzt gerät auch Huang in Erklärungsnot",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-aktie-unter-druck-jetzt-geraet-auch-huang-in-erklaerungsnot-20463087.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 13:29:00 GMT",
+      "description": "   Die Nvidia-Aktie kommt nicht zur Ruhe. Nach dem heftigen Kursrutsch am Freitag ging es zum Wochenstart weiter abwärts. Neben den persönlichen Vorwürfen gegen CEO Jensen Huang rücken nun auch die Geschäftszahlen des Chipriesen in den Fokus. Anleger müssen sich auf weitere Turbulenzen einstellen.  "
+    },
+    {
+      "title": "TK Accelis mit ersten Zahlen – die Details des Börsenneulings",
+      "url": "https://www.deraktionaer.de/artikel/aktien/tk-accelis-mit-ersten-zahlen-die-details-des-boersenneulings-20462584.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 13:17:00 GMT",
+      "description": "   Ende Oktober ging der Werkstoffhändler TK Accelis an die Börse. Nun hat die Tochter des Industriekonzerns Thyssenkrupp erstmals eigenständig Zahlen vorgelegt. Angesichts des per Ende September gebrochenen Geschäftsjahres gab es zudem einen Ausblick auf das neue Geschäftsjahr.  "
+    },
+    {
+      "title": "Wegen OpenAI: KI-Schulden explodieren",
+      "url": "https://www.deraktionaer.de/artikel/aktien/wegen-openai-ki-schulden-explodieren-20463048.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 12:54:10 GMT",
+      "description": "   Der KI-Boom kostet immer mehr Geld. Tech-Konzerne wie Softbank, Oracle und Co nehmen dafür Milliarden über den Kapitalmarkt auf. Doch die steigende Kreditnachfrage trifft auf hoch verschuldete Staaten. Die Bank für Internationalen Zahlungsausgleich (BIZ) warnt vor wachsenden Risiken für die Finanzmärkte.  "
+    },
     {
       "title": "Lufthansa: Jetzt ist es fix",
       "url": "https://www.deraktionaer.de/artikel/aktien/lufthansa-jetzt-ist-es-fix-20462980.html?feed=directrssfeed",
@@ -37,46 +72,39 @@
       "description": "   Warren Buffett war zweifellos der erfolgreichste Investor aller Zeiten. Doch selbst hartgesottene Börsianer geraten ins Staunen, wenn man die historischen Renditezahlen von Berkshire Hathaway genauer unter die Lupe nimmt.  "
     },
     {
-      "title": "Nvidia: Jetzt auch noch das",
-      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-jetzt-auch-noch-das-20462373.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 10:50:00 GMT",
-      "description": "    Nvidia muss den ausführlichen Bericht zum Quartal, das am 25. Oktober endete, später vorlegen. Die Frist lief am Freitag ab. Als Grund nannte der Konzern „wesentliche Schwächen in den internen Kontrollen der Finanzberichterstattung“. Frühere Berichte seien davon nicht betroffen.  "
-    },
-    {
-      "title": "Anthropic-Chef gegen KI-Pause: Kein Alleingang ohne China",
-      "url": "https://www.deraktionaer.de/artikel/krypto/anthropic-chef-gegen-ki-pause-kein-alleingang-ohne-china-20462765.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 10:41:00 GMT",
-      "description": "   Anthropic-Chef Dario Amodei lehnt einen einseitigen Entwicklungsstopp bei künstlicher Intelligenz ab. Eine Pause für US-Konzerne sei nur dann sinnvoll, wenn China nachweisbar mitziehe. Während die Sorge vor Sicherheitsrisiken wächst, bleibt das Kräftemessen mit Peking für den Konzern entscheidend.  "
-    },
-    {
-      "title": "Vestas-Aktie bricht 15 Prozent ein",
-      "url": "https://www.deraktionaer.de/artikel/aktien/vestas-20462798.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 10:31:00 GMT",
-      "description": "    Das schmerzt: Die Aktie von Vestas Wind verliert im heutigen Handel satte 15 Prozent. Der Auslöser war ein Vorfall im niederländischen Offshore-Windpark Hollandse Kust West: Während des Betriebs brach ein Rotorblatt einer V236-Turbine mit 15 Megawatt Leistung.  "
-    },
-    {
-      "title": "Pharma-Aktie mit frischem Schwung: Folgt jetzt die Neubewertung?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/pharma-aktie-mit-frischem-schwung-folgt-jetzt-die-neubewertung-20462777.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 10:24:00 GMT",
-      "description": "   Ein Pharma-Riese steckt mitten im Wandel: Neuere Medikamente gewinnen an Bedeutung, und die Wirkstoffpipeline eröffnet zusätzliche Wachstumsperspektiven. Auch die Aktie nimmt wieder Fahrt auf und hat wichtige charttechnische Hürden überwunden. Mit einer starken Dividende und einem einstelligen KGV für 2027 könnte die Aktie jetzt vor einer Neubew"
-    },
-    {
-      "title": "Tesla-Aktie: Neuer Meilenstein in China",
-      "url": "https://www.deraktionaer.de/artikel/aktien/tesla-aktie-neuer-meilenstein-in-china-20462789.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 10:16:00 GMT",
-      "description": "   Tesla hat in China die nächste Produktionsmarke geknackt. Im Werk Giga Shanghai lief das fünfmillionste Fahrzeug vom Band. Dafür benötigte der Elektroautobauer nur zwölf Monate seit dem letzten Millionen-Meilenstein. Auch Konzernchef Elon Musk gratulierte.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Bitcoin: Die LÖSUNG kommt?!",
+      "url": "https://www.wallstreet-online.de/nachricht/21803501-bitcoin-loesung-kommt",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Außerdem schauen wir, was AnFin aus charttechnischer Sicht aktuell signalisiert. Bleibt also dran!"
+    },
+    {
+      "title": "340,525 Bitcoin bewegt: Binance setzt auf neue Wallets, bevor die Quantenbedrohung real wird",
+      "url": "https://www.wallstreet-online.de/nachricht/21803072-340-525-bitcoin-bewegt-binance-wallets-quantenbedrohung-real",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Binance verlagert Bitcoin im Wert von 15 Milliarden US-Dollar auf neue Wallets. Der CEO hält die Angst vor einem Quantenangriff jedoch für überzogen."
+    },
+    {
+      "title": "2 Tage vor dem Fed-Entscheid: Peter Schiff: Was Bitcoin vernichten könnte, könnte Gold explodieren lassen",
+      "url": "https://www.wallstreet-online.de/nachricht/21802451-2-tage-fed-entscheid-peter-schiff-bitcoin-vernichten-koennte-gold-explodieren",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Peter Schiff rechnet mit einer gewaltigen Kapitalverschiebung zugunsten der Edelmetalle. Ein Zusammenbruch des Kryptomarktes könnte sogar die US-Notenbank zu einer geldpolitischen Kehrtwende zwingen."
+    },
+    {
+      "title": "Kommentar: Darum zerstört Jensen Huang Nvidia",
+      "url": "https://www.wallstreet-online.de/nachricht/21803129-kommentar-zerstoert-jensen-huang-nvidia",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Rückkehr von Jensen Huang zu Nvidia könnte sich mehr und mehr als echter Kontraindikator für den Chipriesen herausstellen."
     },
     {
       "title": "Breaking News: Aus für die Elon Inc.: Tesla lässt SpaceX-Deal platzen",
@@ -749,34 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Citi erwartet eine weitere Fed-Zinserhöhung im Januar. Das könnte den KI-Ausbau bremsen. Ausgerechnet der KI-Investitionsboom schafft zusätzlichen Preisdruck – und damit Risiken für seine Finanzierung."
-    },
-    {
-      "title": "Mitten in der Restrukturierung: Diese Aktie hat sich in drei Tagen verfünffacht! Doch Vorsicht ist geboten",
-      "url": "https://www.wallstreet-online.de/nachricht/21786629-mitten-restrukturierung-aktie-tagen-verfuenffacht-vorsicht-geboten",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Aktie von ABO Energy hat sich seit Dienstag vervielfacht obwohl der Konzern in der Restrukturierung steckt. Neue Fakten liefern ein Windparkverkauf und eine verlängerte Stillhaltefrist."
-    },
-    {
-      "title": "3.000, 3.500 oder 3.700?: Diese Marken entscheiden jetzt über den Goldpreis",
-      "url": "https://www.wallstreet-online.de/nachricht/21786398-3-000-3-500-3-700-marken-entscheiden-goldpreis",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Gold zieht wieder an und knackt eine wichtige Marke. Doch Analysten bleiben skeptisch und sehen sogar Platz nach unten. Am Freitag könnte sich entscheiden, wohin die Reise für das Edelmetall geht."
-    },
-    {
-      "title": "Saudi Aramco unter Druck?: Droht der nächste Ölpreisschock? Iran verschärft den Ton!",
-      "url": "https://www.wallstreet-online.de/nachricht/21784328-saudi-aramco-druck-droht-oelpreisschock-iran-verschaerft-ton",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Lage am Ölmarkt spitzt sich weiter zu. Iran droht mit Angriffen auf die Energieinfrastruktur der Golfstaaten. Während die Ölpreise weiter steigen, wächst das Risiko für Saudi Aramco."
-    },
-    {
-      "title": "Nach starkem Kursanstieg: Gelingt der Evotec-Aktie jetzt die Trendwende?",
-      "url": "https://www.wallstreet-online.de/nachricht/21784802-starkem-kursanstieg-gelingt-evotec-aktie-trendwende",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Doppelboden bei 2,42 Euro, Sprung über die 50-Tage-Linie und bullishe Divergenzen sprechen für eine Gegenbewegung – doch die schwache Geschäftsentwicklung bleibt der Klotz am Bein."
     }
   ],
   "feedErrors": [
