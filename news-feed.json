@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T17:39:45.512681+00:00",
+  "fetchedAt": "2026-12-07T18:39:16.415240+00:00",
   "articles": [
     {
       "title": "Anthropic: Zwangskäufe – darum fällt die Aktie trotzdem",
@@ -70,6 +70,20 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 07 Dec 2026 13:17:00 GMT",
       "description": "   Ende Oktober ging der Werkstoffhändler TK Accelis an die Börse. Nun hat die Tochter des Industriekonzerns Thyssenkrupp erstmals eigenständig Zahlen vorgelegt. Angesichts des per Ende September gebrochenen Geschäftsjahres gab es zudem einen Ausblick auf das neue Geschäftsjahr.  "
+    },
+    {
+      "title": "Starker Halbleiterwert: Die aussichtsreichste Chip-Aktie für 2027? Nvidia ist es nicht!",
+      "url": "https://www.wallstreet-online.de/nachricht/21802301-starker-halbleiterwert-aussichtsreichste-chip-aktie-2027-nvidia-nicht",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Starke Fertigungskompetenzen, eine gesunde Unternehmensbilanz und eine Bewertung deutlich unter dem Branchendurchschnitt machen Auftragsfertiger GlobalFoundries zu einer aussichtsreichen Wette für 2027."
+    },
+    {
+      "title": "Mehr Erholung, Sport: Endlich ein vernünftiger Einsatz von KI",
+      "url": "https://www.wallstreet-online.de/nachricht/21803453-erholung-sport-endlich-vernuenftiger-einsatz-ki",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Während Unternehmen auf höhere Gewinne durch KI hoffen und Beschäftigte um ihre Jobs bangen, zeigen Studien eine andere Perspektive: KI hat das Potenzial, Arbeitnehmern Lebenszeit zurückzugeben."
     },
     {
       "title": "Rohöl: Tankerbeschuss in Hormus: Das Diesel-Drama geht weiter",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Notenbank Federal Reserve schreibt Milliardenverluste, eine US-amerikanische Bank bricht zusammen. AXINO-Partner Jan Willhöft erklärt, warum irgendwann die Rechnung kommt und was das für Gold bedeutet."
-    },
-    {
-      "title": "Rüstungsaktien im Rallyemodus: Rüstungsaktie explodiert um 44 % – folgt jetzt der nächste Milliarden-Deal?",
-      "url": "https://www.wallstreet-online.de/nachricht/21786332-ruestungsaktien-rallyemodus-ruestungsaktie-explodiert-44-folgt-milliarden-deal",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der französische Rüstungskonzern Safran greift nach dem Nachtsichtspezialisten Theon International. Der Milliarden-Deal befeuert Übernahmespekulationen um einen weiteren europäischen Rüstungswert."
-    },
-    {
-      "title": "Krypto-Untergang: Bitcoin im Crash: Krypto-Blutbad greift auf Krypto-Broker über",
-      "url": "https://www.wallstreet-online.de/nachricht/21787406-krypto-untergang-bitcoin-crash-krypto-blutbad-greift-krypto-broker",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Bitcoin-Kurs stürzt am Donnerstag auf ein Zweijahrestief ab und reißt den gesamten Kryptomarkt in die Tiefe."
     }
   ],
   "feedErrors": [
