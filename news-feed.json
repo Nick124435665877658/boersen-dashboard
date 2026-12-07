@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T02:43:16.628713+00:00",
+  "fetchedAt": "2026-12-07T03:44:11.260378+00:00",
   "articles": [
     {
       "title": "Robinhood: Weniger Krypto, als viele denken",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sat, 05 Dec 2026 11:00:00 GMT",
       "description": "   Ein Kredit auf den eigenen Token wird World Liberty Financial zum Verhängnis. Nun droht dem Trump-Projekt auch ein politisches Nachspiel.  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Spannende Updates von: Eli Lilly, Glencore, Stabilus, VDMA, TKMS und TK Accelis",
+      "url": "https://www.wallstreet-online.de/nachricht/21793013-wichtigsten-termine-spannende-updates-von-eli-lilly-glencore-stabilus-vdma-tkms-tk-accelis",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Dividende verdreifacht: Poste Italiane glänzt mit einer erstaunlichen Dividendenserie",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Während eine Krise nach der anderen die Aktienmärkte erschüttert, halten sich Schwellenländeranleihen erstaunlich stabil. Große Vermögensverwalter sehen auch für 2027 erhebliches Potenzial."
-    },
-    {
-      "title": "Deutscher Chipausrüster: Aixtron bläst zur Offensive: Bringen diese zwei Deals die Trendwende?",
-      "url": "https://www.wallstreet-online.de/nachricht/21781346-deutscher-chipausruester-aixtron-blaest-offensive-deals-trendwende",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der deutsche Chipausrüster Aixtron setzt auf Wachstum und investiert kräftig. Neben einer Übernahme in Südkorea kündigt der Konzern einen millionenschweren Aktienrückkauf an. Gelingt die Trendwende?"
     }
   ],
   "feedErrors": [
