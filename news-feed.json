@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-07T16:21:09.523145+00:00",
+  "fetchedAt": "2026-12-07T17:39:45.512681+00:00",
   "articles": [
+    {
+      "title": "Anthropic: Zwangskäufe – darum fällt die Aktie trotzdem",
+      "url": "https://www.deraktionaer.de/artikel/aktien/anthropic-zwangskaeufe-darum-faellt-die-aktie-trotzdem-20463287.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 07 Dec 2026 16:55:00 GMT",
+      "description": "   Der jüngste Börsenneuling hat an der Wall Street für ein Rekorddebüt gesorgt und steuert bereits auf den nächsten institutionellen Meilenstein zu. Doch während passive Indexfonds ihre Milliarden bereitstellen müssen, gerät die jüngste Kursrally zu Wochenbeginn ins Stocken.  "
+    },
     {
       "title": "Trotz neuem China-Meilenstein: Tesla-Aktie unter Druck",
       "url": "https://www.deraktionaer.de/artikel/aktien/tesla-aktie-neuer-meilenstein-in-china-20462789.html?feed=directrssfeed",
@@ -65,11 +72,25 @@
       "description": "   Ende Oktober ging der Werkstoffhändler TK Accelis an die Börse. Nun hat die Tochter des Industriekonzerns Thyssenkrupp erstmals eigenständig Zahlen vorgelegt. Angesichts des per Ende September gebrochenen Geschäftsjahres gab es zudem einen Ausblick auf das neue Geschäftsjahr.  "
     },
     {
-      "title": "Wegen OpenAI: KI-Schulden explodieren",
-      "url": "https://www.deraktionaer.de/artikel/aktien/wegen-openai-ki-schulden-explodieren-20463048.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 12:54:10 GMT",
-      "description": "   Der KI-Boom kostet immer mehr Geld. Tech-Konzerne wie Softbank, Oracle und Co nehmen dafür Milliarden über den Kapitalmarkt auf. Doch die steigende Kreditnachfrage trifft auf hoch verschuldete Staaten. Die Bank für Internationalen Zahlungsausgleich (BIZ) warnt vor wachsenden Risiken für die Finanzmärkte.  "
+      "title": "Rohöl: Tankerbeschuss in Hormus: Das Diesel-Drama geht weiter",
+      "url": "https://www.wallstreet-online.de/nachricht/21804092-rohoel-tankerbeschuss-hormus-diesel-drama",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die globalen Dieselpreise kennen kein Halten. Und das, obwohl trotz Beschuss wieder mehr Rohöl durch die Straße von Hormus fließt."
+    },
+    {
+      "title": "Kommt die Ölschwemme?: Experten erwarten einen Ölpreisrutsch 2027",
+      "url": "https://www.wallstreet-online.de/nachricht/21803960-oelschwemme-experten-erwarten-oelpreisrutsch-2027",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Anhaltende Angriffe auf Tanker im Nahen Osten sorgen für Verunsicherung am Rohölmarkt. Doch für 2027 rechnen Experten mit einem gewaltigen Angebotsüberschuss und deutlich sinkenden Preisen."
+    },
+    {
+      "title": "Ein gefährlicher Konsens: Fed: Was am Mittwoch passieren soll, könnte die Welt in eine Rezession stürzen",
+      "url": "https://www.wallstreet-online.de/nachricht/21802760-gefaehrlicher-konsens-fed-mittwoch-passieren-soll-welt-rezession-stuerzen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Wall Street schließt eine Zinspause am Mittwoch praktisch aus. Moody’s-Chefökonom Mark Zandi warnt jedoch vor einem schwerwiegenden Fehler. Die jüngsten Arbeitsmarktdaten geben ihm neue Argumente."
     },
     {
       "title": "Abnehm-Sensation: Eli Lilly übertrifft seinen eigenen Milliarden-Blockbuster",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der Bitcoin-Kurs stürzt am Donnerstag auf ein Zweijahrestief ab und reißt den gesamten Kryptomarkt in die Tiefe."
-    },
-    {
-      "title": "Bezos vs. Musk: Amazon greift SpaceX an: Raketenflotte wird verdoppelt",
-      "url": "https://www.wallstreet-online.de/nachricht/21787871-bezos-vs-musk-amazon-greift-spacex-an-raketenflotte-verdoppelt",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Amazon sichert sich 120 zusätzliche Raketenstarts bei Blue Origin. Damit will der Konzern mehr als 5.000 neue Satelliten ins All bringen."
-    },
-    {
-      "title": "Cybersecurity Hui–Bitcoin Pfui: TSMC: Korb für Elon Musk | Safran: Einkaufstour | Mercedes: USA-Schock?",
-      "url": "https://www.wallstreet-online.de/video/21787322-cybersecurity-hui-bitcoin-pfui-tsmc-korb-elon-musk-safran-einkaufstour-mercedes-usa-schock",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Eine kurze Warnung der NSA und der Markt ist in heller Aufregung. Cybersecurity-Aktien haussieren und Kryptowährungen stürzen ab. Warum schlägt der US-Geheimdienst Alarm und wie sollten Anleger darauf reagieren?"
-    },
-    {
-      "title": "Das Kartenhaus fällt: Strategy in der Finanzierungsfalle – führt der Bitcoin-Crash zur Geldnot?",
-      "url": "https://www.wallstreet-online.de/nachricht/21787325-kartenhaus-faellt-strategy-finanzierungsfalle-fuehrt-bitcoin-crash-geldnot",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Bitcoin-Crash reißt ein Milliardenloch in die Bilanz von Strategy. Doch gefährlicher als die Buchverluste ist die schwindende finanzielle Flexibilität."
     }
   ],
   "feedErrors": [
