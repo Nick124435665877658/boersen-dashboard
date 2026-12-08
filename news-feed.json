@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T02:42:24.162822+00:00",
+  "fetchedAt": "2026-12-08T03:41:07.317277+00:00",
   "articles": [
     {
       "title": "Nvidia-Anwalt gegen Huang, Tesla-Absturz – der Tag an der Wall Street",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 07 Dec 2026 14:38:00 GMT",
       "description": "   Kursverluste schrecken ab. Doch diese 3 Börsenlegenden suchen genau dann nach neuen Chancen. Im neuen Aktien-Report „Die Legenden-Formel“ zeigt Börsenexperte Ingo Nix, welche 3 Aktien er mit den Ansätzen von Benjamin Graham, John Templeton und André Kostolany ausgewählt hat.  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Fokus auf: Microsoft, Thyssenkrupp, British American Tobacco, Johnson & Johnson",
+      "url": "https://www.wallstreet-online.de/nachricht/21798950-wichtigsten-termine-fokus-auf-microsoft-thyssenkrupp-british-american-tobacco-johnson-johnson",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Bulgarien im Fokus +108% : Viele weitere Black Friday Angebote – was jetzt kaufen?",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Welche Gründe das sind und was dafür passieren muss, ist Gegenstand der heutigen Ausgabe"
-    },
-    {
-      "title": "WIG20 mit Rallye: Milliardenregen für Polen: Ausländische Anleger treiben die Börse an",
-      "url": "https://www.wallstreet-online.de/nachricht/21786626-wig20-rallye-milliardenregen-polen-auslaendische-anleger-treiben-boerse",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Polens Leitindex hat sich innerhalb von vier Jahren mehr als verdreifacht. Internationale Investoren entdecken den Markt für sich. EU-Milliarden und eine boomende Wirtschaft eröffnen weitere Chancen."
     }
   ],
   "feedErrors": [
