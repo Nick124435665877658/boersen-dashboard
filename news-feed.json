@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T04:42:39.757128+00:00",
+  "fetchedAt": "2026-12-08T05:38:48.602839+00:00",
   "articles": [
+    {
+      "title": "Rheinmetall: Der nächste Auftrag der Bundeswehr",
+      "url": "https://www.deraktionaer.de/artikel/aktien/rheinmetall-der-naechste-auftrag-der-bundeswehr-20463187.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 05:30:00 GMT",
+      "description": "    Die Bundeswehr hat Rheinmetall mit weiteren geschützten und hochmobilen Sanitätseinrichtungen beauftragt. Das Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (BAAINBw) rief 16 zusätzliche Systeme aus dem im September 2025 geschlossenen Rahmenvertrag ab.  "
+    },
     {
       "title": "Nvidia-Anwalt gegen Huang, Tesla-Absturz – der Tag an der Wall Street",
       "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-anwalt-gegen-huang-tesla-absturz-der-tag-an-der-wall-street-20463459.html?feed=directrssfeed",
@@ -65,11 +72,11 @@
       "description": "   Die Künstliche Intelligenz wird wöchentlich mächtiger – millionenfach attackieren KI-Agenten Firmen, Behörden, Gebäude und Schiffe. Jetzt rückt sogar der Bitcoin ins Rampenlicht. Das Depot 2030 profitiert stark.  "
     },
     {
-      "title": "Graham, Templeton, Kostolany: Diese Legenden-Formel enthüllt 3 Top-Aktien",
-      "url": "https://www.deraktionaer.de/artikel/aktien/graham-templeton-kostolany-diese-legenden-formel-enthuellt-3-top-aktien-20463184.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 14:38:00 GMT",
-      "description": "   Kursverluste schrecken ab. Doch diese 3 Börsenlegenden suchen genau dann nach neuen Chancen. Im neuen Aktien-Report „Die Legenden-Formel“ zeigt Börsenexperte Ingo Nix, welche 3 Aktien er mit den Ansätzen von Benjamin Graham, John Templeton und André Kostolany ausgewählt hat.  "
+      "title": "Dividende gegen Tankschmerzen: Teuerstes Tankjahr: Nicht der Spritpreisdeckel, Dividende helfen Autofahrern",
+      "url": "https://www.wallstreet-online.de/nachricht/21803612-dividende-tankschmerzen-teuerstes-tankjahr-spritpreisdeckel-dividende-helfen-autofahrern",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "2026 geht als teuerstes Tankjahr in die Geschichte ein. Ab Januar soll ein staatlicher Spritpreisdeckel Autofahrer entlasten. Doch Berechnungen zeigen, wie gering die tatsächliche Ersparnis ausfallen könnte."
     },
     {
       "title": "Commodity in the Spotlight: 4-Million-Ton Port: Millennial Potash Puts Gabon’s Banio Potash Project on Course!",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Krieg, Inflation, steigende Zinsen und Turbulenzen bei KI-Aktien haben Anlegern 2026 zugesetzt. Dennoch blicken große Investmentbanken optimistisch auf 2027. Auch der KI-Boom könnte in eine neue Phase eintreten."
-    },
-    {
-      "title": "Nach 35 % Absturz: Chip-Aktie unter Druck – jetzt wittern Analysten das große Comeback",
-      "url": "https://www.wallstreet-online.de/nachricht/21788411-35-absturz-chip-aktie-druck-wittern-analysten-grosse-comeback",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Micron hat kräftig verloren. Doch Goldman Sachs sieht eine attraktive Einstiegschance und traut dem Speicherchiphersteller eine deutliche Erholung zu."
     }
   ],
   "feedErrors": [
