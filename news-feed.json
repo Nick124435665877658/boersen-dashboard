@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T03:41:07.317277+00:00",
+  "fetchedAt": "2026-12-08T04:42:39.757128+00:00",
   "articles": [
     {
       "title": "Nvidia-Anwalt gegen Huang, Tesla-Absturz – der Tag an der Wall Street",
@@ -70,6 +70,20 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 07 Dec 2026 14:38:00 GMT",
       "description": "   Kursverluste schrecken ab. Doch diese 3 Börsenlegenden suchen genau dann nach neuen Chancen. Im neuen Aktien-Report „Die Legenden-Formel“ zeigt Börsenexperte Ingo Nix, welche 3 Aktien er mit den Ansätzen von Benjamin Graham, John Templeton und André Kostolany ausgewählt hat.  "
+    },
+    {
+      "title": "Commodity in the Spotlight: 4-Million-Ton Port: Millennial Potash Puts Gabon’s Banio Potash Project on Course!",
+      "url": "https://www.wallstreet-online.de/nachricht/21804503-commodity-the-spotlight-4-million-ton-port-millennial-potash-puts-gabon-s-banio-potash-project-on-course",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "A deep-water port only 40 km from Banio is set to open the export route for Millennial Potash. Its capacity of 4 million metric tons per year leaves room for a multi-stage expansion."
+    },
+    {
+      "title": "Rohstoff im Rampenlicht: 4-Mio.-Tonnen-Hafen: Millennial Potash bringt Gabuns Kaliprojekt Banio auf Kurs!",
+      "url": "https://www.wallstreet-online.de/nachricht/21804521-rohstoff-rampenlicht-4-mio-tonnen-hafen-millennial-potash-bringt-gabuns-kaliprojekt-banio-kurs",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ein Tiefwasserhafen nur 40 km von Banio entfernt soll Millennial Potash den Exportweg öffnen. Die Kapazität von 4 Mio. Tonnen pro Jahr lässt Raum für einen mehrstufigen Ausbau."
     },
     {
       "title": "Ihre wichtigsten Termine: Fokus auf: Microsoft, Thyssenkrupp, British American Tobacco, Johnson & Johnson",
@@ -756,20 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Micron hat kräftig verloren. Doch Goldman Sachs sieht eine attraktive Einstiegschance und traut dem Speicherchiphersteller eine deutliche Erholung zu."
-    },
-    {
-      "title": "\"Ignorieren Sie das nicht\": Bitcoin: Anthropic & Google warnen – für Anleger könnte es um alles gehen!",
-      "url": "https://www.wallstreet-online.de/nachricht/21786269-ignorieren-nicht-bitcoin-anthropic-google-warnen-anleger-gehen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Tech-Giganten drängen nach neuen KI-Erkenntnissen zur Eile. Noch sind nicht alle Details bekannt. Für Bitcoin könnte sich eine zentrale Bedrohung deutlich früher als erwartet entwickeln."
-    },
-    {
-      "title": "Etheruem: Unterstützungen wackeln! Ich bin Optimistisch!",
-      "url": "https://www.wallstreet-online.de/nachricht/21788561-etheruem-unterstuetzungen-wackeln-optimistisch",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Welche Gründe das sind und was dafür passieren muss, ist Gegenstand der heutigen Ausgabe"
     }
   ],
   "feedErrors": [
