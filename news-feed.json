@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T17:22:58.560606+00:00",
+  "fetchedAt": "2026-12-08T18:31:10.520211+00:00",
   "articles": [
+    {
+      "title": "US-Aktien: Zitterpartie vor Fed – Palantir und Co trotzen neuem Nvidia-Downer",
+      "url": "https://www.deraktionaer.de/artikel/aktien/us-aktien-zitterpartie-vor-fed-palantir-und-co-trotzen-neuem-nvidia-downer-20464803.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 17:23:00 GMT",
+      "description": "   Die erhoffte Gegenbewegung an den US-Börsen gerät kurz nach Handelsstart schon wieder ins Wanken. Während neue Berichte über mutmaßlichen Chip-Schmuggel den Branchenprimus Nvidia erneut belasten und die US-Notenbank ihre entscheidende Zinssitzung aufnimmt, wächst die Nervosität.  "
+    },
     {
       "title": "Nvidia: Huang-Comeback verpufft – Chip-Händler reagieren radikal",
       "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-huang-comeback-verpufft-chip-haendler-reagieren-radikal-20464740.html?feed=directrssfeed",
@@ -65,18 +72,32 @@
       "description": "   Für Meta wird der Gegenwind schärfer: Nach der Löschung von 1,54 Millionen Facebook- und Instagram-Konten in Australien droht nun auch in Europa ein ähnliches Szenario. Am Dienstag hat Großbritannien ein ähnliches Verbot auf den Weg gebracht. Von Mai 2027 an sollen Kinder unter 16 Jahren in Großbritannien kein Konto mehr auf großen Plattformen f"
     },
     {
-      "title": "Adobe-Zahlen am 9. Dezember: Jetzt die Chance für die Aktie?",
-      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/adobe-20464387.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 08 Dec 2026 13:15:00 GMT",
-      "description": "   Adobe hat im dritten Geschäftsquartal 6,76 Milliarden Dollar umgesetzt, so viel wie nie in einem dritten Quartal und 13 Prozent mehr als vor einem Jahr. Die Aktie steht seit Jahresbeginn trotzdem 38,6 Prozent tiefer.   "
+      "title": "Hebel-Idee | Long-Chance: Netflix-Aktie vor Comeback – Chance auf +119 % inklusive!",
+      "url": "https://www.wallstreet-online.de/nachricht/21809981-hebel-idee-long-chance-netflix-aktie-comeback-chance-119-inklusive",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Eine Bewertung deutlich unter der historischen Norm und erste technische Verbesserungen sprechen jetzt für ein Comeback der Netflix-Aktie."
+    },
+    {
+      "title": "Schnäppchen oder Anlegerfalle?: KGV von 3,5: Die billigste Börse der Welt",
+      "url": "https://www.wallstreet-online.de/nachricht/21810593-schnaeppchen-anlegerfalle-kgv-3-5-billigste-boerse-welt",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Türkische Aktien sind so günstig wie kaum andere weltweit. Doch Inflation, politische Risiken und der Verfall der Lira haben Anleger viel Geld gekostet. Warum sich jetzt dennoch eine Chance ergeben könnte."
+    },
+    {
+      "title": "Experte warnt im Interview: \"Wir sind schon mitten im Crash\"",
+      "url": "https://www.wallstreet-online.de/nachricht/21809006-experte-warnt-interview-wir-mitten-crash",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "DAX und S&P 500 auf Rekordkurs, doch die Hälfte der US-Aktien liegt mehr als 20 Prozent im Minus. Vermögensverwalter Stefan Schrader sieht einen \"Crash auf Raten\" und erklärt, wo er bei Gold und Anleihen Chancen erkennt."
     },
     {
       "title": "Fed-Chef: Leitzins: Macht Kevin Warsh einen historischen Fehler?",
       "url": "https://www.wallstreet-online.de/nachricht/21810272-fed-chef-leitzins-kevin-warsh-historischen-fehler",
       "publisher": "wallstreet:online",
       "publishedAt": "",
-      "description": "Die Federal Reserve (Fed) soll sich wieder ihren Kernkompetenzen zuwenden, so der Fed-Chaf Kevin Warsh. Wie sehen diese aus, in Zeiten hoher Inflation?"
+      "description": "Die Federal Reserve (Fed) soll sich wieder ihren Kernkompetenzen zuwenden, so der Fed-Chef Kevin Warsh. Wie sehen diese aus in Zeiten hoher Inflation?"
     },
     {
       "title": "Sein Vermögen im Feuer: Nvidia: Wie viel Trump verloren haben könnte, bevor er Huang zurückholte",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Goldman Sachs sieht den Speichermarkt auch 2027 im Griff der KI-Nachfrage. Bei Micron steigen die Analysten nach dem Kursrutsch ein, Seagate verliert dagegen sein Kaufvotum. Favorit bleibt SanDisk."
-    },
-    {
-      "title": "Europas digitale Aufrüstung: Rheinmetall, Thales und Saab: Europas Rüstungselite schmiedet Allianz",
-      "url": "https://www.wallstreet-online.de/nachricht/21791165-europas-digitale-aufruestung-rheinmetall-thales-saab-europas-ruestungselite-schmiedet-allianz",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Europa treibt die Digitalisierung seiner Streitkräfte voran. Ein multinationales Rüstungsprojekt geht in die nächste Phase. Neben Thales sind auch Rheinmetall, Saab und Leonardo beteiligt."
-    },
-    {
-      "title": "Lufthansa scheitert: DAX, MDAX, SDAX: Diese Aufsteiger kommen – und diese Aktien gehen",
-      "url": "https://www.wallstreet-online.de/nachricht/21792410-lufthansa-scheitert-dax-mdax-sdax-aufsteiger-aktien",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Lufthansa verpasst erneut den Aufstieg in den DAX. Im MDAX und SDAX gibt es dagegen mehrere Veränderungen. Ein Unternehmen schafft den Sprung nach oben."
-    },
-    {
-      "title": "Hier sehen Analysten Chancen!: Tech-Aktien nach dem Crash: Billig nur auf dem Papier?",
-      "url": "https://www.wallstreet-online.de/nachricht/21792860-analysten-chancen-tech-aktien-crash-billig-papier",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Tech-Aktien sind so stark eingebrochen wie seit 2008 nicht mehr. Billig sind sie laut UBS aber nur, wenn die Rekordrenditen halten. Die Experten raten daher zu Titeln mit verlässlichen Geldflüssen."
     }
   ],
   "feedErrors": [
