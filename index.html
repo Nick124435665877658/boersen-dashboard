@@ -164,7 +164,7 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
 </head>
 <body>
 <div id="app">
-<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 06.12.26-D</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
+<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 08.12.26-A</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
 <main id="pages">
 <section class="page active" id="overview">
  <div class="overview-top"><div><h1>Mein Depot</h1><div class="muted">Bestand und Investment-Watchlist</div><div class="mode-switch"><button id="modeBestand" class="active">Bestand sehen</button><button id="modePlan">Invest planen</button><button id="modeFavorites">Favoriten auswählen</button></div></div><div class="top-actions"><button id="historyOpenBtn">📜 Historie</button><button id="refresh">↻ Aktualisieren</button></div></div>
@@ -260,6 +260,15 @@ async function loadCurrentPrices(targets=trackedAssets()){
   const fx=a.currency==='EUR'?[]:fxNow[a.fx];
   if(a.currency!=='EUR'&&!fx?.length)throw new Error('Aktueller Wechselkurs fehlt: '+a.fx);
   let converted=convertSeries(prices,fx,a.currency);
+  // Börse Stuttgart (EUR) ergänzen, sobald sie neuere Kurse hat als die US-Börse (z. B. morgens).
+  const deSymbol={QBTS:'RQ0.SG',RGTI:'A00.SG'}[a.id];
+  if(deSymbol){
+   try{
+    const de=await fetchYahoo(deSymbol,'1d','5m');
+    const lastUs=converted.length?converted[converted.length-1].time:0;
+    converted=converted.concat(de.filter(p=>p.time>lastUs));
+   }catch(_){} // kein deutscher Kurs: US-Kurs behalten
+  }
   const latest=converted[converted.length-1];
   if(!latest)throw new Error('Kein aktueller Kurs: '+a.symbol);
   intradayCache[a.id]=converted;
@@ -1332,7 +1341,7 @@ async function startSession(user){
   const imported=await loadUserData();
   hideLogin();setSaveState('saved');
   currentPage=0;buildOverview();showPage(0);
-  document.getElementById('status').textContent=window.LightweightCharts?'Dashboard-Version 06.12.26-D · starte Kursabruf …':'Chart-Bibliothek nicht geladen';
+  document.getElementById('status').textContent=window.LightweightCharts?'Dashboard-Version 08.12.26-A · starte Kursabruf …':'Chart-Bibliothek nicht geladen';
   if(imported)showNotice('✓ Daten übernommen',imported+' Werte von diesem Gerät sind jetzt in deinem Konto gespeichert. Ab sofort siehst du sie auf jedem Gerät, auf dem du dich anmeldest.');
   refreshAll();
   if(!refreshTimer)refreshTimer=setInterval(()=>refreshAll(),30000);
