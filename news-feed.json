@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-08T15:13:40.370593+00:00",
+  "fetchedAt": "2026-12-08T16:16:19.503219+00:00",
   "articles": [
+    {
+      "title": "China steht vor dem nächsten Rekord",
+      "url": "https://www.deraktionaer.de/artikel/indizes/china-steht-vor-dem-naechsten-rekord-20464563.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 15:30:00 GMT",
+      "description": "   Die chinesische Exportmaschine läuft weiterhin auf Hochtouren. Allen Widernissen, wie den anhaltenden geopolitischen Spannungen, zum Trotz wird das Reich der Mitte im laufenden Jahr aller Voraussicht nach einen neuen Rekord bei seinem Außenhandelsüberschuss erzielen.  "
+    },
+    {
+      "title": "Gute Nachrichten: Dieses Urteil könnte die Aktien-Steuerregeln ändern",
+      "url": "https://www.deraktionaer.de/artikel/aktien/gute-nachrichten-dieses-urteil-koennte-die-aktien-steuerregeln-aendern-20464602.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 15:24:00 GMT",
+      "description": "   Das Bundesverfassungsgericht hat eine wichtige Entscheidung für deutsche Aktienanleger getroffen. Die bisherige Beschränkung bei der steuerlichen Verrechnung von Aktienverlusten ist verfassungswidrig. Künftig könnten Anleger Verluste aus Aktienverkäufen auch mit anderen Kapitalerträgen verrechnen.  "
+    },
     {
       "title": "Verliert die Evonik-Aktie den Boden?",
       "url": "https://www.deraktionaer.de/artikel/aktien/verliert-die-evonik-aktie-den-boden-20464607.html?feed=directrssfeed",
@@ -58,18 +72,18 @@
       "description": "   Nur wenige Wochen nach seinem spektakulären Börsengang steht Anthropic vor dem Aufstieg in mehrere bedeutende Aktienindizes. Eigentlich sollte die Aufnahme für zusätzliche Nachfrage nach den Papieren des KI-Giganten sorgen. Doch nun regt sich Widerstand.  "
     },
     {
-      "title": "BASF: \"Ein weiterer Sargnagel\"",
-      "url": "https://www.deraktionaer.de/artikel/aktien/basf-ein-weiterer-sargnagel-20464294.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 08 Dec 2026 12:50:00 GMT",
-      "description": "    BASF-Chef Markus Kamieth fordert Änderungen an der geplanten Reform des EU-Emissionshandels. Das Votum des Umweltausschusses sei ein \"fatales Signal an den Industriestandort Europa\", sagte er der Deutschen Presse-Agentur. Die Pläne verknappten Zertifikate schneller und könnten Unternehmen zu unrentablen Investitionen zwingen.  "
+      "title": "Silberpreis: Wichtige Marken im Blick: Silber verdoppelt sich 2027",
+      "url": "https://www.wallstreet-online.de/nachricht/21810143-silberpreis-wichtige-marken-blick-silber-verdoppelt-2027",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Silberpreis könnte sich ausgehend von seinem jetzigen Stand sich im nächsten Jahr verdoppeln."
     },
     {
-      "title": "Johnson & Johnson patzt – Aktie am Dow-Ende",
-      "url": "https://www.deraktionaer.de/artikel/pharma-biotech/johnson-johnson-patzt-aktie-am-dow-ende-20464360.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 08 Dec 2026 12:48:00 GMT",
-      "description": "   Der im Dow Jones gelistete Konzern Johnson & Johnson hält am heutigen Dienstag einen Investor Day ab. Neben Einblicken in die jüngsten Forschungsentwicklungen gibt das Unternehmen dem Kapitalmarkt auch neue Ziele mit an die Hand. In einer ersten Reaktion rutscht die Aktie ans Ende des amerikanischen Leitindex.  "
+      "title": "\"Steil, tief und lang\": Burry fürchtet den großen Absturz – unter 64 Aktien entdeckt er nur eine Perle",
+      "url": "https://www.wallstreet-online.de/nachricht/21810107-steil-tief-lang-burry-fuerchtet-grossen-absturz-64-aktien-entdeckt-perle",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Michael Burry hat die Bewertungen von 64 Aktien nach einem Berechnungsfehler korrigiert. Besonders drastisch fällt seine neue Rechnung für Palantir aus. Bei Oracle kommt er sogar zu einem negativen Wert."
     },
     {
       "title": "Der neue Online Broker - Smartbroker",
@@ -107,8 +121,8 @@
       "description": "Das Börsenjahr 2026 wurde über weite Strecken von einer beeindruckenden Kupferpreisrallye dominiert. Auch lange nachdem Gold und Silber eingebrochen waren, haussierte das Industriemetall. Welche Chancen hat Kupfer 2027?"
     },
     {
-      "title": "Verkaufssignale im Chart: Alarmstufe Rot! Droht Nvidia jetzt die Zweistelligkeit?",
-      "url": "https://www.wallstreet-online.de/nachricht/21805004-verkaufssignale-chart-alarmstufe-rot-droht-nvidia-zweistelligkeit",
+      "title": "Verkaufssignale im Chart: Alarmstufe Rot! Nvidia-Aktie bald zweistellig?",
+      "url": "https://www.wallstreet-online.de/nachricht/21805004-verkaufssignale-chart-alarmstufe-rot-nvidia-aktie-zweistellig",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Ein vergesslicher CEO, fehlende Pflichtdokumente und neue Untersuchungen belasten die Nvidia-Aktie. Doch auch technisch sieht es schlecht aus."
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Starke Zahlen, schwacher Ausblick: Charttechnisch verschärft sich die Lage, doch KGV 14,5 und ein Aktienrückkauf über 500 Millionen Dollar sprechen für eine antizyklische Einstiegschance."
-    },
-    {
-      "title": "Coinbase ruft \"Code Red\" aus: Bitcoin knapp vor dem Abgrund: Fällt diese Marke, droht Anlegern ein Desaster",
-      "url": "https://www.wallstreet-online.de/nachricht/21792140-coinbase-ruft-code-red-aus-bitcoin-knapp-abgrund-faellt-marke-droht-anlegern-desaster",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Angst am Optionsmarkt hat ein Niveau wie zuletzt nach dem FTX-Zusammenbruch erreicht. Eine Derivateexpertin warnt vor einem Absturzszenario, das Bitcoin-Anlegern weitere massive Verluste bescheren könnte."
-    },
-    {
-      "title": "Huang im Kreuzverhör: Wie Nvidia-Chips einem Iran-Satelliten geholfen haben sollen",
-      "url": "https://www.wallstreet-online.de/nachricht/21791189-huang-kreuzverhoer-nvidia-chips-iran-satelliten-geholfen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ein Satellit aus China, genutzt vom Iran, angelernt mit Nvidia-Chips? Ein Bericht bringt Jensen Huang im Senat in Erklärungsnot. Und die Senatoren werden immer ungeduldiger."
     }
   ],
   "feedErrors": [
