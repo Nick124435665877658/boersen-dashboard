@@ -1,11 +1,53 @@
 {
-  "fetchedAt": "2026-12-08T05:38:48.602839+00:00",
+  "fetchedAt": "2026-12-08T06:38:31.795549+00:00",
   "articles": [
+    {
+      "title": "US-Regierung gehackt: Dieser Cybersecurity-Index profitiert",
+      "url": "https://www.deraktionaer.de/artikel/aktien/us-regierung-gehackt-dieser-cybersecurity-index-profitiert-20463587.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 06:15:00 GMT",
+      "description": "   Cyberangriffe treffen längst nicht mehr nur Unternehmen. Jetzt ist ein Zahlungssystem des US-Außenministeriums nach einem Hackerangriff abgeschaltet worden. Der Vorfall zeigt, wie verwundbar selbst staatliche Institutionen sind. Für die Cybersecurity-Branche bedeutet das: Der Bedarf an Schutzlösungen dürfte weiter steigen.  "
+    },
+    {
+      "title": "Audi-Stellenabbau: \"Operation Kahlschlag\" bei VW-Tochter",
+      "url": "https://www.deraktionaer.de/artikel/aktien/audi-stellenabbau-operation-kahlschlag-bei-vw-tochter-20463592.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 06:12:00 GMT",
+      "description": "   Die VW-Tochter Audi setzt zum nächsten tiefen Schnitt bei Personal und Löhnen an. Laut einem Informationsblatt von IG Metall und Betriebsrat sollen in Deutschland bis zu 12.500 weitere Stellen wegfallen, zusätzlich zu den 7.500, die bis Ende 2029 bereits vereinbart sind.  "
+    },
+    {
+      "title": "Bitcoin: Musk gibt Entwarnung",
+      "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-musk-gibt-entwarnung-20463552.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 06:00:00 GMT",
+      "description": "   Bitcoin verlor in der vergangenen Woche 22,6 Prozent an Wert und schloss bei rund 46.400 Dollar. Zwischenzeitlich fiel die Digitalwährung am Wochenende sogar unter die Marke von 41.000 Dollar. Nun meldet sich Elon Musk zu Wort und versucht, die Nerven der Anleger zu beruhigen.  "
+    },
+    {
+      "title": "Türchen 8 – 5 % auf TSI USA",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/tuerchen-8-5-auf-tsi-usa-20453865.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 06:00:00 GMT",
+      "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Hinter Türchen 8 geht der Blick über den Atlantik: Sie erhalten 5 % Rabatt auf TSI USA im Monats- oder Jahresabo. Wenn Sie sich für die US-Märkte interessieren, entdecken Sie das heutige Angebot und informieren Sie sich über die verfügbaren Laufzeiten.  "
+    },
+    {
+      "title": "DAX stärker erwartet: Infineon, Munich Re, Thyssenkrupp, Rheinmetall und Siemens Energy im Fokus",
+      "url": "https://www.deraktionaer.de/artikel/aktien/dax-20463555.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 05:43:00 GMT",
+      "description": "    Der DAX wird vorbörslich 0,5 Prozent höher taxiert, nachdem er am Montag mit Verlusten in die Woche der US-Notenbank gestartet ist. Nach einem Auftakt bei 25.825 Punkten kam er bis auf 25.936 Punkte voran. Belastet von KI-Sorgen und schwachen Industrieaufträgen schloss er dann 0,5 Prozent oder 118 Punkte tiefer bei 25.  "
+    },
+    {
+      "title": "Nvidia-Aktie: Vance fordert schärfere Exportkontrollen",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-aktie-vance-fordert-schaerfere-exportkontrollen-20463557.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 05:37:00 GMT",
+      "description": "   Der Fall Jensen Huang erhöht den Druck auf Nvidia. US-Vizepräsident JD Vance fordert den Kongress auf, die Exportkontrollen für KI-Chips zu verschärfen. Bei einer Pressekonferenz am Montag verwies er auf die jüngsten Anhörungen des Nvidia-Chefs. Diese hätten deutlich gemacht, dass Washington den Abfluss moderner Technologie nach China stärker ve"
+    },
     {
       "title": "Rheinmetall: Der nächste Auftrag der Bundeswehr",
       "url": "https://www.deraktionaer.de/artikel/aktien/rheinmetall-der-naechste-auftrag-der-bundeswehr-20463187.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 08 Dec 2026 05:30:00 GMT",
+      "publishedAt": "Tue, 08 Dec 2026 05:21:00 GMT",
       "description": "    Die Bundeswehr hat Rheinmetall mit weiteren geschützten und hochmobilen Sanitätseinrichtungen beauftragt. Das Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (BAAINBw) rief 16 zusätzliche Systeme aus dem im September 2025 geschlossenen Rahmenvertrag ab.  "
     },
     {
@@ -30,46 +72,18 @@
       "description": "   Nach einem steilen Einbruch auf den tiefsten Stand seit fast drei Jahren schöpfen Krypto-Anleger zu Wochenbeginn wieder etwas Hoffnung. Eine Warnung von US-Geheimdiensten vor neuartigen Cyber-Gefahren hatte tagelang Panikverkäufe und Zwangsliquidationen in Milliardenhöhe ausgelöst.  "
     },
     {
-      "title": "Eli Lilly: Spektakuläre Daten! Neuer Wirkstoff schlägt Abnehm-Blockbuster",
-      "url": "https://www.deraktionaer.de/artikel/aktien/eli-lilly-spektakulaere-daten-neuer-wirkstoff-schlaegt-abnehm-blockbuster-20463423.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 19:43:00 GMT",
-      "description": "   Der US-Pharmariese lässt auf die Ankündigungen Taten folgen. Pünktlich zum mit Spannung erwarteten Innovation Day liefert der Konzern klinische Daten, die den weltweiten Milliardenmarkt für Abnehmmedikamente auf den Kopf stellen dürften. Ausgerechnet der hauseigene Spitzenreiter gerät dabei ins Hintertreffen.  "
+      "title": "Washington erhöht den Druck: Nvidia: Vance verteidigt Huang – und fordert härtere Exportregeln",
+      "url": "https://www.wallstreet-online.de/nachricht/21806153-washington-erhoeht-druck-nvidia-vance-verteidigt-huang-haertere-exportregeln",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "JD Vance stellt sich hinter Jensen Huang und fordert schärfere Exportkontrollen für KI-Chips. Im US-Kongress gibt es konkrete Vorstöße. Eine Aktionärsklage verschärft zugleich den Streit um die Rückkehr des Nvidia-Chefs."
     },
     {
-      "title": "AMD mitgerissen vom Nvidia-Wirbel – Kritik an Leerverkäufer",
-      "url": "https://www.deraktionaer.de/artikel/aktien/amd-mitgerissen-vom-nvidia-wirbel-kritik-an-leerverkaeufer-20463417.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 19:06:00 GMT",
-      "description": "   Während Nvidia unter anderem wegen mutmaßlicher Umwege nach China unter Druck steht, gerät auch der größte Verfolger ins Visier der Börse. Leerverkäufer wittern ein brisantes Einfallstor, und die Aktie hat deutlich an Boden verloren. Doch ist die Sippenhaft von AMD wirklich berechtigt?  "
-    },
-    {
-      "title": "Anthropic: Zwangskäufe – darum fällt die Aktie trotzdem",
-      "url": "https://www.deraktionaer.de/artikel/aktien/anthropic-zwangskaeufe-darum-faellt-die-aktie-trotzdem-20463287.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 16:55:00 GMT",
-      "description": "   Der jüngste Börsenneuling hat an der Wall Street für ein Rekorddebüt gesorgt und steuert bereits auf den nächsten institutionellen Meilenstein zu. Doch während passive Indexfonds ihre Milliarden bereitstellen müssen, gerät die jüngste Kursrally zu Wochenbeginn ins Stocken.  "
-    },
-    {
-      "title": "Trotz neuem China-Meilenstein: Tesla-Aktie unter Druck",
-      "url": "https://www.deraktionaer.de/artikel/aktien/tesla-aktie-neuer-meilenstein-in-china-20462789.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 15:19:00 GMT",
-      "description": "   Tesla hat in China die nächste Produktionsmarke geknackt. Im Werk Giga Shanghai lief das fünfmillionste Fahrzeug vom Band. Dafür benötigte der Elektroautobauer nur zwölf Monate seit dem letzten Millionen-Meilenstein. Auch Konzernchef Elon Musk gratulierte.  "
-    },
-    {
-      "title": "Panik bei Nvidia – schlimmster Crash seit 2018",
-      "url": "https://www.deraktionaer.de/artikel/aktien/panik-bei-nvidia-schlimmster-crash-seit-2018-20463227.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 15:10:44 GMT",
-      "description": "   Nvidia-Aktionäre machen eine harte Zeit durch. Am Montag setzt die Aktie des Chipgiganten ihren Sturzflug fort, verliert sechs Prozent auf 130 Dollar. Damit steht der Kurs nun tiefer als vor Jensen Huangs Rücktritt. Der Börsenwert ist auf 3,3 Billionen Dollar zusammengeschmolzen.  "
-    },
-    {
-      "title": "Bitcoin-Panik und „sofortige“ Quanten-Reaktion!  Hot-Stocks SentinelOne und CrowdStrike explodieren",
-      "url": "https://www.deraktionaer.de/artikel/aktien/bitcoin-panik-und-sofortige-quanten-reaktion-hot-stocks-sentinelone-und-crowdstrike-explodieren-20463211.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 07 Dec 2026 14:57:00 GMT",
-      "description": "   Die Künstliche Intelligenz wird wöchentlich mächtiger – millionenfach attackieren KI-Agenten Firmen, Behörden, Gebäude und Schiffe. Jetzt rückt sogar der Bitcoin ins Rampenlicht. Das Depot 2030 profitiert stark.  "
+      "title": "Die fetten Jahre sind um: Speicherboom könnte bald enden – Bernstein straft Micron ab",
+      "url": "https://www.wallstreet-online.de/nachricht/21803222-fetten-jahre-um-speicherboom-enden-bernstein-straft-micron",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Euphorie um den KI-getriebenen Speicherboom könnte bald nachlassen. Bernstein sieht den Höhepunkt nahen und stuft Micron herab."
     },
     {
       "title": "Dividende gegen Tankschmerzen: Teuerstes Tankjahr: Nicht der Spritpreisdeckel, Dividende helfen Autofahrern",
@@ -756,20 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der Silberpreis legte zuletzt kräftig zu. Doch die Stimmung ist explosiv. Morgen werden wichtige US-Arbeitsmarktdaten erwartet. Diese könnten Silber durch die Decke jagen oder aber die Erholung im Keim ersticken."
-    },
-    {
-      "title": "\"Es ist erst der Anfang\": Nvidia-Chef Huang im Senat: Affären, Schmuggel und ein Lügenvorwurf",
-      "url": "https://www.wallstreet-online.de/nachricht/21789071-es-anfang-nvidia-chef-huang-senat-affaeren-schmuggel-luegenvorwurf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nvidia-Chef Huang räumt im Senat Affären und Schmuggel ein, bestreitet aber Lügen. Warren verlangt Strafverfolgung bei Rechtsbruch, Handelsminister Lutnick droht eine Vorladung."
-    },
-    {
-      "title": "Ausblick für 2027: Schon eine leichte Normalisierung kann eine Rallye auslösen, sagen Börsenprofis",
-      "url": "https://www.wallstreet-online.de/nachricht/21788159-ausblick-2027-leichte-normalisierung-rallye-ausloesen-boersenprofis",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Krieg, Inflation, steigende Zinsen und Turbulenzen bei KI-Aktien haben Anlegern 2026 zugesetzt. Dennoch blicken große Investmentbanken optimistisch auf 2027. Auch der KI-Boom könnte in eine neue Phase eintreten."
     }
   ],
   "feedErrors": [
