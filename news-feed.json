@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T16:16:19.503219+00:00",
+  "fetchedAt": "2026-12-08T17:22:58.560606+00:00",
   "articles": [
+    {
+      "title": "Nvidia: Huang-Comeback verpufft – Chip-Händler reagieren radikal",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-huang-comeback-verpufft-chip-haendler-reagieren-radikal-20464740.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 16:37:00 GMT",
+      "description": "   Auch heute bleibt die Nvidia-Aktie unter Druck. Im US-Handel liegt der Kurs gut ein Prozent im Minus, bei 129,36 Dollar. Damit ist ein Großteil des Kurssprungs, den Jensen Huangs Rückkehr als Nvidia-Chef am 23. November ausgelöst hatte (Hoch: 171,50 Dollar), schon wieder verpufft.  "
+    },
     {
       "title": "China steht vor dem nächsten Rekord",
       "url": "https://www.deraktionaer.de/artikel/indizes/china-steht-vor-dem-naechsten-rekord-20464563.html?feed=directrssfeed",
@@ -65,11 +72,18 @@
       "description": "   Adobe hat im dritten Geschäftsquartal 6,76 Milliarden Dollar umgesetzt, so viel wie nie in einem dritten Quartal und 13 Prozent mehr als vor einem Jahr. Die Aktie steht seit Jahresbeginn trotzdem 38,6 Prozent tiefer.   "
     },
     {
-      "title": "Anthropic: Plötzlich steht alles auf der Kippe",
-      "url": "https://www.deraktionaer.de/artikel/aktien/anthropic-ploetzlich-steht-alles-auf-der-kippe-20464428.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 08 Dec 2026 13:10:00 GMT",
-      "description": "   Nur wenige Wochen nach seinem spektakulären Börsengang steht Anthropic vor dem Aufstieg in mehrere bedeutende Aktienindizes. Eigentlich sollte die Aufnahme für zusätzliche Nachfrage nach den Papieren des KI-Giganten sorgen. Doch nun regt sich Widerstand.  "
+      "title": "Fed-Chef: Leitzins: Macht Kevin Warsh einen historischen Fehler?",
+      "url": "https://www.wallstreet-online.de/nachricht/21810272-fed-chef-leitzins-kevin-warsh-historischen-fehler",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Federal Reserve (Fed) soll sich wieder ihren Kernkompetenzen zuwenden, so der Fed-Chaf Kevin Warsh. Wie sehen diese aus, in Zeiten hoher Inflation?"
+    },
+    {
+      "title": "Sein Vermögen im Feuer: Nvidia: Wie viel Trump verloren haben könnte, bevor er Huang zurückholte",
+      "url": "https://www.wallstreet-online.de/nachricht/21810305-feuer-nvidia-trump-verloren-koennte-huang-zurueckholte",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Donald Trump räumt ein, dass der Tech-Ausverkauf sein Eingreifen wahrscheinlich beeinflusst hat. Eine neue CNBC-Recherche zeigt, welche Summen dabei für den US-Präsidenten persönlich auf dem Spiel standen."
     },
     {
       "title": "Silberpreis: Wichtige Marken im Blick: Silber verdoppelt sich 2027",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Tech-Aktien sind so stark eingebrochen wie seit 2008 nicht mehr. Billig sind sie laut UBS aber nur, wenn die Rekordrenditen halten. Die Experten raten daher zu Titeln mit verlässlichen Geldflüssen."
-    },
-    {
-      "title": "Starke Langzeitdaten: Wichtiger Pharma-Erfolg: AstraZeneca mit Krebs-Hammer",
-      "url": "https://www.wallstreet-online.de/nachricht/21792386-starke-langzeitdaten-wichtiger-pharma-erfolg-astrazeneca-krebs-hammer",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "AstraZeneca präsentiert starke Langzeitdaten für sein Krebsmedikament Tagrisso. Die Kombination mit Chemotherapie verbessert die Überlebenschancen deutlich."
-    },
-    {
-      "title": "Erwartungen übertroffen: KI-Perle UiPath bricht ein – jetzt mit KGV 13 abstauben?",
-      "url": "https://www.wallstreet-online.de/nachricht/21792278-erwartungen-uebertroffen-ki-perle-uipath-bricht-kgv-13-abstauben",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Starke Zahlen, schwacher Ausblick: Charttechnisch verschärft sich die Lage, doch KGV 14,5 und ein Aktienrückkauf über 500 Millionen Dollar sprechen für eine antizyklische Einstiegschance."
     }
   ],
   "feedErrors": [
