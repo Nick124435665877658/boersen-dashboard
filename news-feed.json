@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T18:31:10.520211+00:00",
+  "fetchedAt": "2026-12-08T19:45:15.686415+00:00",
   "articles": [
+    {
+      "title": "Manchester United: Größter Transfer-Hammer aller Zeiten? Es geht um zig Milliarden",
+      "url": "https://www.deraktionaer.de/artikel/aktien/manchester-united-groesster-transfer-hammer-aller-zeiten-es-geht-um-zig-milliarden-20464899.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 08 Dec 2026 18:52:00 GMT",
+      "description": "   Sportlich taumelt der englische Traditionsklub seit Monaten von einer Enttäuschung zur nächsten. Heute Abend geht es in der Champions League gegen RB Leipzig. Doch an der New Yorker Börse explodiert plötzlich die Fantasie. Berichte über ein gigantisches Übernahmeangebot aus dem Nahen Osten katapultieren den Kurs auf den höchsten Stand seit Jahre"
+    },
     {
       "title": "US-Aktien: Zitterpartie vor Fed – Palantir und Co trotzen neuem Nvidia-Downer",
       "url": "https://www.deraktionaer.de/artikel/aktien/us-aktien-zitterpartie-vor-fed-palantir-und-co-trotzen-neuem-nvidia-downer-20464803.html?feed=directrssfeed",
@@ -65,11 +72,18 @@
       "description": "   Innerhalb weniger Tage fällt Bitcoin von etwas über 61.000 auf rund 41.000 US-Dollar. Krypto-Experte Oliver Michel spricht von einer Häufung merkwürdiger Umstände – doch was steckt wirklich hinter dem Absturz? Gemeinsam mit Chefkorrespondentin Johanna Krämer ordnet er die Chronologie ein, blickt auf Fed und Inflationsdaten und spricht über die F"
     },
     {
-      "title": "Meta-Aktie: 1,5 Millionen Konten weg - und noch viel mehr in Gefahr",
-      "url": "https://www.deraktionaer.de/artikel/aktien/meta-aktie-15-millionen-konten-weg-und-noch-viel-mehr-gefahr--20464306.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Tue, 08 Dec 2026 13:55:00 GMT",
-      "description": "   Für Meta wird der Gegenwind schärfer: Nach der Löschung von 1,54 Millionen Facebook- und Instagram-Konten in Australien droht nun auch in Europa ein ähnliches Szenario. Am Dienstag hat Großbritannien ein ähnliches Verbot auf den Weg gebracht. Von Mai 2027 an sollen Kinder unter 16 Jahren in Großbritannien kein Konto mehr auf großen Plattformen f"
+      "title": "Drittgrößtes Gold-Land: Peking im Goldrausch: China kauft seit über zwei Jahren jeden Monat zu",
+      "url": "https://www.wallstreet-online.de/nachricht/21809696-drittgroesstes-gold-land-peking-goldrausch-china-kauft-jahren-monat",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "China hat Frankreich und Italien bei den Goldreserven wohl überholt. Nur USA, Deutschland und der IWF halten mehr. Die Notenbank in Peking kauft seit über zwei Jahren Monat für Monat Gold zu."
+    },
+    {
+      "title": "Der neue Online Broker - Smartbroker",
+      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Hebel-Idee | Long-Chance: Netflix-Aktie vor Comeback – Chance auf +119 % inklusive!",
@@ -119,13 +133,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Michael Burry hat die Bewertungen von 64 Aktien nach einem Berechnungsfehler korrigiert. Besonders drastisch fällt seine neue Rechnung für Palantir aus. Bei Oracle kommt er sogar zu einem negativen Wert."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "KI-Sicherheit im Fokus: Microsoft macht Druck – und fordert strengere KI-Kontrollen",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Wall Street hatte mit einem soliden Plus gerechnet. Doch der US-Arbeitsmarkt liefert eine böse Überraschung. Und ein Wert passt so gar nicht ins Bild. Was das für die Zinsentscheidung am Mittwoch bedeutet."
-    },
-    {
-      "title": "Speicherboom hält an: SanDisk, Micron, Seagate: Welche Aktie bei Goldman jetzt vorne liegt",
-      "url": "https://www.wallstreet-online.de/nachricht/21792434-speicherboom-haelt-an-sandisk-micron-seagate-aktie-goldman",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Goldman Sachs sieht den Speichermarkt auch 2027 im Griff der KI-Nachfrage. Bei Micron steigen die Analysten nach dem Kursrutsch ein, Seagate verliert dagegen sein Kaufvotum. Favorit bleibt SanDisk."
     }
   ],
   "feedErrors": [
