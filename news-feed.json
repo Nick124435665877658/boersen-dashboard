@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T03:22:17.993047+00:00",
+  "fetchedAt": "2026-12-09T05:06:54.539047+00:00",
   "articles": [
     {
       "title": "Aktien vor Fed im Plus, Profis verkaufen Nvidia, GameStop und Lululemon mit Zahlen – Wall-Street-Tag",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Tue, 08 Dec 2026 15:24:00 GMT",
       "description": "   Das Bundesverfassungsgericht hat eine wichtige Entscheidung für deutsche Aktienanleger getroffen. Die bisherige Beschränkung bei der steuerlichen Verrechnung von Aktienverlusten ist verfassungswidrig. Künftig könnten Anleger Verluste aus Aktienverkäufen auch mit anderen Kapitalerträgen verrechnen.  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Alle Analysten-Augen auf: Broadcom, Adobe, Dürr AG und Tui Group",
+      "url": "https://www.wallstreet-online.de/nachricht/21805532-wichtigsten-termine-analysten-augen-auf-broadcom-adobe-duerr-ag-tui-group",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Drittgrößtes Gold-Land: Peking im Goldrausch: China kauft seit über zwei Jahren jeden Monat zu",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Ein Bericht zu OpenAI löst eine neue Schockwelle bei Tech-Aktien aus. Ist die Weihnachtsrallye damit ins Wasser gefallen? Es könnte nämlich im Laufe des Tages nämlich noch schlimmer werden!"
-    },
-    {
-      "title": "Minus 6.000 Jobs: Der US-Arbeitsmarkt schwächelt 5 Tage vor dem Zinsentscheid",
-      "url": "https://www.wallstreet-online.de/nachricht/21793172-minus-6-000-jobs-us-arbeitsmarkt-schwaechelt-5-tage-zinsentscheid",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Wall Street hatte mit einem soliden Plus gerechnet. Doch der US-Arbeitsmarkt liefert eine böse Überraschung. Und ein Wert passt so gar nicht ins Bild. Was das für die Zinsentscheidung am Mittwoch bedeutet."
     }
   ],
   "feedErrors": [
