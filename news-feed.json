@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-09T09:10:36.966663+00:00",
+  "fetchedAt": "2026-12-09T10:55:02.625890+00:00",
   "articles": [
+    {
+      "title": "Broadcom-Aktie: 37 Prozent unter Hoch – Zahlen heute als Chance?",
+      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/broadcom-preview-auf-die-zahlen--20463802.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 09 Dec 2026 10:11:00 GMT",
+      "description": "   Broadcom hat seine Zahlen im Grunde schon verraten. Rund 34,8 Milliarden Dollar Umsatz soll der Chipkonzern im vierten Geschäftsquartal erzielt haben, fast doppelt so viel wie vor einem Jahr. Die Aktie steht vor dem Bericht heute Abend trotzdem 37 Prozent unter ihrem Hoch vom Juni.  "
+    },
+    {
+      "title": "Bitcoin: So schlimm war es noch nie",
+      "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-so-schlimm-war-es-noch-nie-20465527.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 09 Dec 2026 10:00:00 GMT",
+      "description": "   Der Bitcoin hat in seiner noch vergleichsweise jungen Geschichte bereits einige schmerzhafte Bärenmärkte durchlebt. Doch der aktuelle Abschwung stellt zumindest in einer Hinsicht sämtliche bisherigen Krisen in den Schatten. Noch nie dauerte der Abstieg vom Rekordhoch bis zum bisherigen Tief so lange wie diesmal.  "
+    },
+    {
+      "title": "Prysmian-Rivale geht in die Vollen – Aktie crasht",
+      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/prysmian-rivale-geht-in-die-vollen-aktie-crasht-20465522.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 09 Dec 2026 09:16:00 GMT",
+      "description": "   Die Konsolidierung im Kabelmarkt setzt sich fort. Nachdem sich  Prysmian die US-amerikanische Atkore für etwa 3,3 Milliarden Euro unter den Nagel gerissen  und einen   "
+    },
     {
       "title": "TUI-Zahlen: Dividende steigt um 80 Prozent",
       "url": "https://www.deraktionaer.de/artikel/aktien/tui-zahlen-20465222.html?feed=directrssfeed",
@@ -21,13 +42,6 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Wed, 09 Dec 2026 09:04:00 GMT",
       "description": "   Jamie Dimon von JPMorgan Chase und David Solomon von Goldman Sachs treffen am Mittwoch im Weißen Haus auf US-Präsident Donald Trump. Der Grund: Die wachsenden Gefahren durch Künstliche Intelligenz für die Sicherheit kritischer Infrastruktur. Dabei geht es auch um den Schutz des Finanzsystems.  "
-    },
-    {
-      "title": "Broadcom-Aktie: 37 Prozent unter Hoch – Zahlen heute als Chance?",
-      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/broadcom-preview-auf-die-zahlen--20463802.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 09 Dec 2026 08:42:00 GMT",
-      "description": "   Broadcom hat seine Zahlen im Grunde schon verraten. Rund 34,8 Milliarden Dollar Umsatz soll der Chipkonzern im vierten Geschäftsquartal erzielt haben, fast doppelt so viel wie vor einem Jahr. Die Aktie steht vor dem Bericht heute Abend trotzdem 37 Prozent unter ihrem Hoch vom Juni.  "
     },
     {
       "title": "Bayer: Das ist die Zukunft",
@@ -58,25 +72,32 @@
       "description": "   Der DAX legt trotz schwacher Vorgaben zu, doch die Fed-Entscheidung und die Broadcom-Zahlen halten Anleger in Atem. Bei Nvidia verschärft die Frist für den Quartalsbericht die Unsicherheit. Im Fokus heute stehen Heidelberg Materials, Porsche SE, SAP, Schott Pharma und Singulus.  "
     },
     {
-      "title": "Tesla: Deal mit SpaceX vom Tisch – das sagen die Analysten",
-      "url": "https://www.deraktionaer.de/artikel/aktien/tesla-20463890.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 09 Dec 2026 07:55:00 GMT",
-      "description": "   Kein Deal zwischen Tesla und SpaceX. Die beiden Konzerne haben überraschend ihre Gespräche über einen möglichen Zusammenschluss eingestellt. Die Tesla-Aktie geriet unter Druck. Und jetzt?  "
-    },
-    {
-      "title": "BYD: Das könnte für den Turnaround sorgen",
-      "url": "https://www.deraktionaer.de/artikel/aktien/byd-das-koennte-fuer-den-turnaround-sorgen-20465381.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 09 Dec 2026 07:45:00 GMT",
-      "description": "   Die BYD-Aktie steht weiterhin unter Druck. Am Mittwoch verlor sie im heimischen Handel knapp drei Prozent und markierte damit ein neues Jahrestief. Grund zur Hoffnung geben indes die jüngsten Äußerungen von Morgan Stanley.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Aktie wieder gefragt: Analysten sind bullish: VW hat den teuersten Teil des Umbaus hinter sich",
+      "url": "https://www.wallstreet-online.de/nachricht/21814409-aktie-gefragt-analysten-bullish-vw-teuersten-teil-umbaus",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Umbau bei VW kommt voran: 15.500 Stellen sind vertraglich geregelt, der Verkauf von Everllence spült Milliarden in die Kasse. Die Aktie springt an die DAX-Spitze, die Deutsche Bank sieht noch viel Potenzial."
+    },
+    {
+      "title": "Verspätete SEC-Einreichung: Apokalypse: Nvidia Doomsday nach Börsenschluss?",
+      "url": "https://www.wallstreet-online.de/nachricht/21813596-verspaetete-sec-einreichung-apokalypse-nvidia-doomsday-boersenschluss",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Steht Nvidia vor der Katastrophe? Wann wird der Chipdesigner den Geschäftsbericht an die SEC liefern?"
+    },
+    {
+      "title": "260% in einem Monat: Elons Solar-Werkstatt: Singulus-Aktie klettert immer weiter",
+      "url": "https://www.wallstreet-online.de/nachricht/21814064-260-monat-elons-solar-werkstatt-singulus-aktie-klettert",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die SpaceX-Fantasie treibt die Aktie des Maschinenbauers Singulus auf den höchsten Stand seit fast 11 Jahren."
     },
     {
       "title": "Wachstumsschmerzen: Boeings teures Dilemma",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Jensen Huang vor dem US-Kongress: Während einige wO-Nutzer seinen Auftritt feiern, fordern andere seinen Rücktritt. Im Nvidia-Forum gehen die Meinungen über die Glaubwürdigkeit des CEO weit auseinander."
-    },
-    {
-      "title": "Korrektur: Nvidia droht der nächste Kursrutsch – die 100-Dollar-Marke wackelt",
-      "url": "https://www.wallstreet-online.de/nachricht/21794552-korrektur-nvidia-droht-kursrutsch-100-dollar-marke-wackelt",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Exportskandal und drohendes Ende der KI-Euphorie. Nvidia könnte vor einem Absturz in zweistellige Kursregionen stehen."
-    },
-    {
-      "title": "Arbeitsmarkt: Sprich die Wahrheit ChatGPT: Wirst du meinen Beruf killen?",
-      "url": "https://www.wallstreet-online.de/nachricht/21792578-arbeitsmarkt-sprich-wahrheit-chatgpt-beruf-killen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Zahlen des Future of Jobs Report 2027 des Weltwirtschaftsforums sehen gar nicht so schlecht aus: KI soll demnach netto mehr Stellen schaffen als kürzen. Aber hinter den nackten Zahlen stehen gewaltige Veränderungen."
-    },
-    {
-      "title": "Gewinne, von denen wir träumen: Anthropic: Ashton Kutcher macht vor, wie aus Millionen Milliarden werden",
-      "url": "https://www.wallstreet-online.de/nachricht/21792365-gewinne-traeumen-anthropic-ashton-kutcher-vor-millionen-milliarden",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Hollywood-Star hat mit seinen Beteiligungsgesellschaften früh auf Uber und Airbnb gesetzt. Seine damaligen Renditen waren teilweise noch spektakulärer als beim KI-Konzern Anthropic."
     }
   ],
   "feedErrors": [
