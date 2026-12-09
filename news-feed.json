@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-09T16:18:50.680248+00:00",
+  "fetchedAt": "2026-12-09T18:01:44.542204+00:00",
   "articles": [
+    {
+      "title": "Booking: Angriff ist die beste Verteidigung",
+      "url": "https://www.deraktionaer.de/artikel/commerce-brands-unicorns/booking-angriff-ist-die-beste-verteidigung-20466177.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 09 Dec 2026 17:15:00 GMT",
+      "description": "   Metas KI-Agent Muse könnte Booking wertvolle Kunden kosten. Doch der Reisevermittler schlägt zurück – und lässt seinen eigenen KI-Assistenten sogar beim Erzrivalen buchen. Die Anleger bleiben skeptisch.  "
+    },
+    {
+      "title": "Amazon: KI-Schlappe – Alphabet und ChatGPT schnappen Kunden weg",
+      "url": "https://www.deraktionaer.de/artikel/aktien/amazon-ki-schlappe-alphabet-und-chatgpt-schnappen-kunden-weg-20466254.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 09 Dec 2026 16:31:00 GMT",
+      "description": "   Beim Rennen um die lukrative Produktsuche droht Amazon den Anschluss an die Spitzenreiter zu verlieren. Eine neue Erhebung zeigt schonungslos auf: Immer mehr Käufer vertrauen beim Online-Shopping auf Künstliche Intelligenz, meiden dabei jedoch den hauseigenen Assistenten.  "
+    },
     {
       "title": "Adobe-Aktie: KGV 9 vor Zahlen - jetzt zählt die Prognose",
       "url": "https://www.deraktionaer.de/artikel/aktien/adobe-aktie-kgv-9-vor-zahlen-jetzt-zaehlt-die-prognose-20465961.html?feed=directrssfeed",
@@ -58,18 +72,32 @@
       "description": "   Auf Jahressicht hat sich der MDAX kaum vom Fleck bewegt. Zudem ist das bisherige 2026er-Hoch zuletzt in weite Ferne gerückt: Ende Mai markierte der Index bei 33.547,52 Punkten die diesjährige Bestmarke. Aktuell notiert das Aktienbarometer gut 3.000 Punkte unter dem Hoch.  "
     },
     {
-      "title": "Singulus: Die verrückte Rally geht weiter",
-      "url": "https://www.deraktionaer.de/artikel/aktien/singulus-die-verrueckte-rally-geht-weiter-20465949.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 09 Dec 2026 13:49:00 GMT",
-      "description": "    Die Singulus-Aktie hat am Mittwoch erstmals seit Langem wieder die Marke von 40 Euro erreicht. Damit setzte sich der starke Kursanstieg fort: Im laufenden Jahr hat sich der Wert des Anlagenbauers etwa verdreißigfacht. Noch ausgeprägter fällt der Zuwachs seit Oktober 2025 aus, als die Aktie zeitweise weniger als einen Euro kostete.  "
+      "title": "+28 % nach Zahlen: Drohnenhersteller AeroVironment lässt DroneShield jetzt weit hinter sich",
+      "url": "https://www.wallstreet-online.de/nachricht/21815750-28-zahlen-drohnenhersteller-aerovironment-laesst-droneshield-weit",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Starke Quartalszahlen von AeroVironment verdichten die Indizien für einen Investment-Case. Der Kontrast zu DroneShield könnte kaum größer sein."
     },
     {
-      "title": "Massiv unterbewertet: Diese 3 Value-Aktien sind viel zu günstig!",
-      "url": "https://www.deraktionaer.de/artikel/aktien/massiv-unterbewertet-diese-3-value-aktien-sind-viel-zu-guenstig-20465964.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 09 Dec 2026 13:45:00 GMT",
-      "description": "   Günstig bewertet oder schon im Aufwind? An der Börse ist das oft ein Entweder-oder. Doch manchmal sind die Geschäftszahlen den Kursen einen Schritt voraus. Genau da setzt Johann Werther an: In seinem neuen Aktien-Report stellt er 3 Titel vor, die bereits zugelegt haben, deren Kurse die Fortschritte aus seiner Sicht aber noch nicht voll widerspie"
+      "title": "Hoffnung für Europas Industrie: Kupfer, Gold und Seltene Erden: Norwegen findet gewaltige Schätze",
+      "url": "https://www.wallstreet-online.de/nachricht/21815333-hoffnung-europas-industrie-kupfer-gold-seltene-erden-norwegen-gewaltige-schaetze",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Norwegen könnte nach der Energieversorgung auch bei der Rohstoffversorgung Europas eine Schlüsselrolle übernehmen. Neue Untersuchungen des Meeresbodens offenbaren gewaltige Metallvorkommen."
+    },
+    {
+      "title": "Wettlauf gegen die Zeit: KI bedroht unser Geld: Sind Banken sicherer als Bitcoin?",
+      "url": "https://www.wallstreet-online.de/nachricht/21814721-wettlauf-zeit-ki-bedroht-geld-banken-sicherer-bitcoin",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die KI stellt die Sicherheit des Finanzsystems mit jedem Tag mehr auf die Probe. Sowohl Banken als auch Bitcoin sind bedroht. Im Ernstfall könnte sich eines der zentralen Krypto-Versprechen als Nachteil erweisen."
+    },
+    {
+      "title": "Fataler Trend: Dein Geld, ihre Macht – wie Aktionäre weltweit schleichend entmachtet werden",
+      "url": "https://www.wallstreet-online.de/nachricht/21814910-fataler-trend-geld-aktionaere-weltweit-schleichend-entmachtet",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der weltgrößte Staatsfonds mit 2,2 Billionen US-Dollar warnt vor einem globalen Machtgefälle. Selbst wer den Großteil des Kapitals stellt, kann bei wichtigen Entscheidungen machtlos sein."
     },
     {
       "title": "+43 % für Koreas Börse?: Warum Citi weiter auf den KOSPI setzt",
@@ -749,34 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Saxo Bank entwirft für 2027 ein Extremszenario, das die bisherige Erfolgsformel vieler Privatanleger auf den Kopf stellt. Ausgerechnet die größten Börsengewinner könnten ihnen zum Verhängnis werden."
-    },
-    {
-      "title": "Rohstoffe vs. Bitcoin: Wochenrückblick KW 49-2026! Bitcoin stürzt ab, Gold und Silber legen zu!",
-      "url": "https://www.wallstreet-online.de/nachricht/21798851-rohstoffe-vs-bitcoin-wochenrueckblick-kw-49-2026-bitcoin-stuerzt-ab-gold-silber-zu",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Bitcoin verliert fast ein Viertel, Silber steigt, und auch Goldminen legen weiter zu. Schwache US-Jobdaten rücken vor der letzten Fed-Sitzung des Jahres die Zinsen für 2027 in den Fokus."
-    },
-    {
-      "title": "Trotz KI-Absturz: Citis gewagte Prognose: So hoch soll der S&P 500 2027 steigen",
-      "url": "https://www.wallstreet-online.de/nachricht/21788477-trotz-ki-absturz-citis-gewagte-prognose-s-p-500-2027",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trotz KI-Sorgen und Nvidia-Absturz rechnet Citi mit steigenden Aktienkursen. Das Kursziel für den S&P 500 fällt überraschend optimistisch aus."
-    },
-    {
-      "title": "Silber bricht nach oben aus: Silberpreis könnte jetzt bis Jahresende auf 60 US-Dollar steigen, wenn…",
-      "url": "https://www.wallstreet-online.de/nachricht/21798878-silber-bricht-aus-silberpreis-jahresende-60-us-dollar-steigen-wenn",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Spektakuläre Wende bei den Edelmetallen! Der Goldpreis schießt hoch und reißt Silber mit. Am Mittwoch entscheidet die Fed über die Jahresendrallye und ein mögliches Preisziel von 60 US-Dollar für Silber."
-    },
-    {
-      "title": "Geyers Marktkommentar: DAX – Eher Knecht Ruprecht statt Nikolaus?",
-      "url": "https://www.wallstreet-online.de/nachricht/21798887-geyers-marktkommentar-dax-knecht-ruprecht-nikolaus",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Weihnachtszeit sollte ja besinnlich sein. Die Märkte dürfte dagegen eher mit Überraschungen aufwarten. Noch kann es weiter nach oben laufen, neue Rekorde sind eher nicht zu erwarten. Der Bitcoin mit Crash."
     }
   ],
   "feedErrors": [
