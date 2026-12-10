@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-10T17:43:56.252590+00:00",
+  "fetchedAt": "2026-12-10T18:56:28.122084+00:00",
   "articles": [
+    {
+      "title": "IBM mit Quanten-Attacke: Konkurrenz für IonQ und Righetti",
+      "url": "https://www.deraktionaer.de/artikel/aktien/ibm-mit-quanten-attacke-konkurrenz-fuer-ionq-und-righetti-20467875.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 18:11:00 GMT",
+      "description": "   Die Marktstimmung an der Wall Street zeigt sich am Donnerstag frostig, und auch der IT-Schwergewichtler IBM gerät mit einem Abschlag von 2,6 Prozent ins Trudeln. Doch hinter den Kulissen zündet IBM gerade die nächste Stufe einer Technologie, die viele Anleger bisher eher bei agilen Pure Plays wie IonQ oder Righetti Computing verorteten.  "
+    },
+    {
+      "title": "Nvidia zieht Wall Street runter: Schlimmer als zur Dotcom-Pleite",
+      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/nvidia-zieht-wall-street-runter-schlimmer-als-zur-dotcom-pleite-20467856.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 17:36:00 GMT",
+      "description": "   Schon wieder im Minus – Anleger an den US-Börsen hoffen vergeblich auf eine nachhaltige Erleichterung zum Jahresende. Stattdessen zieht ausgerechnet der gefeierte Liebling der künstlichen Intelligenz tiefe Schleifspuren durch die US-Indizes. Historische Vergleiche mit früheren Börsencrashs machen die Runde.  "
+    },
     {
       "title": "Strom ist das neue Gold",
       "url": "https://www.deraktionaer.de/artikel/aktien/strom-ist-das-neue-gold-20467731.html?feed=directrssfeed",
@@ -58,18 +72,18 @@
       "description": "   KI-Assistenten können inzwischen selbstständig bei Unternehmen anrufen, Preise abfragen und Termine vereinbaren. Damit könnten Alphabet und Meta künftig stärker beeinflussen, wo Verbraucher ihr Geld ausgeben. Beide haben allerdings unterschiedliche Möglichkeiten, daraus ein Geschäft zu machen.  "
     },
     {
-      "title": "Nvidia: Preis-Rekord auf Schwarzmarkt – China droht",
-      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-preis-rekord-auf-schwarzmarkt-china-droht-20467635.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 15:11:00 GMT",
-      "description": "   Während an den Börsen weiter über den Zinspfad der Fed gestritten wird, braut sich an einer anderen Front ein handfester Sturm zusammen. In Washington bringen Gesetzgeber beider Parteien ein Gesetzespaket auf den Weg, das den Technologieexport drastisch beschneidet.  "
+      "title": "Neue Macht am Ölmarkt: Die Entstehung eines neuen Ölgiganten",
+      "url": "https://www.wallstreet-online.de/nachricht/21821999-oelmarkt-entstehung-oelgiganten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Dangote steigt zum größten Kerosin- und einem der wichtigsten Diesel- und Treibstofflieferanten Europas auf. Jetzt soll mit Investitionen von 68 Milliarden US-Dollar der globale Ölmarkt aufgemischt werden."
     },
     {
-      "title": "Adobe-Aktie im freien Fall: Darum ist der Ausblick so brisant",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/adobe-pw-20466983.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 14:20:00 GMT",
-      "description": "   Adobe steigert die Erlöse aus KI-Produkten im hohen Tempo. Dafür droht beim größten Umsatzbringer des Softwarekonzerns 2027 ein Stillstand. Die Jahreszahlen werfen deshalb eine unbequeme Frage auf: Generiert Adobe im neuen Geschäftsbereich genug Wachstum, um die Schwäche des angestammten Geschäfts mit Kreativsoftware auszugleichen?  "
+      "title": "Tiefster Stand seit 3 Jahren: Oracle-Aktie jetzt \"zu günstig, um ignoriert zu werden\"",
+      "url": "https://www.wallstreet-online.de/nachricht/21821195-tiefster-stand-3-jahren-oracle-aktie-zu-guenstig-ignoriert-werden",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Aktie von Oracle ist jetzt \"zu günstig, um ignoriert zu werden\", sagt Truist. Doch es gibt Grund genug, an dieser These zu Zweifeln."
     },
     {
       "title": "Rheinmetall, Hensoldt, Renk: Wie geht mit Deutschlands Rüstungsaktien 2027 weiter?",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Starke Fertigungskompetenzen, eine gesunde Unternehmensbilanz und eine Bewertung deutlich unter dem Branchendurchschnitt machen Auftragsfertiger GlobalFoundries zu einer aussichtsreichen Wette für 2027."
-    },
-    {
-      "title": "Bis zu eine Stunde täglich: Während Konzerne auf KI-Milliarden hoffen, wollen Beschäftigte lieber Freizeit",
-      "url": "https://www.wallstreet-online.de/nachricht/21803453-stunde-taeglich-konzerne-ki-milliarden-hoffen-beschaeftigte-lieber-freizeit",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Während Unternehmen auf höhere Gewinne durch KI hoffen und Beschäftigte um ihre Jobs bangen, zeigen Studien eine andere Perspektive: KI hat das Potenzial, Arbeitnehmern Lebenszeit zurückzugeben."
-    },
-    {
-      "title": "Rohöl: Tankerbeschuss in Hormus: Das Diesel-Drama geht weiter",
-      "url": "https://www.wallstreet-online.de/nachricht/21804092-rohoel-tankerbeschuss-hormus-diesel-drama",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die globalen Dieselpreise kennen kein Halten. Und das, obwohl trotz Beschuss wieder mehr Rohöl durch die Straße von Hormus fließt."
     }
   ],
   "feedErrors": [
