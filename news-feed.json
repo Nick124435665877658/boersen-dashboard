@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T03:48:15.335763+00:00",
+  "fetchedAt": "2026-12-10T05:51:42.084144+00:00",
   "articles": [
     {
       "title": "Nvidia: Huang verdient nur noch 1 Dollar! Bilanz-Eklat abgewendet! Gravierende Mängel!",
@@ -70,6 +70,20 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Wed, 09 Dec 2026 18:30:00 GMT",
       "description": "   Der französische Modekonzern hat schwierige Zeiten hinter sich. Allmählich dreht sich die Stimmung und die neuen Kollektionen kommen bei den Kunden sehr gut an.  "
+    },
+    {
+      "title": "Wie sollten Anleger reagieren: Marvell-Syndrom: Auch KI-Profiteur Nexans stürzt nach Übernahme brutal ab!",
+      "url": "https://www.wallstreet-online.de/nachricht/21815381-anleger-reagieren-marvell-syndrom-ki-profiteur-nexans-stuerzt-uebernahme-brutal-ab",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Nexans ereilt das gleiche Schicksal wie Marvell nach der Ankündigung der Lumentum-Übernahme. Der KI-Profiteur stürzt um rund 24 Prozent ab. Was stößt den Anlegern so sauer auf und wie sollten sie jetzt reagieren?"
+    },
+    {
+      "title": "Bitcoin vs. Gold: Bitcoin fällt, Gold steigt: Osisko trifft bis zu 312 g/t, Amex stärkt sein Führungsteam!",
+      "url": "https://www.wallstreet-online.de/nachricht/21814601-bitcoin-vs-gold-bitcoin-faellt-gold-steigt-osisko-trifft-312-g-t-amex-staerkt-fuehrungsteam",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Während Bitcoin binnen einer Woche 22 % verliert, legt Gold 4 % zu. Osisko Gold meldet bei Cariboo bis zu 312 g/t, Amex Gold holt für Perron einen CFO mit Produktionserfahrung."
     },
     {
       "title": "Ihre wichtigsten Termine: Frische Zahlen von: Costco Wholesale, Ciena, Birkenstock und Carl Zeiss Meditec",
@@ -756,20 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Angst vor einem KI-bedingten Zusammenbruch der kryptografischen Sicherheit von Bitcoin lässt nach. OpenAI und Anthropic relativieren die Gefahr."
-    },
-    {
-      "title": "Euro schwach wie lange nicht: Nvidia-Sorgen erreichen den DAX",
-      "url": "https://www.wallstreet-online.de/nachricht/21800756-euro-schwach-lange-nicht-nvidia-sorgen-erreichen-dax",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der DAX startet mit Gegenwind in eine Woche voller Stolperfallen. In Asien rauscht ein Markt kräftig ab, ein Chipriese steht unter Druck. Und am Mittwoch wird es gleich doppelt spannend."
-    },
-    {
-      "title": "Wichtige Wall-Street-Zahlen: Entthront Broadcom jetzt Nvidia? Außerdem: Burry-Aktien Adobe und Lululemon!",
-      "url": "https://www.wallstreet-online.de/nachricht/21800531-wichtige-wall-street-zahlen-entthront-broadcom-nvidia-ausserdem-burry-aktien-adobe-lululemon",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Diese in den kommenden Tagen (KW50) anstehenden US-Quartalszahlen müssen Anlegerinnen und Anleger kennen: Herausforderungen, Erwartungen und die aktuell eingepreisten Kursreaktionen – alles auf einen Blick!"
     }
   ],
   "feedErrors": [
