@@ -1,6 +1,62 @@
 {
-  "fetchedAt": "2026-12-10T15:53:30.092861+00:00",
+  "fetchedAt": "2026-12-10T17:43:56.252590+00:00",
   "articles": [
+    {
+      "title": "Strom ist das neue Gold",
+      "url": "https://www.deraktionaer.de/artikel/aktien/strom-ist-das-neue-gold-20467731.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 17:00:00 GMT",
+      "description": "   Der Anlagespezialist Ulrich Stephan vertritt die These: „Strom ist das neue Gold“. Die neuen Rechenzentren benötigten viel Energie. Gemäß der Auffassung des Experten der Deutschen Bank könnte rund um den Strom sogar eine ähnliche Erfolgsgeschichte bevorstehen wie zuvor bei Gold.  "
+    },
+    {
+      "title": "1 Dollar für Huang? Diese Chefs sind viel teurer, aber jeden Cent wert!",
+      "url": "https://www.deraktionaer.de/artikel/aktien/1-dollar-fuer-huang-diese-chefs-sind-viel-teurer-aber-jeden-cent-wert-20467274.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 16:45:00 GMT",
+      "description": "   Jensen Huang arbeitet künftig für einen Dollar - ist damit aber nicht alleine. Was verdienen andere CEOs und welchen Wert haben sie geschaffen?  "
+    },
+    {
+      "title": "Siemens: Jetzt ist es amtlich",
+      "url": "https://www.deraktionaer.de/artikel/aktien/siemens-jetzt-ist-es-amtlich-20467615.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 16:22:00 GMT",
+      "description": "   Die Transformation bei Siemens geht weiter. Der Industriekonzern hat bei der schon länger angekündigten Abspaltung der Tochter Siemens Healthineers nun den nächsten Schritt gemacht. Der Medizintechnikkonzern soll vollkommen eigenständig werden – Siemens-Aktionäre bekommen dafür Aktien eingebucht.  "
+    },
+    {
+      "title": "Allianz: Umbau an der Spitze – das bedeutet er für die Aktie",
+      "url": "https://www.deraktionaer.de/artikel/aktien/allianz--20467734.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 16:11:00 GMT",
+      "description": "   Allianz-Chef Oliver Bäte baut den Vorstand um. Christopher Townsend verlässt den Vorstand. Sein Abschied setzt eine Rotation im Führungsteam des Versicherers in Gang, denn seine Nachfolgerin ist ebenfalls bereits Teil des Allianz-Vorstands. DER AKTIONÄR zeigt, was der Umbau für die Allianz-Aktie bedeutet.  "
+    },
+    {
+      "title": "„Ich bin enttäuscht“: Trump mit Zins-Frust wegen Fed – Verkaufsdruck an der Wall Street",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/ich-bin-enttaeuscht-trump-mit-zins-frust-wegen-fed-verkaufsdruck-an-der-wall-street-20467738.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 16:08:00 GMT",
+      "description": "   Der Kampf ums billige Geld eskaliert einmal mehr: Die US-Notenbank ist gestern überraschend hart geblieben. Nun knüpft sich US-Präsident Donald Trump seinen frisch installierten Wunschkandidaten Kevin Warsh vor.  "
+    },
+    {
+      "title": "Take-Two-Aktie: Darum fällt der Kurs heute",
+      "url": "https://www.deraktionaer.de/artikel/aktien/take-two-aktie-darum-faellt-der-kurs-heute-20467660.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 16:03:00 GMT",
+      "description": "   Die Aktie von Take-Two Interactive steht am Donnerstag unter Druck. Im Vormittagshandel verliert das Papier zeitweise rund fünf Prozent. Auslöser ist eine Verkaufsempfehlung des Analysehauses Morningstar. DER AKTIONÄR hält jedoch dagegen.  "
+    },
+    {
+      "title": "Ausverkauf bei Uranaktien: 5 Chancen für Energie-Anleger",
+      "url": "https://www.deraktionaer.de/artikel/aktien/ausverkauf-bei-uranaktien-5-chancen-fuer-energie-anleger-20467714.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 16:00:00 GMT",
+      "description": "   Der Uranpreis ist gestiegen, viele Uranaktien sind dagegen kräftig gefallen. Gleichzeitig könnte am westlichen Markt schon 2027 und 2028 Uran fehlen. Neue Minen brauchen Jahre, bis sie liefern können. Genau dieser Gegensatz macht die Branche für André Fischer jetzt interessant.  "
+    },
+    {
+      "title": "Wenn der KI-Agent anruft",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/wenn-der-ki-agent-anruft-20467605.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 15:50:00 GMT",
+      "description": "   KI-Assistenten können inzwischen selbstständig bei Unternehmen anrufen, Preise abfragen und Termine vereinbaren. Damit könnten Alphabet und Meta künftig stärker beeinflussen, wo Verbraucher ihr Geld ausgeben. Beide haben allerdings unterschiedliche Möglichkeiten, daraus ein Geschäft zu machen.  "
+    },
     {
       "title": "Nvidia: Preis-Rekord auf Schwarzmarkt – China droht",
       "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-preis-rekord-auf-schwarzmarkt-china-droht-20467635.html?feed=directrssfeed",
@@ -16,60 +72,39 @@
       "description": "   Adobe steigert die Erlöse aus KI-Produkten im hohen Tempo. Dafür droht beim größten Umsatzbringer des Softwarekonzerns 2027 ein Stillstand. Die Jahreszahlen werfen deshalb eine unbequeme Frage auf: Generiert Adobe im neuen Geschäftsbereich genug Wachstum, um die Schwäche des angestammten Geschäfts mit Kreativsoftware auszugleichen?  "
     },
     {
-      "title": "US-Aktien: Noch mehr Zinsangst nach Fed-Hammer und neuen Daten",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/us-aktien-noch-mehr-zinsangst-nach-fed-hammer-und-neuen-daten-20467544.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 14:18:00 GMT",
-      "description": "   Die Hoffnung auf ein Durchatmen an den New Yorker Börsen verpufft vor dem Handelsstart. Frische US-Inflationsdaten dämpfen die Zinsfantasien der Anleger empfindlich: Zwar flacht der Preisdruck minimal ab, verharrt im Jahresvergleich aber auf einem bedrohlich hohen Niveau.  "
+      "title": "Rheinmetall, Hensoldt, Renk: Wie geht mit Deutschlands Rüstungsaktien 2027 weiter?",
+      "url": "https://www.wallstreet-online.de/nachricht/21821144-rheinmetall-hensoldt-renk-deutschlands-ruestungsaktien-2027-weiter",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Deutschlands Verteidigungsausgaben steigen 2027 um fast 29 Prozent. Doch während Hensoldt und TKMS an der Börse glänzen, stürzen Rheinmetall und Renk ab. Werden die Verlierer zu den Gewinnern des kommenden Jahres?"
     },
     {
-      "title": "Fusionsfantasie verpufft: Was bleibt für Tesla-Anleger?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/fusionsfantasie-verpufft-was-bleibt-fuer-tesla-anleger-20467396.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 14:15:00 GMT",
-      "description": "   Tesla und SpaceX haben überraschend ihre Gespräche über einen möglichen Zusammenschluss eingestellt. Die Tesla-Aktie geriet im Anschluss unter Druck. Wo liegen die nächsten Unterstützungen für die Aktie?  "
+      "title": "Übles Jahr für US-Aktien?: Eine Zinserhöhungs-Serie in 2027 könnte die Märkte überschatten",
+      "url": "https://www.wallstreet-online.de/nachricht/21821972-uebles-jahr-us-aktien-zinserhoehungs-serie-2027-maerkte-ueberschatten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die US-Notenbank hat erneut die Zinsen erhöht. Die Großbanken schreiben ihre Prognosen um. Von zwei bis drei weiteren Schritten ist die Rede. Ihre Kursziele für Aktien passen dazu nicht ganz."
     },
     {
-      "title": "Opening Bell: Dow-Future verliert nach Inflationsdaten 600 Punkte; Broadcom, Adobe, Microsoft, Apple, Chipotle Mexican Grill im Fokus",
-      "url": "https://www.deraktionaer.de/artikel/aktien/opening-bell-dow-future-verliert-nach-inflationsdaten-600-punkte-broadcom-adobe-microsoft-apple-chipotle-mexican-grill-im-fokus-20467545.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 14:08:25 GMT",
-      "description": "   Fortgesetzte Zinssorgen werden am Donnerstag an den US-Börsen wohl für einen schwachen Auftakt sorgen. Daran konnten die zuletzt veröffentlichten US-Verbraucherpreise nichts ändern, die die Erwartungen erfüllten. Auch ein starker Quartalsbericht, der die Aktien von Broadcom stützt, kann der erwarteten Aktienschwäche in der Breite nicht entgegenw"
+      "title": "Der Mensch ist zu langsam: KI-Hacker rauben jetzt Daten in Rekordzeit – diesen Aktien winkt eine Boom-Ära",
+      "url": "https://www.wallstreet-online.de/nachricht/21821321-mensch-langsam-ki-hacker-rauben-daten-rekordzeit-aktien-winkt-boom-aera",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Das FBI hält menschliche Abwehrteams allein nicht mehr für ausreichend. Zugleich könnte die Angst vor Quantencomputern einen jahrelangen Ausgabenboom auslösen. Dan Ives erhöht sechs Kursziele."
     },
     {
-      "title": "Omterra (Siemens Energy): Darauf kommt es 2027 jetzt an",
-      "url": "https://www.deraktionaer.de/artikel/aktien/omterra-siemens-energy-darauf-kommt-es-2027-jetzt-an-20466959.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 14:07:00 GMT",
-      "description": "   Nach einem starken Jahresstart zeigt der Trend bei Omterra seit einigen Monaten an der Börse nach unten. Dabei läuft es beim Energietechnikkonzern operativ nach wie vor sehr gut. 2027 sollte deshalb auch für Anleger wieder mehr drin sein. DER AKTIONÄR zeigt, auf welche Zahlen es dabei ankommt.  "
+      "title": "Nasdaq: Anschnallen! Das könnte böse enden!",
+      "url": "https://www.wallstreet-online.de/nachricht/21822365-nasdaq-anschnallen-boese-enden",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Fallen bestimmte Marken, sind erneut massive ausverkaufe wahrscheinlich."
     },
     {
-      "title": "Ukraine-Krieg: Rubio attackiert Selenskyj – düstere Friedens-Prognose",
-      "url": "https://www.deraktionaer.de/artikel/aktien/ukraine-krieg-rubio-attackiert-selenskyj-duestere-friedens-prognose-20467420.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 14:03:00 GMT",
-      "description": "   Der Streit zwischen Washington und Kiew verschärft sich. US-Außenminister Marco Rubio hat den ukrainischen Präsidenten Wolodymyr Selenskyj scharf kritisiert. Gleichzeitig dämpft er die Hoffnungen auf ein baldiges Ende des Ukraine-Kriegs. Auch CIA-Chef John Ratcliffe rechnet vorerst nicht mit einer Einigung.  "
-    },
-    {
-      "title": "Erhebliche Strafen? Angst bei Nvidia",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/erhebliche-strafen-angst-bei-nvidia-20467482.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 13:54:00 GMT",
-      "description": "   Der Nvidia-Thriller geht weiter – mit jeder Menge Twists und Cliffhangern. Am Mittwoch atmeten die Anleger auf: Der KI-Chipgigant hielt die Frist für den verspäteten 10-Q-Bericht ein. Doch eine Aussage sorgt an der Börse nicht für Beruhigung, sondern für Stress.  "
-    },
-    {
-      "title": "Die US-Verbraucherpreise sind da – mit Einordnung der Zahlen",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/wall-street-die-verbraucherpreise-sind-da-mit-einordnung-der-zahlen-20467478.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 13:35:12 GMT",
-      "description": "   Die Verbraucherpreise in den USA sind im November um 0,1 Prozent zum Vormonat gefallen, meldete das US-Arbeitsministerium um 14:30 Uhr. Das entsprach der Prognose, im Oktober hatten die Preise noch um 0,4 Prozent zugelegt.  "
-    },
-    {
-      "title": "Fresenius: Enorme Wachstumschancen",
-      "url": "https://www.deraktionaer.de/artikel/aktien/fresenius-enorme-wachstumschancen-20467461.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 13:32:00 GMT",
-      "description": "    Fresenius will sein Geschäft mit klinischer Ernährung deutlich ausweiten. Neue Produkte und eine stärkere Präsenz in den USA sollen dabei wichtige Impulse liefern. Besonders großes Potenzial sieht der Konzern im US-Markt für enterale Ernährung: Die Nährstoffe werden dabei über den Magen-Darm-Trakt aufgenommen, statt wie bei einer Infusion direk"
+      "title": "Fed erhöht die Zinsen: Was jetzt auf Tech-Aktien zukommt",
+      "url": "https://www.wallstreet-online.de/video/21821663-fed-erhoeht-zinsen-tech-aktien-zukommt",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Notenbank erhöht die Zinsen, Trump tobt, Nvidia rutscht wegen einer Schlagzeile ab. AXINO-Partner Jan Willhöft erklärt, warum Notenbankchef Warsh schon den Rückzug vorbereiten könnte und Minen profitieren."
     },
     {
       "title": "Abgestürzter KI-Verlierer: Michael Burry kauft diese Aktie – für ihn eine der besten Firmen seit 20 Jahren",
@@ -366,8 +401,8 @@
       "description": "Bitcoin zeigt vor dem letzten Fed-Zinsentscheid des Jahres erste Anzeichen einer Stabilisierung. Doch Ökonomen warnen vor den Folgen einer weiteren Zinserhöhung."
     },
     {
-      "title": "Gefallener Börsenstar: Was wurde eigentlich aus der Aktie von Super Micro Computer?",
-      "url": "https://www.wallstreet-online.de/nachricht/21813047-gefallener-boersenstar-aktie-super-micro-computer",
+      "title": "Gefallener Börsenstar: Was wurde eigentlich aus Super Micro Computer?",
+      "url": "https://www.wallstreet-online.de/nachricht/21813047-gefallener-boersenstar-super-micro-computer",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Aktie von SMCI ist fast vollständig vom Radar von Anlegerinnen und Anlegern verschwunden – obwohl sie inzwischen spottbillig ist."
@@ -742,41 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die globalen Dieselpreise kennen kein Halten. Und das, obwohl trotz Beschuss wieder mehr Rohöl durch die Straße von Hormus fließt."
-    },
-    {
-      "title": "Kommt die Ölschwemme?: Experten erwarten einen Ölpreisrutsch 2027",
-      "url": "https://www.wallstreet-online.de/nachricht/21803960-oelschwemme-experten-erwarten-oelpreisrutsch-2027",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Anhaltende Angriffe auf Tanker im Nahen Osten sorgen für Verunsicherung am Rohölmarkt. Doch für 2027 rechnen Experten mit einem gewaltigen Angebotsüberschuss und deutlich sinkenden Preisen."
-    },
-    {
-      "title": "Ein gefährlicher Konsens: Fed: Was am Mittwoch passieren soll, könnte die Welt in eine Rezession stürzen",
-      "url": "https://www.wallstreet-online.de/nachricht/21802760-gefaehrlicher-konsens-fed-mittwoch-passieren-soll-welt-rezession-stuerzen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Wall Street schließt eine Zinspause am Mittwoch praktisch aus. Moody’s-Chefökonom Mark Zandi warnt jedoch vor einem schwerwiegenden Fehler. Die jüngsten Arbeitsmarktdaten geben ihm neue Argumente."
-    },
-    {
-      "title": "Abnehm-Sensation: Eli Lilly übertrifft seinen eigenen Milliarden-Blockbuster",
-      "url": "https://www.wallstreet-online.de/nachricht/21804077-abnehm-sensation-eli-lilly-uebertrifft-milliarden-blockbuster",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Eli Lillys neue Abnehmspritze übertrifft in einer Vergleichsstudie sogar Zepbound. Das könnte dem Pharmakonzern einen entscheidenden Vorteil verschaffen."
-    },
-    {
-      "title": "Hat Nvidia die Panik entfacht?: Bitcoin: Für Michael Burry ist die Kryptowährung nicht mal 1.000 US-Dollar wert",
-      "url": "https://www.wallstreet-online.de/nachricht/21802640-nvidia-panik-entfacht-bitcoin-michael-burry-kryptowaehrung-1-000-us-dollar-wert",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ausgerechnet ein technologischer Fortschritt von Nvidia könnte Bitcoin zum Verhängnis werden. Während Michael Burry den Wert der Kryptowährung infrage stellt, ziehen andere prominente Investoren Konsequenzen."
-    },
-    {
-      "title": "Schwerer Vorfall: Vestas: Propeller fliegen, Aktie bricht zweistellig ein",
-      "url": "https://www.wallstreet-online.de/nachricht/21803753-schwerer-vorfall-vestas-propeller-fliegen-aktie-bricht-zweistellig",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ein schwerer Vorfall lässt die Aktie von Vestas am Montag zweistellig einbrechen: Ein Propeller eines Windrads ist abgefallen. Das ist nicht der erste Vorfall dieser Art ..."
     }
   ],
   "feedErrors": [
