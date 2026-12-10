@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T01:57:17.321512+00:00",
+  "fetchedAt": "2026-12-10T03:48:15.335763+00:00",
   "articles": [
     {
       "title": "Nvidia: Huang verdient nur noch 1 Dollar! Bilanz-Eklat abgewendet! Gravierende Mängel!",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Wed, 09 Dec 2026 18:30:00 GMT",
       "description": "   Der französische Modekonzern hat schwierige Zeiten hinter sich. Allmählich dreht sich die Stimmung und die neuen Kollektionen kommen bei den Kunden sehr gut an.  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Frische Zahlen von: Costco Wholesale, Ciena, Birkenstock und Carl Zeiss Meditec",
+      "url": "https://www.wallstreet-online.de/nachricht/21817409-wichtigsten-termine-frische-zahlen-von-costco-wholesale-ciena-birkenstock-carl-zeiss-meditec",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Starke Zahlen ohne Wirkung: Broadcom liefert ab: Gewinn verdoppelt – jetzt soll der nächste Coup gelingen!",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Diese in den kommenden Tagen (KW50) anstehenden US-Quartalszahlen müssen Anlegerinnen und Anleger kennen: Herausforderungen, Erwartungen und die aktuell eingepreisten Kursreaktionen – alles auf einen Blick!"
-    },
-    {
-      "title": "Teure Dividende: Nike zahlt weiter aus, was der Konzern nicht erwirtschaftet",
-      "url": "https://www.wallstreet-online.de/nachricht/21792983-teure-dividende-nike-zahlt-aus-konzern-erwirtschaftet",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nike verliert an Kreditwürdigkeit. Der stockende Konzernumbau und die hohen Dividendenzahlungen könnten den Sportartikelriesen teuer zu stehen kommen."
     }
   ],
   "feedErrors": [
