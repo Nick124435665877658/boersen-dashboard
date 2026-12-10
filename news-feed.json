@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-10T20:34:52.895743+00:00",
+  "fetchedAt": "2026-12-10T21:57:43.315538+00:00",
   "articles": [
+    {
+      "title": "Nvidia: Krasse Reaktion auf Schmuggel-Vorwürfe",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-krasse-reaktion-auf-schmuggel-vorwuerfe-20467947.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 21:12:00 GMT",
+      "description": "   Die Nvidia-Aktie steht unter Druck. Im Zentrum steht ein schwerwiegender Verdacht: Hochmoderne Rechentechnik des Weltmarktführers soll trotz strenger US-Sanktionen illegal nach China gelangt sein. Nvidia-Chef Jensen Huang wählt nun die Flucht nach vorn und zieht vor den Abgeordneten eine Konsequenz, die das gesamte Geschäftsmodell spürbar veränd"
+    },
+    {
+      "title": "Bitcoin: Ausgelöscht",
+      "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-ausgeloescht-20467939.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 10 Dec 2026 20:59:00 GMT",
+      "description": "   Es ist ein Doppelschlag aus Zinsangst und KI-Sorgen, der den Bitcoin-Kurs heute 5,8 Prozent auf rund 47.200 Dollar fallen lässt. Damit wurde der gestrige Anstieg komplett ausgelöscht. DER AKTIONÄR hatte bereits gestern gewarnt, dass die Lage fragil ist.  "
+    },
     {
       "title": "Nvidia-Chef Huang beichtet: „Ich hätte vorsichtiger sein sollen“",
       "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-chef-huang-beichtet-ich-haette-vorsichtiger-sein-sollen-20467919.html?feed=directrssfeed",
@@ -56,20 +70,6 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Thu, 10 Dec 2026 16:11:00 GMT",
       "description": "   Allianz-Chef Oliver Bäte baut den Vorstand um. Christopher Townsend verlässt den Vorstand. Sein Abschied setzt eine Rotation im Führungsteam des Versicherers in Gang, denn seine Nachfolgerin ist ebenfalls bereits Teil des Allianz-Vorstands. DER AKTIONÄR zeigt, was der Umbau für die Allianz-Aktie bedeutet.  "
-    },
-    {
-      "title": "„Ich bin enttäuscht“: Trump mit Zins-Frust wegen Fed – Verkaufsdruck an der Wall Street",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/ich-bin-enttaeuscht-trump-mit-zins-frust-wegen-fed-verkaufsdruck-an-der-wall-street-20467738.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 16:08:00 GMT",
-      "description": "   Der Kampf ums billige Geld eskaliert einmal mehr: Die US-Notenbank ist gestern überraschend hart geblieben. Nun knüpft sich US-Präsident Donald Trump seinen frisch installierten Wunschkandidaten Kevin Warsh vor.  "
-    },
-    {
-      "title": "Take-Two-Aktie: Darum fällt der Kurs heute",
-      "url": "https://www.deraktionaer.de/artikel/aktien/take-two-aktie-darum-faellt-der-kurs-heute-20467660.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 10 Dec 2026 16:03:00 GMT",
-      "description": "   Die Aktie von Take-Two Interactive steht am Donnerstag unter Druck. Im Vormittagshandel verliert das Papier zeitweise rund fünf Prozent. Auslöser ist eine Verkaufsempfehlung des Analysehauses Morningstar. DER AKTIONÄR hält jedoch dagegen.  "
     },
     {
       "title": "Prognose: Wird der KI-Crash wie der Dotcom-Crash 2000 oder wie die Finanzkrise 2008?",
