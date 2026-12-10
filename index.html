@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#0b1220">
 <link rel="manifest" href="manifest.json">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@600;700&family=Old+Standard+TT:wght@400;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 <title>Mein Börsen-Dashboard</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--panel:#111c2e;--panel2:#17243a;--line:#26364d;--muted:#91a2ba;--text:#edf3fb;--green:#37d39a;--red:#ff6b78;--blue:#70a7ff}
@@ -162,80 +160,50 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
 @media(max-width:700px){.history-head{padding:10px 12px}.history-body{padding:10px 12px 40px}.h-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.news-grid{grid-template-columns:1fr}.news-panel{padding:11px}.news-section{padding:10px}.total{padding:13px;gap:8px}.total-values{gap:10px}.total-value-block>small{font-size:9px;line-height:1.3}.total strong{font-size:clamp(18px,4.5vw,28px)}.total .note{display:none}}
 
-/* ---------- Trading-Journal im Stil einer Tageszeitung der 1980er ---------- */
-.journal-view{position:fixed;inset:0;z-index:910;display:none;flex-direction:column;background:#e9e4d6;color:#151412;color-scheme:light}
+/* ---------- Trading-Journal (im Stil des Dashboards) ---------- */
+.journal-view{position:fixed;inset:0;z-index:910;background:var(--bg);display:none;flex-direction:column}
 .journal-view.show{display:flex}
-.jn-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px;background:#151412;color:#f4f0e4;font:600 12px/1.2 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;flex-wrap:wrap}
-.jn-bar button,.jn-paper button{font:600 12px/1 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:0;padding:9px 12px;cursor:pointer}
-.jn-bar button{background:transparent;color:#f4f0e4;border:1px solid #6d675b}
-.jn-bar button.primary{background:#f4f0e4;color:#151412;border-color:#f4f0e4}
-.jn-bar-actions{display:flex;gap:8px;flex-wrap:wrap}
-.jn-scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:18px 12px 60px}
-.jn-paper{max-width:1100px;margin:0 auto;padding:22px clamp(14px,3vw,38px) 40px;background:#f6f2e7;background-image:radial-gradient(rgba(60,50,30,.05) 1px,transparent 1px),radial-gradient(rgba(60,50,30,.035) 1px,transparent 1px);background-size:5px 5px,7px 7px;background-position:0 0,2px 3px;box-shadow:0 1px 0 #d4cdbb,0 10px 30px rgba(40,30,10,.18);font-family:'Libre Caslon Text','Old Standard TT',Georgia,'Times New Roman',serif}
-.jn-mast-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px}
-.jn-ear{border:1px solid #151412;padding:6px 8px;font-size:11px;line-height:1.35;max-width:170px;font-style:italic}
-.jn-ear.right{justify-self:end;text-align:right}
-.jn-ear b{font-style:normal;font-family:'Libre Franklin',Helvetica,Arial,sans-serif;font-size:9px;letter-spacing:.14em;text-transform:uppercase;display:block}
-.jn-mast{margin:0;text-align:center;font-family:'UnifrakturMaguntia','Old English Text MT',serif;font-weight:400;font-size:clamp(38px,8.2vw,92px);line-height:1;letter-spacing:.01em;white-space:nowrap}
-.jn-dateline{margin-top:12px;border-top:1px solid #151412;border-bottom:3px double #151412;padding:5px 2px;display:flex;justify-content:space-between;gap:10px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-family:'Libre Franklin',Helvetica,Arial,sans-serif;font-weight:600}
-.jn-dateline span:nth-child(2){text-align:center;flex:1}
-.jn-status{margin:16px 0 0;text-align:center;font-style:italic;color:#5b564b}
-.jn-lead{padding:18px 0 6px;border-bottom:1px solid #151412}
-.jn-kicker{font:700 11px/1 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-align:center;margin-bottom:10px}
-.jn-headline{margin:0 auto;max-width:900px;text-align:center;font-family:'Old Standard TT','Libre Caslon Display',Georgia,serif;font-weight:700;font-size:clamp(30px,5.4vw,58px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
-.jn-byline{margin:12px auto 14px;text-align:center;font:600 11px/1.4 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.jn-byline::before,.jn-byline::after{content:'';display:block;width:60px;height:1px;background:#151412;margin:7px auto}
-.jn-body{column-count:3;column-gap:26px;column-rule:1px solid #b9b2a0;font-size:15.5px;line-height:1.55;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-.jn-body p{margin:0 0 .85em;text-indent:1.2em}
-.jn-body p:first-of-type{text-indent:0}
-.jn-body .jn-place{font:700 .78em 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.jn-body h3{column-span:none;break-after:avoid;margin:1em 0 .5em;text-align:center;font:700 .82em/1.3 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.jn-body.short{column-count:2}
-.jn-body a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;overflow-wrap:anywhere}
-.jn-body p.jn-src{text-indent:0;text-align:left;hyphens:manual;-webkit-hyphens:manual;font-size:.86em;line-height:1.45}
-.jn-body p.jn-lines{text-indent:0;text-align:left}
-.jn-host{color:#6b6556;font-style:italic}
-.jn-body.tiny{column-count:1;max-width:620px;margin:0 auto}
-.jn-tools{display:flex;justify-content:flex-end;gap:8px;margin:12px 0 4px}
-.jn-tools button{background:transparent;border:1px solid #151412;color:#151412}
-.jn-tools button.danger{border-color:#8a1c12;color:#8a1c12}
-.jn-section-title{display:flex;align-items:center;gap:12px;margin:22px 0 10px;font:700 12px/1 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
-.jn-section-title::before,.jn-section-title::after{content:'';flex:1;border-top:3px double #151412}
-.jn-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.jn-paper .jn-story{padding:4px 16px 16px;border-left:1px solid #b9b2a0;cursor:pointer;min-width:0;background:none;border-top:0;border-right:0;border-bottom:0;text-align:left;color:inherit;font:inherit;font-family:'Libre Caslon Text',Georgia,serif;text-transform:none;letter-spacing:0;line-height:1.4;border-radius:0;display:block;align-self:start}
-.jn-grid .jn-story:nth-child(3n+1){border-left:0;padding-left:0}
-.jn-grid .jn-story:nth-child(3n){padding-right:0}
-.jn-story:hover h4,.jn-story:focus-visible h4{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.jn-story h4{margin:6px 0 6px;letter-spacing:0;text-transform:none;font-family:'Old Standard TT',Georgia,serif;font-size:21px;line-height:1.12;font-weight:700}
-.jn-story .d{font:600 10px/1 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4c473d}
-.jn-story p{margin:0;font-size:14px;line-height:1.5;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-.jn-story .more{display:block;margin-top:6px;font-style:italic;font-size:12px;color:#4c473d}
-.jn-empty{padding:40px 10px;text-align:center}
-.jn-empty .jn-headline{font-size:clamp(26px,4vw,42px)}
-.jn-empty p{font-style:italic;max-width:520px;margin:14px auto}
-.jn-form{margin:18px 4px 0;border:1px solid #151412;outline:1px solid #151412;outline-offset:3px;padding:16px 18px;background:#fbf8ef}
-.jn-form h2{margin:0 0 12px;text-align:center;font:700 13px/1 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.jn-scroll{flex:1;overflow-y:auto;padding:12px 16px 40px;-webkit-overflow-scrolling:touch}
+.jn-wrap{max-width:900px;margin:0 auto}
+.jn-status{color:var(--muted);padding:18px 2px}
+.jn-entry{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.jn-meta{font-size:12px;color:var(--muted);margin-bottom:6px}
+.jn-entry h2{margin:0 0 12px;font-size:clamp(20px,2.6vw,26px);line-height:1.25}
+.jn-body{font-size:15px;line-height:1.6;color:var(--text)}
+.jn-body p{margin:0 0 .8em}
+.jn-body h3{margin:1.2em 0 .4em;font-size:15px;color:var(--blue)}
+.jn-body a{color:var(--blue);overflow-wrap:anywhere}
+.jn-body p.jn-src{font-size:13px;line-height:1.5}
+.jn-host{color:var(--muted)}
+.jn-tools{display:flex;justify-content:flex-end;gap:8px;margin-top:10px;flex-wrap:wrap}
+.jn-tools button.danger{border-color:#7a3340;color:var(--red)}
+.jn-list-title{margin:22px 2px 8px;font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.jn-list{display:grid;gap:8px}
+.jn-item{display:block;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.jn-item:hover,.jn-item:focus-visible{border-color:#5798f4}
+.jn-item .d{font-size:11px;color:var(--muted)}
+.jn-item strong{display:block;margin:3px 0 4px;font-size:15px}
+.jn-item p{margin:0;font-size:13px;color:var(--muted);line-height:1.45}
+.jn-empty{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;color:var(--muted);line-height:1.6}
+.jn-empty h2{color:var(--text);margin:0 0 6px}
+.jn-form{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
+.jn-form h2{margin:0 0 12px;font-size:18px}
 .jn-form-row{display:grid;grid-template-columns:170px 1fr;gap:12px}
-.jn-form label{display:block;font:600 10px/1 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
-.jn-form input,.jn-form textarea{display:block;width:100%;margin-top:6px;padding:9px 10px;border:1px solid #151412;border-radius:0;background:#fffdf7;color:#151412;font:16px/1.5 'Libre Caslon Text',Georgia,serif;text-transform:none;letter-spacing:0}
-.jn-form input[name=title]{font-family:'Old Standard TT',Georgia,serif;font-weight:700;font-size:20px}
+.jn-form label{display:block;font-size:12px;color:var(--muted);margin-bottom:10px}
+.jn-form input,.jn-form textarea{display:block;width:100%;margin-top:5px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:#0b1423;color:var(--text);font:inherit;font-size:15px}
 .jn-form input[type=file]{display:none}
-.jn-form textarea{min-height:240px;resize:vertical}
+.jn-form textarea{min-height:240px;resize:vertical;line-height:1.5}
 .jn-form-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .jn-form-actions .left,.jn-form-actions .right{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.jn-form button,.jn-file{background:transparent;border:1px solid #151412;color:#151412}
-.jn-form button.primary{background:#151412;color:#f6f2e7}
-.jn-file{display:inline-block;font:600 12px/1 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;cursor:pointer;margin:0}
-.jn-hint{font-size:12px;font-style:italic;color:#5b564b;margin:2px 0 12px}
-.jn-form-error{color:#8a1c12;font-style:italic;font-size:14px}
-.jn-foot{margin-top:26px;border-top:3px double #151412;padding-top:6px;text-align:center;font:600 10px/1.4 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4c473d}
-@media(max-width:860px){.jn-body,.jn-body.short{column-count:2}.jn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.jn-grid .jn-story{padding:4px 12px 14px!important;border-left:1px solid #b9b2a0!important}.jn-grid .jn-story:nth-child(2n+1){border-left:0!important;padding-left:0!important}.jn-grid .jn-story:nth-child(2n){padding-right:0!important}}
-@media(max-width:620px){.jn-scroll{padding:0 0 50px}.jn-paper{box-shadow:none}.jn-mast-top{grid-template-columns:1fr}.jn-ear{display:none}.jn-dateline{flex-direction:column;align-items:center;gap:3px;text-align:center}.jn-body,.jn-body.short{column-count:1}.jn-grid{grid-template-columns:1fr}.jn-grid .jn-story{padding:10px 0 14px!important;border-left:0!important;border-top:1px solid #b9b2a0!important}.jn-form-row{grid-template-columns:1fr;gap:0}}
+.jn-form button.primary{background:#23436d;border-color:#5798f4;color:#fff}
+.jn-hint{font-size:12px;color:var(--muted);margin:2px 0 12px}
+.jn-form-error{color:var(--red);font-size:13px}
+@media(max-width:700px){.jn-scroll{padding:10px 12px 40px}.jn-form-row{grid-template-columns:1fr;gap:0}}
 </style>
 </head>
 <body>
 <div id="app">
-<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 10.12.26-K</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
+<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 10.12.26-L</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
 <main id="pages">
 <section class="page active" id="overview">
  <div class="overview-top"><div><h1>Mein Depot</h1><div class="muted">Bestand und Investment-Watchlist</div><div class="mode-switch"><button id="modeBestand" class="active">Bestand sehen</button><button id="modePlan">Invest planen</button><button id="modeFavorites">Favoriten auswählen</button></div></div><div class="top-actions"><button id="historyOpenBtn">📜 Historie</button><button id="journalOpenBtn">📰 Journal</button><button id="refresh">↻ Aktualisieren</button></div></div>
@@ -261,17 +229,14 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
  <div id="historyBody" class="history-body"></div>
 </section>
 <section id="journalView" class="journal-view" aria-label="Trading-Journal">
- <div class="jn-bar"><span>Trading-Journal</span><div class="jn-bar-actions"><button id="journalNewBtn" type="button" class="primary">✎ Neues Journal</button><button id="journalClose" type="button">✕ Schließen</button></div></div>
+ <div class="history-head">
+  <div><h1>📰 Trading-Journal</h1><div class="muted" id="journalCount">—</div></div>
+  <div class="history-actions"><button id="journalNewBtn" type="button">✎ Neues Journal</button><button id="journalClose" type="button">✕ Schließen</button></div>
+ </div>
  <div class="jn-scroll" id="journalScroll">
-  <article class="jn-paper">
-   <div class="jn-mast-top">
-    <div class="jn-ear"><b>Wetterlage am Markt</b><span id="journalEarLeft">—</span></div>
-    <h1 class="jn-mast">Das Depot-Journal</h1>
-    <div class="jn-ear right"><b>Ausgabe</b><span id="journalEarRight">—</span></div>
-   </div>
-   <div class="jn-dateline"><span id="journalVol">Jahrgang —</span><span id="journalToday">—</span><span id="journalCount">—</span></div>
+  <div class="jn-wrap">
    <form id="journalForm" class="jn-form" hidden autocomplete="off">
-    <h2 id="journalFormTitle">Neues Journal einreichen</h2>
+    <h2 id="journalFormTitle">Neues Journal</h2>
     <div class="jn-form-row">
      <label>Datum<input type="date" name="date" required></label>
      <label>Überschrift<input type="text" name="title" maxlength="300" required placeholder="z. B. Gewinne laufen lassen, Verluste begrenzen"></label>
@@ -279,13 +244,12 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
     <label>Text<textarea name="body" placeholder="Was hast du gehandelt, warum, und was nimmst du mit?"></textarea></label>
     <p class="jn-hint">Leerzeile = neuer Absatz. Eine Zeile mit „## “ davor wird zur Zwischenüberschrift. Du kannst auch eine .txt- oder .md-Datei laden.</p>
     <div class="jn-form-actions">
-     <div class="left"><label class="jn-file">📄 Datei laden<input type="file" id="journalFile" accept=".txt,.md,.markdown,text/plain,text/markdown" hidden></label><span id="journalFormError" class="jn-form-error" role="alert"></span></div>
-     <div class="right"><button type="button" id="journalCancel">Abbrechen</button><button type="submit" class="primary" id="journalSubmit">In Druck geben</button></div>
+     <div class="left"><label class="file-button">📄 Datei laden<input type="file" id="journalFile" accept=".txt,.md,.markdown,text/plain,text/markdown" hidden></label><span id="journalFormError" class="jn-form-error" role="alert"></span></div>
+     <div class="right"><button type="button" id="journalCancel">Abbrechen</button><button type="submit" class="primary" id="journalSubmit">Speichern</button></div>
     </div>
    </form>
    <div id="journalContent"></div>
-   <div class="jn-foot">Gedruckt im eigenen Verlag · Gespeichert in deinem Konto · Keine Anlageberatung</div>
-  </article>
+  </div>
  </div>
 </section>
 <div id="loginOverlay" class="login-overlay show checking" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
@@ -1514,47 +1478,36 @@ function jnLine(line){
 function jnBodyHtml(entry){
  const blocks=String(entry.body||'').replace(/\r\n?/g,'\n').split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean);
  if(!blocks.length)return '<p><em>Ohne Text.</em></p>';
- let first=true;
  return blocks.map(b=>{
   if(/^##\s+/.test(b)&&!b.includes('\n'))return '<h3>'+jnEsc(b.replace(/^##\s+/,''))+'</h3>';
   const hasLink=/https?:\/\//.test(b);
   let html=b.split('\n').map(jnLine).join('<br>');
   if(hasLink)return '<p class="jn-src">'+html+'</p>';
   const cls=b.includes('\n')?' class="jn-lines"':'';
-  if(first){html='<span class="jn-place">Depot, '+jnEsc(jnShort(entry.journal_date))+' —</span> '+html;first=false;}
   return '<p'+cls+'>'+html+'</p>';
  }).join('');
 }
 function jnSorted(){return (journal.list||[]).slice().sort((a,b)=>a.journal_date<b.journal_date?1:a.journal_date>b.journal_date?-1:(a.created_at<b.created_at?1:-1));}
-function jnEdition(entry){const asc=jnSorted().reverse();return asc.findIndex(e=>e.id===entry.id)+1;}
 function renderJournalMasthead(){
- const today=jnIso(new Date()),list=jnSorted();
- document.getElementById('journalToday').textContent=jnLong(today);
- document.getElementById('journalVol').textContent='Jahrgang '+(list.length?(new Date().getFullYear()-jnDate(list[list.length-1].journal_date).getFullYear()+1):1);
- document.getElementById('journalCount').textContent=list.length===1?'1 Journal im Archiv':list.length+' Journale im Archiv';
- const pnl=document.getElementById('totalPnlPct'),pv=pnl?pnl.textContent.trim():'';
- document.getElementById('journalEarLeft').textContent=pv&&pv!=='— %'?('Depot heute '+pv+'. '+(pv.startsWith('-')||pv.startsWith('−')?'Bewölkt, Schauer möglich.':'Heiter bis sonnig.')):'Keine Kurse, keine Prognose.';
- const lead=journal.selected&&list.find(e=>e.id===journal.selected)||list[0];
- document.getElementById('journalEarRight').textContent=lead?('Nr. '+jnEdition(lead)+' vom '+jnShort(lead.journal_date)):'Nr. 1 erscheint bald';
+ const n=(journal.list||[]).length;
+ document.getElementById('journalCount').textContent=journal.list===null?'—':(n===1?'1 Eintrag':n+' Einträge')+' · gespeichert in deinem Konto';
 }
 function renderJournal(){
  renderJournalMasthead();
  const box=document.getElementById('journalContent');
- if(journal.list===null){box.innerHTML='<p class="jn-status">'+(journal.loading?'Die Druckerpresse läuft an …':'Noch nicht geladen.')+'</p>';return;}
+ if(journal.list===null){box.innerHTML='<p class="jn-status">'+(journal.loading?'Lade Journale …':'Noch nicht geladen.')+'</p>';return;}
  const list=jnSorted();
- if(!list.length){box.innerHTML='<div class="jn-empty"><div class="jn-kicker">Erstausgabe</div><h2 class="jn-headline">Hier erscheint bald dein erstes Trading-Journal</h2><p>Halte fest, was du gehandelt hast, warum, und was du daraus lernst. Tippe oben auf „Neues Journal“.</p></div>';return;}
+ if(!list.length){box.innerHTML='<div class="jn-empty"><h2>Noch keine Journale</h2>Halte fest, was du gehandelt hast, warum, und was du daraus lernst. Tippe oben auf „Neues Journal“.</div>';return;}
  const lead=journal.selected&&list.find(e=>e.id===journal.selected)||list[0];
- const words=jnPlain(lead.body).split(' ').filter(Boolean).length,cls=words<120?'tiny':words<320?'short':'';
  const others=list.filter(e=>e.id!==lead.id);
  const del=journal.confirmDelete===lead.id;
- box.innerHTML=`<div class="jn-lead">
-  <div class="jn-kicker">${lead.id===list[0].id?'Aktuelle Ausgabe':'Aus dem Archiv'} · ${jnEsc(jnLong(lead.journal_date))}</div>
-  <h2 class="jn-headline">${jnEsc(lead.title)}</h2>
-  <div class="jn-byline">Trading-Journal Nr. ${jnEdition(lead)} · ${words} Wörter</div>
-  <div class="jn-body ${cls}">${jnBodyHtml(lead)}</div>
+ box.innerHTML=`<article class="jn-entry">
+  <div class="jn-meta">${jnEsc(jnLong(lead.journal_date))}</div>
+  <h2>${jnEsc(lead.title)}</h2>
+  <div class="jn-body">${jnBodyHtml(lead)}</div>
   <div class="jn-tools"><button type="button" data-jn-edit="${lead.id}">✎ Bearbeiten</button><button type="button" class="danger" data-jn-del="${lead.id}">${del?'Wirklich löschen?':'Löschen'}</button>${del?'<button type="button" data-jn-nodel>Nein</button>':''}</div>
- </div>
- ${others.length?`<div class="jn-section-title">Weitere Journale</div><div class="jn-grid">${others.map(e=>`<button type="button" class="jn-story" data-jn-open="${e.id}"><span class="d">${jnEsc(jnShort(e.journal_date))} · Nr. ${jnEdition(e)}</span><h4>${jnEsc(e.title)}</h4><p>${jnEsc(jnExcerpt(e.body,38))}</p><span class="more">Weiterlesen →</span></button>`).join('')}</div>`:''}`;
+ </article>
+ ${others.length?`<div class="jn-list-title">Weitere Journale</div><div class="jn-list">${others.map(e=>`<button type="button" class="jn-item" data-jn-open="${e.id}"><span class="d">${jnEsc(jnShort(e.journal_date))}</span><strong>${jnEsc(e.title)}</strong><p>${jnEsc(jnExcerpt(e.body,28))}</p></button>`).join('')}</div>`:''}`;
 }
 async function loadJournals(){
  if(!currentUser||!sb||journal.loading)return;
@@ -1583,8 +1536,8 @@ function showJournalForm(entry){
  f.date.value=entry?entry.journal_date:jnIso(new Date());
  f.title.value=entry?entry.title:'';
  f.body.value=entry?entry.body:'';
- document.getElementById('journalFormTitle').textContent=entry?'Journal bearbeiten':'Neues Journal einreichen';
- document.getElementById('journalSubmit').textContent=entry?'Änderungen drucken':'In Druck geben';
+ document.getElementById('journalFormTitle').textContent=entry?'Journal bearbeiten':'Neues Journal';
+ document.getElementById('journalSubmit').textContent='Speichern';
  document.getElementById('journalFormError').textContent='';
  f.hidden=false;
  document.getElementById('journalScroll').scrollTo({top:0,behavior:'smooth'});
@@ -1654,7 +1607,7 @@ if('serviceWorker'in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload());
  window.addEventListener('load',async()=>{
   try{
-   const reg=await navigator.serviceWorker.register('./sw.js?v=20261210K',{updateViaCache:'none'});
+   const reg=await navigator.serviceWorker.register('./sw.js?v=20261210L',{updateViaCache:'none'});
    await reg.update();
   }catch(e){console.warn('Service-Worker-Update nicht möglich:',e);}
  });
