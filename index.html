@@ -191,6 +191,10 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
 .jn-body .jn-place{font:700 .78em 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .jn-body h3{column-span:none;break-after:avoid;margin:1em 0 .5em;text-align:center;font:700 .82em/1.3 'Libre Franklin',Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
 .jn-body.short{column-count:2}
+.jn-body a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;overflow-wrap:anywhere}
+.jn-body p.jn-src{text-indent:0;text-align:left;hyphens:manual;-webkit-hyphens:manual;font-size:.86em;line-height:1.45}
+.jn-body p.jn-lines{text-indent:0;text-align:left}
+.jn-host{color:#6b6556;font-style:italic}
 .jn-body.tiny{column-count:1;max-width:620px;margin:0 auto}
 .jn-tools{display:flex;justify-content:flex-end;gap:8px;margin:12px 0 4px}
 .jn-tools button{background:transparent;border:1px solid #151412;color:#151412}
@@ -231,7 +235,7 @@ details.news-sources summary{cursor:pointer;font-size:13px;font-weight:700;color
 </head>
 <body>
 <div id="app">
-<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 10.12.26-J</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
+<header><div><div class="brand">▰ MEIN BÖRSEN-DASHBOARD</div><div class="sub">Depotübersicht · Kurse in Euro <span id="buildVersion" style="color:#70a7ff;font-weight:700">· BUILD 10.12.26-K</span></div></div><div class="header-right"><div id="status">Lade Kurse …</div><div class="user-line"><span id="saveState" class="save-state"></span><span id="userEmail"></span><button id="logoutBtn" type="button">Abmelden</button></div></div></header>
 <main id="pages">
 <section class="page active" id="overview">
  <div class="overview-top"><div><h1>Mein Depot</h1><div class="muted">Bestand und Investment-Watchlist</div><div class="mode-switch"><button id="modeBestand" class="active">Bestand sehen</button><button id="modePlan">Invest planen</button><button id="modeFavorites">Favoriten auswählen</button></div></div><div class="top-actions"><button id="historyOpenBtn">📜 Historie</button><button id="journalOpenBtn">📰 Journal</button><button id="refresh">↻ Aktualisieren</button></div></div>
@@ -1497,15 +1501,28 @@ function jnLong(iso){const d=jnDate(iso);return JN_DAYS[d.getDay()]+', '+d.getDa
 function jnShort(iso){const d=jnDate(iso);return d.getDate()+'. '+JN_MONTHS[d.getMonth()].slice(0,3)+'. '+d.getFullYear();}
 function jnPlain(body){return String(body||'').replace(/^##\s+/gm,'').replace(/\s+/g,' ').trim();}
 function jnExcerpt(body,words){const w=jnPlain(body).split(' ');return w.length>words?w.slice(0,words).join(' ')+' …':w.join(' ');}
+// Zeile „Beschreibung: https://…“ wird zu einem Link mit der Beschreibung als Text, nackte Adressen zeigen nur den Domainnamen.
+function jnLine(line){
+ const m=line.match(/^(.*?):?\s*(https?:\/\/\S+)\s*$/);
+ if(m){
+  let host='';try{host=new URL(m[2]).hostname.replace(/^www\./,'');}catch(_){return jnEsc(line);}
+  const label=m[1].trim();
+  return '<a href="'+jnEsc(m[2])+'" target="_blank" rel="noopener">'+jnEsc(label||host)+'</a>'+(label?' <span class="jn-host">('+jnEsc(host)+')</span>':'');
+ }
+ return jnEsc(line).replace(/https?:\/\/[^\s<]+/g,u=>{let h=u;try{h=new URL(u.replace(/&amp;/g,'&')).hostname.replace(/^www\./,'');}catch(_){}return '<a href="'+u+'" target="_blank" rel="noopener">'+h+'</a>';});
+}
 function jnBodyHtml(entry){
  const blocks=String(entry.body||'').replace(/\r\n?/g,'\n').split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean);
  if(!blocks.length)return '<p><em>Ohne Text.</em></p>';
  let first=true;
  return blocks.map(b=>{
   if(/^##\s+/.test(b)&&!b.includes('\n'))return '<h3>'+jnEsc(b.replace(/^##\s+/,''))+'</h3>';
-  let html=jnEsc(b).replace(/\n/g,'<br>');
+  const hasLink=/https?:\/\//.test(b);
+  let html=b.split('\n').map(jnLine).join('<br>');
+  if(hasLink)return '<p class="jn-src">'+html+'</p>';
+  const cls=b.includes('\n')?' class="jn-lines"':'';
   if(first){html='<span class="jn-place">Depot, '+jnEsc(jnShort(entry.journal_date))+' —</span> '+html;first=false;}
-  return '<p>'+html+'</p>';
+  return '<p'+cls+'>'+html+'</p>';
  }).join('');
 }
 function jnSorted(){return (journal.list||[]).slice().sort((a,b)=>a.journal_date<b.journal_date?1:a.journal_date>b.journal_date?-1:(a.created_at<b.created_at?1:-1));}
@@ -1637,7 +1654,7 @@ if('serviceWorker'in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload());
  window.addEventListener('load',async()=>{
   try{
-   const reg=await navigator.serviceWorker.register('./sw.js?v=20261210J',{updateViaCache:'none'});
+   const reg=await navigator.serviceWorker.register('./sw.js?v=20261210K',{updateViaCache:'none'});
    await reg.update();
   }catch(e){console.warn('Service-Worker-Update nicht möglich:',e);}
  });
