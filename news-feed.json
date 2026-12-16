@@ -1,75 +1,131 @@
 {
-  "fetchedAt": "2026-12-16T15:57:14.439615+00:00",
+  "fetchedAt": "2026-12-16T23:00:58.577937+00:00",
   "articles": [
     {
-      "title": "Bloom Energy: Auf dem Sprung in neue Dimensionen",
-      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/bloom-energy-auf-dem-sprung-in-neue-dimensionen-20472940.html?feed=directrssfeed",
+      "title": "Schlussglocke: Tech-Aufholjagd beendet Verlustserie an der Wall Street",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/schlussglocke-tech-aufholjagd-beendet-verlustserie-an-der-wall-street-20473319.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 15:25:00 GMT",
-      "description": "   Ein möglicher Milliardenauftrag von SpaceX zeigt, wie gefragt die Brennstoffzellen von Bloom Energy inzwischen sind. DER AKTIONÄR hat ausgerechnet, wie groß das Geschäft bis 2030 werden kann – und was davon schon im Kurs steckt.  "
+      "publishedAt": "Wed, 16 Dec 2026 21:14:00 GMT",
+      "description": "   Nach fünf Verlusttagen im Dow Jones haben Käufer an der Wall Street am Mittwoch wieder zugegriffen. Vor allem Halbleiter- und KI-Werte trieben die US-Indizes deutlich nach oben. Für Rückenwind sorgten ein Milliarden-Auftrag von Apple für Micron, Hoffnungen auf lockerere China-Exportregeln und ein neues Rekordhoch bei Anthropic.  "
     },
     {
-      "title": "Nach Bill Gates warnt jetzt auch der Cloudflare-Chef: Zwei Jahre Cyber-Chaos voraus",
-      "url": "https://www.deraktionaer.de/artikel/aktien/nach-bill-gates-warnt-jetzt-auch-der-cloudflare-chef-zwei-jahre-cyber-chaos-voraus-20472951.html?feed=directrssfeed",
+      "title": "Nvidia-Aktie: 100 Dollar weniger, trotzdem ein Kauf",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nvidia-aktie-100-dollar-weniger-trotzdem-ein-kauf-20473268.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 14:47:00 GMT",
-      "description": "   Gehackte Supermarkt-Kühltruhen, lahmgelegte Behörden und löchrige Verschlüsselungen: Erst warnte Bill Gates vor einer neuen Welle an Cyberangriffen, jetzt legt Cloudflare-Chef Matthew Prince nach. Für schlecht gerüstete Banken dürfte es ungemütlich werden.  "
+      "publishedAt": "Wed, 16 Dec 2026 19:34:00 GMT",
+      "description": "   Die Bank of America streicht ihr Kursziel für Nvidia um satte 100 Dollar zusammen. Vertrauenskrise, eigene Chips der Cloud-Riesen und Finanzierungssorgen bei Partnern drücken auf die Stimmung. Warum Analyst Vivek Arya trotzdem weiter zum Kauf rät und was Anleger jetzt wissen müssen.  "
     },
     {
-      "title": "Das ist eine große Sache",
-      "url": "https://www.deraktionaer.de/artikel/aktien/das-ist-eine-grosse-sache-20472966.html?feed=directrssfeed",
+      "title": "Die Favoriten der Redaktion - Teil 8",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/die-favoriten-der-redaktion-teil-8-20472743.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 14:45:00 GMT",
-      "description": "   Vor wenigen Tagen erklärte Matthew Prince, dass jede Verschlüsselung mittels RSA oder elliptischer Kurvenkryptographie nach einem nicht offengelegten Durchbruch mit Künstlicher Intelligenz verwundbar sein könnte. Der CEO des Tech-Unternehmens Cloudflare kommentierte weiter: „Ignorieren Sie das nicht.  "
+      "publishedAt": "Wed, 16 Dec 2026 19:30:00 GMT",
+      "description": "   Das sind die Aktien-Tipps von Thorsten Küfner, Harald Gabel und Michel Doepke.  "
     },
     {
-      "title": "VW: Bittere Pleite für Tochter Audi",
-      "url": "https://www.deraktionaer.de/artikel/aktien/vw-bittere-pleite-fuer-tochter-audi-20472965.html?feed=directrssfeed",
+      "title": "Dow Jones: Zurück auf Los",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/dow-jones-zurueck-auf-los-20472904.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 14:37:00 GMT",
-      "description": "    Der Aufsichtsrat des Mutterkonzerns VW hat entschieden, dass Audi sein erstes eigenes Werk in den USA errichten kann. Allerdings gibt es für das Unternehmen heute auch eine schlechte Nachricht:  Im aktuellen „Owner Satisfaction Ranking“ von Consumer Reports belegt Audi unter 28 untersuchten Automarken den letzten Rang.  "
+      "publishedAt": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "description": "   Fünf Verlusttage in Folge haben den Dow Jones rund sechs Prozent gekostet und das komplette Jahresplus aufgezehrt.  "
     },
     {
-      "title": "ALARMSTUFE ROT: Knackt eine Geheim-KI jetzt alle Banken-Codes?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/alarmstufe-rot-knackt-eine-geheim-ki-jetzt-alle-banken-codes-20472950.html?feed=directrssfeed",
+      "title": "Werden die Bären jetzt länger die Oberhand behalten?",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/werden-die-baeren-jetzt-laenger-die-oberhand-behalten-20472883.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 14:22:00 GMT",
-      "description": "   Hinter den Kulissen der Finanzwelt wächst die Nervosität: Führende Tech-Chefs und Aufsichtsbehörden warnen aktuell davor, dass neue KI-Modelle schon bald unsere gängigen Internet-Verschlüsselungen knacken könnten. Was lange als ferne Zukunftsmusik galt, wird plötzlich akut.  "
+      "publishedAt": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "description": "   Auch neue Angriffe auf Tanker in der Straße von Hormus können den Brent-Preis nicht stabilisieren. Die Sorge vor einem Überangebot wiegt schwerer: Für 2027 erwartet die Internationale Energieagentur einen Anstieg der weltweiten Förderung um 5,6 Mio. Barrel  "
     },
     {
-      "title": "Apple setzt auf Micron: Milliarden-Deal für US-Chips",
-      "url": "https://www.deraktionaer.de/artikel/aktien/apple-setzt-auf-micron-milliarden-deal-fuer-us-chips-20472963.html?feed=directrssfeed",
+      "title": "Die Favoriten der Redaktion - Teil 6",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/die-favoriten-der-redaktion-teil-6-20472868.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 14:20:04 GMT",
-      "description": "   Apple und Micron Technology bauen ihre Partnerschaft aus. Im Mittelpunkt steht eine milliardenschwere Vereinbarung zur Produktion von Speicherchips in den USA. Beide Unternehmen wollen damit ihre Zusammenarbeit vertiefen und die amerikanische Halbleiterindustrie stärken.  "
+      "publishedAt": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "description": "   Das sind die Aktien-Tipps von André Fischer, Alexandre Kintzinger, Maximilian Völkl und Sarina Rosenbusch.  "
     },
     {
-      "title": "Wechsel auf dem Krypto-Treppchen: Tether überholt Ether",
-      "url": "https://www.deraktionaer.de/artikel/krypto/wechsel-auf-dem-krypto-treppchen-tether-ueberholt-ether-20472858.html?feed=directrssfeed",
+      "title": "Die Favoriten der Redaktion - Teil 5",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/die-favoriten-der-redaktion-teil-5-20472817.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 14:20:00 GMT",
-      "description": "   Der Stablecoin USDT hat Ether bei der Marktkapitalisierung überholt. Grund dafür ist vor allem die Schwäche von Ether, nicht die Stärke von Tether.  "
+      "publishedAt": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "description": "   Das sind die Aktien-Tipps von Ingo Nix, Michael Diertl, Felix Gabel und Michael Herrmann.  "
     },
     {
-      "title": "UnitedHealth-Aktie unter Druck: Jetzt wird es brenzlig",
-      "url": "https://www.deraktionaer.de/artikel/fintech-versicherung-banken/unitedhealth-aktie-unter-druck-jetzt-wird-es-brenzlig-20472899.html?feed=directrssfeed",
+      "title": "Die Favoriten  der Redaktion - Teil 3",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/die-favoriten-?der-redaktion-teil-3-20473039.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 14:12:00 GMT",
-      "description": "   Mit einem Minus von gut drei Prozent geht die rote Laterne im Dow Jones zur Wochenmitte an UnitedHealth. Der größte US-Krankenversicherer kann die Marktteilnehmer mit einer höheren Gewinnprognose für das laufende Jahr und der Guidance für 2027 nicht vom Hocker reißen.  "
+      "publishedAt": "Wed, 16 Dec 2026 18:30:00 GMT",
+      "description": "   Das sind die Aktien-Tipps von Tim Temp, Bernd Senkowski, Nikolas Keßler und Lukas Meyer.  "
     },
     {
-      "title": "K+S: Ein neuer Plan",
-      "url": "https://www.deraktionaer.de/artikel/aktien/ks-ein-neuer-plan-20472855.html?feed=directrssfeed",
+      "title": "Die Favoriten der Redaktion – Teil 4",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-magazin/die-favoriten-der-redaktion-teil-4-20472928.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 13:42:00 GMT",
-      "description": "    Für einen Teil der salzhaltigen Produktionsabwässer von K+S könnte künftig auch der Main als Zielgewässer infrage kommen. Ein Entwurf des Salz-Maßnahmenprogramms für die Jahre 2027 bis 2033 führt den Transport und die Einleitung in den Fluss als eine mögliche überregionale Lösung auf.  "
+      "publishedAt": "Wed, 16 Dec 2026 18:30:00 GMT",
+      "description": "   Das sind die Aktien-Tipps von Jan-Paul Fóri, Stefan Sommer, Christian Gögelein und Annalena Götz.  "
     },
     {
-      "title": "Wegen Zinsängsten Krypto-Schock: Bitcoin bleibt unter Druck",
-      "url": "https://www.deraktionaer.de/artikel/krypto/wegen-zinsaengsten-krypto-schock-bitcoin-bleibt-unter-druck-20472866.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 16 Dec 2026 13:38:00 GMT",
-      "description": "   Bitcoin kommt nicht aus der Abwärtsspirale. Die größte Kryptowährung der Welt ist am Mittwoch unter die Marke von 45.000 Dollar gefallen. Neben dem Abzug institutioneller Gelder und einem schwierigen makroökonomischen Umfeld belastet inzwischen auch ein neuer Sicherheitsvorfall die Stimmung am Kryptomarkt.  "
+      "title": "Schwächeres Jahr erwartet: Die ersten Bullen geben auf – US-Ausblick für 2027 gesenkt",
+      "url": "https://www.wallstreet-online.de/nachricht/21846756-schwaecheres-jahr-erwartet-bullen-us-ausblick-2027-gesenkt",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Das Ziel gestrichen, der Gewinnausblick gesenkt – die US-Investmentbank JPMorgan ordnete ihre Ziele für den S&P 500 im kommenden Jahr neu."
+    },
+    {
+      "title": "Aktien: US-Großbank sagt Rezession voraus! Kippt jetzt alles nach unten?",
+      "url": "https://www.wallstreet-online.de/nachricht/21850161-aktien-us-grossbank-rezession-voraus-kippt-unten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Markt kämpft kurzfristig um eine sehr entscheidende Marke und längerfristig werden die ersten Analysten vorisichtiger - bei den Margen und bei den Gewinnen."
+    },
+    {
+      "title": "Banken, Broker, Versicherer: KI könnte bereits in sechs Monaten unsere Verschlüsselungssysteme knacken",
+      "url": "https://www.wallstreet-online.de/nachricht/21849231-banken-broker-versicherer-ki-monaten-verschluesselungssysteme-knacken",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Chef von Palo Alto Networks, Nikesh Arora, warnt vor einer beispiellosen Cyberbedrohung durch KI. Besonders gefährlich: Die notwendigen Sicherheitsumstellungen könnten Jahre dauern."
+    },
+    {
+      "title": "Finanzieller Spielraum: 1.064 Euro im Monat für Lebensmittel: So teuer ist der Einkauf in Deutschland",
+      "url": "https://www.wallstreet-online.de/nachricht/21849804-finanzieller-spielraum-1-064-euro-monat-lebensmittel-teuer-einkauf-deutschland",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die Deutschen geben zwölf Prozent mehr für Lebensmittel aus als der durchschnittliche EU-Bürger. Für eine vierköpfige Familie summieren sich die Ausgaben rechnerisch auf mehr als 12.700 Euro im Jahr."
+    },
+    {
+      "title": "Verpasste Jahrhundertchance: Die Chance aufs 100-Fache – warum Warren Buffett nie Nvidia-Aktien kaufte",
+      "url": "https://www.wallstreet-online.de/nachricht/21848586-verpasste-jahrhundertchance-chance-aufs-100-fache-warren-buffett-nvidia-aktien-kaufte",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "15 Jahre lang investierte Todd Combs an der Seite von Warren Buffett. Jetzt verrät der ehemalige Berkshire-Insider, warum ausgerechnet die strengen Anlagekriterien der Börsenlegende bei Nvidia zum Hindernis wurden."
+    },
+    {
+      "title": "Geschäftsmodell in Zweifel: Nvidia: Wie viel Wachstum ist ohne China überhaupt möglich?",
+      "url": "https://www.wallstreet-online.de/nachricht/21849405-geschaeftsmodell-zweifel-nvidia-wachstum-china-ueberhaupt-moeglich",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Nvidia stoppt selbst erlaubte Chip-Lieferungen nach China. Wirtschaftspolitik-Expertin Birgit Jennen sieht im Interview Folgen strengerer Exportkontrollen für das Wachstum des KI-Riesen."
+    },
+    {
+      "title": "Die Fed als Brandbeschleuniger: Ab diesem Punkt könnte der Börseneinbruch Millionen Haushalte treffen",
+      "url": "https://www.wallstreet-online.de/nachricht/21848175-fed-brandbeschleuniger-punkt-boerseneinbruch-millionen-haushalte-treffen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "JPMorgan senkt seine Börsenprognose für 2027 noch vor Jahresbeginn. Weitere Kursverluste könnten den Konsum amerikanischer Haushalte schwächen und eine gefährliche Abwärtsspirale auslösen."
+    },
+    {
+      "title": "Europas Autobauer: VW, BMW und Mercedes: Europas Autoindustrie kämpft um ihre Zukunft",
+      "url": "https://www.wallstreet-online.de/nachricht/21847008-europas-autobauer-vw-bmw-mercedes-europas-autoindustrie-kaempft-zukunft",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Stellenabbau, schrumpfende Margen und wachsende Konkurrenz aus China setzen Europas Autobauer unter Druck. Doch die geplante Lockerung der EU-Klimavorgaben könnte der Branche neuen Spielraum verschaffen."
+    },
+    {
+      "title": "Persönliche Agenten: Eine Milliarde Gemini-Nutzer: Googles KI-Agent soll Kasse machen",
+      "url": "https://www.wallstreet-online.de/nachricht/21849504-persoenliche-agenten-milliarde-gemini-nutzer-googles-ki-agent-kasse",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Google schickt einen überarbeiteten KI-Agenten in die Gemini-App: Er sortiert E-Mails, beobachtet Preise, bucht Termine und kauft in den USA per Google Pay ein. Die BofA sieht den Konzern im Vorteil und hält an Buy fest."
     },
     {
       "title": "Seltene Erden: Europa lockert : Seltene Erden: Europa lockert Chinas Griff – diese Aktien rücken in den Fokus",
@@ -77,13 +133,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Europa will seine Abhängigkeit von chinesischen Rohstoffen reduzieren. Neue Fördermaßnahmen und Recyclingvorgaben könnten alternative Lieferketten stärken und Rohstoffunternehmen zusätzliche Wachstumschancen eröffnen."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Fast unmöglich: Bitcoin zu knacken würde 279.000.000.000.000 Jahre dauern",
@@ -714,69 +763,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Diese in den kommenden Tagen (KW51) anstehenden US-Quartalszahlen müssen Anlegerinnen und Anleger kennen: Herausforderungen, Erwartungen und die aktuell eingepreisten Kursreaktionen – alles auf einen Blick!"
-    },
-    {
-      "title": "Uneinholbarer Vorsprung?: Airbnb hat einen Trumpf, an dem KI-Reiseassistenten nicht vorbeikommen",
-      "url": "https://www.wallstreet-online.de/nachricht/21826535-uneinholbarer-vorsprung-airbnb-trumpf-ki-reiseassistenten-vorbeikommen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "JPMorgan setzt für 2027 auf Airbnb. Der Konzern hat einen entscheidenden Vorteil im KI-Zeitalter, den die Konkurrenz kaum ausgleichen kann."
-    },
-    {
-      "title": "Wolfram, Kupfer und Gold: Blue Moon verdoppelt Germaniumgehalt, Hannan kartiert Golddistrikt, Axo holt 63 Mio. CAD!",
-      "url": "https://www.wallstreet-online.de/nachricht/21826454-wolfram-kupfer-gold-blue-moon-verdoppelt-germaniumgehalt-hannan-kartiert-golddistrikt-axo-holt-63-mio-cad",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "China kontrolliert 79 % der Wolfram-Minenkapazitäten, beim Kupfer droht eine Lücke von 10 Mio. Tonnen. Blue Moon, Hannan und Axo liefern Testerfolge, Goldfunde und neues Kapital."
-    },
-    {
-      "title": "Ihre wichtigsten Termine: Spannende Zahlen-Updates von: Oracle, Rio Tinto, Zedge, Electrovaya und Kestra",
-      "url": "https://www.wallstreet-online.de/nachricht/21824783-wichtigsten-termine-spannende-zahlen-updates-von-oracle-rio-tinto-zedge-electrovaya-kestra",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
-    },
-    {
-      "title": "Passives Einkommen: NN Group steigert Dividende seit Jahren zweistellig",
-      "url": "https://www.wallstreet-online.de/nachricht/21833052-passives-einkommen-nn-group-steigert-dividende-jahren-zweistellig",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Eine stabile Dividendenrendite und ein zweistelliges jährliches Ausschüttungswachstum: Dieser Versicherer bietet eine attraktive Kombination für den Aufbau passiver Einkünfte."
-    },
-    {
-      "title": "Aktien: Ich kaufe sie alle – außer Rheinmetall!",
-      "url": "https://www.wallstreet-online.de/nachricht/21830294-aktien-kaufe-rheinmetall",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Fünf spannende Aktien im Fokus: Micron, Atlassian, Workday, Paychex und Rheinmetall. Ich zeige euch, welche Setups hier warten und worauf es jetzt ankommt!"
-    },
-    {
-      "title": "Irans geheime Ölmilliarden: Zum Tode verurteilt – jetzt könnte Teheran ausgerechnet diesen Mann brauchen",
-      "url": "https://www.wallstreet-online.de/nachricht/21825959-irans-geheime-oelmilliarden-tode-verurteilt-teheran-ausgerechnet",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Mehdi Shams saß einst in einer iranischen Todeszelle. Heute lebt er zwischen London und Dubai. Eine Reuters-Recherche enthüllt seine mutmaßliche Rolle in einem 220 Milliarden US-Dollar schweren Schattennetzwerk."
-    },
-    {
-      "title": "Geyers Marktkommentar: DAX – Im Keim erstickt",
-      "url": "https://www.wallstreet-online.de/nachricht/21832625-geyers-marktkommentar-dax-keim-erstickt",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Was passiert, wenn eine Anstiegsbewegung negiert wird?"
-    },
-    {
-      "title": "wO exklusiv: \"Irgendein Rad fällt immer vom Wagen\": Lenny Fischer misstraut der KI-Euphorie",
-      "url": "https://www.wallstreet-online.de/video/21832567-exklusiv-irgendein-rad-faellt-wagen-lenny-fischer-misstraut-ki-euphorie",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Drei Billionen Dollar Umsatz müsste die KI-Branche bis 2030 erzielen, um ihre Investitionen zu refinanzieren. Investor Leonard Fischer hält das für unrealistisch und übt im Interview offene Kritik an den Regeln für ETFs."
-    },
-    {
-      "title": "Gold baut Druck auf: Goldpreis-Prognose 2027: Wird schon der Januar für Gold entscheidend?",
-      "url": "https://www.wallstreet-online.de/nachricht/21832526-gold-baut-druck-auf-goldpreis-prognose-2027-januar-gold-entscheidend",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Goldpreis steht vor einem überaus spannenden Jahreswechsel. Gold scheint Druck aufzubauen – entlädt sich dieser bereits in einem explosiven Jahresstart 2027?"
     }
   ],
   "feedErrors": [
