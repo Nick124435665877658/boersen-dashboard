@@ -1,12 +1,33 @@
 {
-  "fetchedAt": "2026-12-17T20:32:54.179466+00:00",
+  "fetchedAt": "2026-12-17T23:53:06.304044+00:00",
   "articles": [
     {
       "title": "140 Milliarden Dollar im Anmarsch: Das spricht für die Jahresendrally",
       "url": "https://www.deraktionaer.de/artikel/aktien/140-milliarden-dollar-im-anmarsch-das-spricht-fuer-die-jahresendrally-20474531.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 17 Dec 2026 19:26:00 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 22:07:00 GMT",
       "description": "   Die Stimmung ist im Eimer, die Angst regiert. Nach dem schwächsten November seit 2008 und einem holprigen Dezember-Start haben viele das Jahr bereits abgehakt. Doch Pflichtkäufe zum Quartalsende, die Statistik und starke Zahlen sprechen für die Jahresendrally.  "
+    },
+    {
+      "title": "Schlussglocke: Dow springt über 1.000 Punkte hoch",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/schlussglocke-dow-springt-ueber-1000-punkte-hoch-20474646.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 17 Dec 2026 21:48:00 GMT",
+      "description": "   Tech- und Chipwerte reißen die Wall Street nach dem schwachen Monat wieder nach oben. Alle drei großen US-Indizes drehen auf Jahressicht ins Plus, während nachbörslich Micron und Nike dämpfen.  "
+    },
+    {
+      "title": "Nike-Aktie: Just sell it",
+      "url": "https://www.deraktionaer.de/artikel/aktien/nike-aktie-just-sell-it-20474636.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 17 Dec 2026 21:37:00 GMT",
+      "description": "   Umsatz zweistellig geschrumpft, Gewinn eingebrochen, China im freien Fall: Nike verfehlt im zweiten Geschäftsquartal selbst die gedämpften Erwartungen der Wall Street. Nachbörslich gibt die Aktie weiter nach, seit Jahresbeginn steht ein Minus von rund der Hälfte.  "
+    },
+    {
+      "title": "Micron-Aktie: Die Zahlen sind da",
+      "url": "https://www.deraktionaer.de/artikel/aktien/micron-aktie-die-zahlen-sind-da-20474618.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Thu, 17 Dec 2026 21:17:00 GMT",
+      "description": "   Umsatz mehr als vervierfacht, Gewinn verachtfacht, 36 Milliarden Dollar zusätzlich für Aktienrückkäufe: Micron liefert im ersten Geschäftsquartal auf ganzer Linie ab. Nach einem Kurssprung im regulären Handel sackt die Aktie nachbörslich dennoch ab.  "
     },
     {
       "title": "Dotcom, Corona und jetzt: Was in 155 Jahren nur dreimal passiert ist",
@@ -51,27 +72,6 @@
       "description": "   Die Aktie von Arm Holdings gehört zu den heutigen Gewinnern an der Nasdaq und legte zeitweise zweistellig zu. Der Grund: Laut chinesischer Darstellung will US-Präsident Donald Trump mehr Chips nach China liefern. Doch beim britischen Chip-Designer kommt noch etwas anderes hinzu.  "
     },
     {
-      "title": "Rüstungsdeal mit Israel: 4,3 Milliarden Euro für diese Konzerne",
-      "url": "https://www.deraktionaer.de/artikel/aktien/ruestungsdeal-mit-israel-43-milliarden-euro-fuer-diese-konzerne-20474386.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 17 Dec 2026 15:24:34 GMT",
-      "description": "   Deutschland investiert weiter in seine Verteidigungsfähigkeit. Israel und Deutschland haben einen milliardenschweren Vertrag über die Lieferung präzisionsgelenkter Raketen für die Bundeswehr unterzeichnet. Das Gesamtvolumen beläuft sich auf rund fünf Milliarden Dollar beziehungsweise 4,3 Milliarden Euro.  "
-    },
-    {
-      "title": "Micron vor Zahlen: Was kommt nach dem KI-Boom?",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/micron-was-kommt-nach-dem-ki-boom-20474172.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 17 Dec 2026 15:10:00 GMT",
-      "description": "   Die Micron-Aktie hat seit ihrem Rekordhoch im Juni rund ein Drittel an Wert verloren. Anleger fürchten ein baldiges Ende des Speicherchip-Booms. Mit den heutigen Quartalszahlen könnte der Konzern diese Sorgen entkräften. Auch mögliche Aktienrückkäufe rücken in den Fokus.  "
-    },
-    {
-      "title": "KI-Erholung: Warum Nebius und CoreWeave heute kräftig anziehen",
-      "url": "https://www.deraktionaer.de/artikel/aktien/ki-erholung-warum-nebius-und-coreweave-heute-kraeftig-anziehen-20474361.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Thu, 17 Dec 2026 15:03:23 GMT",
-      "description": "   Die Aktie von Nebius legt zum US-Handelsstart am Donnerstag zweistellig zu. Schon am Mittwoch hatte das Papier des KI-Cloud-Anbieters gut neun Prozent gewonnen. Die Erholung der KI-Werte zieht die Aktie mit. Doch eine Frage bleibt offen.  "
-    },
-    {
       "title": "Trotz steigender Kurse: Analyst warnt: Die Korrektur ist noch nicht zu Ende",
       "url": "https://www.wallstreet-online.de/nachricht/21855048-trotz-steigender-kurse-analyst-warnt-korrektur",
       "publisher": "wallstreet:online",
@@ -84,13 +84,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Korrektur ist noch nicht zu Ende: Aber sie hat dank Anthropic eine Pause eingelegt."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Nvidia-Aktie: Ist das mein Untergang?",
