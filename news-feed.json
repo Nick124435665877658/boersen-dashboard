@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T23:53:06.304044+00:00",
+  "fetchedAt": "2026-12-18T05:12:57.777345+00:00",
   "articles": [
     {
       "title": "140 Milliarden Dollar im Anmarsch: Das spricht für die Jahresendrally",
@@ -70,6 +70,20 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Thu, 17 Dec 2026 15:30:12 GMT",
       "description": "   Die Aktie von Arm Holdings gehört zu den heutigen Gewinnern an der Nasdaq und legte zeitweise zweistellig zu. Der Grund: Laut chinesischer Darstellung will US-Präsident Donald Trump mehr Chips nach China liefern. Doch beim britischen Chip-Designer kommt noch etwas anderes hinzu.  "
+    },
+    {
+      "title": "Physisch zählt…: Rohstoffe kann man nicht hacken! Deshalb stehen auch TOP-Unternehmen im Fokus!",
+      "url": "https://www.wallstreet-online.de/nachricht/21855135-physisch-zaehlt-rohstoffe-hacken-stehen-top-unternehmen-fokus",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "KI bedroht Verschlüsselungen, Bitcoin fällt, Analysten raten zu physischem Gold. Drei Firmen stehen vor wichtigen Meilensteinen."
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Heute im Fokus: TK Accelis, Carnival, Darden Restaurants, Winnebago und SkiStar",
+      "url": "https://www.wallstreet-online.de/nachricht/21846879-wichtigsten-termine-fokus-tk-accelis-carnival-darden-restaurants-winnebago-skistar",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Trotz steigender Kurse: Analyst warnt: Die Korrektur ist noch nicht zu Ende",
@@ -756,20 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Ein Hoffnungsträger fällt erneut durch, die Aktie rauscht in den Keller. Während Bristol Myers Squibb die Wunden leckt, profitiert ausgerechnet ein deutscher Konkurrent. Und die nächste Bewährungsprobe naht schon."
-    },
-    {
-      "title": "Erlösende Zahlen: Oracle liefert, worauf Anleger seit Monaten gewartet haben",
-      "url": "https://www.wallstreet-online.de/nachricht/21840003-erloesende-zahlen-oracle-liefert-worauf-anleger-monaten-gewartet",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Oracle liefert bessere Zahlen als erwartet und punktet mit neuen Milliardenaufträgen. Gelingt der Aktie damit die ersehnte Trendwende?"
-    },
-    {
-      "title": "Märkte am Morgen: DAX vor ZEW-Daten, KI-Sorgen belasten Asien",
-      "url": "https://www.wallstreet-online.de/nachricht/21839748-maerkte-morgen-dax-zew-daten-ki-sorgen-belasten-asien",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "KI-Sorgen schicken Asiens Börsen tief ins Minus, die Wall Street schließt schwächer. Der DAX hält sich über 25.000 Punkten, heute rücken der ZEW-Index und die US-Erzeugerpreise in den Fokus."
     }
   ],
   "feedErrors": [
