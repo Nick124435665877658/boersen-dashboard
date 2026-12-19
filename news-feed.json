@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T15:53:06.071911+00:00",
+  "fetchedAt": "2026-12-19T19:48:30.309597+00:00",
   "articles": [
     {
       "title": "Was 2027 an der Börse zählt",
@@ -79,15 +79,29 @@
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
-      "title": "Dividenden-Radar-Special: Die 18 beliebtesten Dividenden-Länder – wo bleibt Anlegern am meisten?",
-      "url": "https://www.wallstreet-online.de/nachricht/21854031-dividenden-radar-special-18-beliebtesten-dividenden-laender-bleibt-anlegern-meisten",
+      "title": "Weniger Rabatte, mehr Rendite: Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street",
+      "url": "https://www.wallstreet-online.de/nachricht/21847686-rabatte-rendite-luxuskrise-muenchner-onlinehaendler-ueberrascht-wall-street",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Während die großen europäischen Luxuskonzerne an der Börse unter Druck stehen, feiert ein Onlinehändler aus München sein Comeback. LuxExperience setzt auf eine zahlungskräftige Kundschaft und höhere Margen."
+    },
+    {
+      "title": "Lufthansa Business Class: Lufthansa setzt auf Luxus – doch clevere Reisende fliegen günstiger",
+      "url": "https://www.wallstreet-online.de/nachricht/21848010-lufthansa-business-class-lufthansa-luxus-clevere-reisende-fliegen-guenstiger",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Lufthansa setzt zunehmend auf zahlungskräftige Kunden und baut ihr Premiumangebot aus. Doch wer bei der Wahl des Abflugortes flexibel ist, kann bei Business-Class-Flügen erheblich sparen."
+    },
+    {
+      "title": "Dividenden-Radar-Spezial: Die 18 beliebtesten Dividenden-Länder – wo bleibt Anlegern am meisten?",
+      "url": "https://www.wallstreet-online.de/nachricht/21854031-dividenden-radar-spezial-18-beliebtesten-dividenden-laender-bleibt-anlegern-meisten",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Sechs Prozent Dividendenrendite sind nicht überall gleich viel wert. Ein Vergleich von 18 Ländern zeigt, wie stark die Quellensteuer das passive Einkommen schmälert und wo Anleger profitieren."
     },
     {
-      "title": "Neue Chancen für Silber: Silberpreis-Prognose 2027: Warum jetzt doch ein kräftiger Anstieg möglich ist",
-      "url": "https://www.wallstreet-online.de/nachricht/21863889-chancen-silber-silberpreis-prognose-2027-kraeftiger-anstieg",
+      "title": "Neue Chancen für Silber: Silberpreis 2027: Warum es für das Edelmetall doch rasant nach oben gehen könnte",
+      "url": "https://www.wallstreet-online.de/nachricht/21863889-chancen-silber-silberpreis-2027-edelmetall-rasant",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Kann es für Silber noch schlimmer kommen? Der wacklige Wochenschluss lässt für die nächsten Handelstage zumindest nicht viel Gutes erwarten. Dennoch hat der Silberpreis gute Chancen, 2027 positiv zu überraschen."
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Ölpreise erholen sich nach einem erneuten Tankerangriff im Nahen Osten. Obwohl für 2027 ein globales Überangebot erwartet wird, bleibt Europas Energieversorgung anfällig. Welche Branchen sind besonders betroffen?"
-    },
-    {
-      "title": "Kupfer am Limit: Aktie im Plus: Amazon setzt auf diesen Chipkonzern",
-      "url": "https://www.wallstreet-online.de/nachricht/21846747-kupfer-limit-aktie-plus-amazon-chipkonzern",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "AWS und STMicroelectronics weiten ihre Milliarden-Partnerschaft aus. Dahinter steckt ein Technologiewandel, der für KI-Rechenzentren immer wichtiger wird."
-    },
-    {
-      "title": "Fatale Fehlkalkulation: Strategy gesteht Fehler seiner Bitcoin-Strategie und zahlt Milliarden dafür",
-      "url": "https://www.wallstreet-online.de/nachricht/21846009-fatale-fehlkalkulation-strategy-gesteht-fehler-bitcoin-strategie-zahlt-milliarden",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Strategy muss einen Teil seiner früheren Finanzierungsmaßnahmen rückgängig machen. Statt in Bitcoin fließen nun Milliarden in den Rückkauf eigener Aktien."
     }
   ],
   "feedErrors": [
