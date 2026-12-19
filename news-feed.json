@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-19T10:59:53.833413+00:00",
+  "fetchedAt": "2026-12-19T15:53:06.071911+00:00",
   "articles": [
+    {
+      "title": "Was 2027 an der Börse zählt",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/was-2027-an-der-boerse-zaehlt-20475170.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sat, 19 Dec 2026 11:00:00 GMT",
+      "description": "   Was bringt Anlegern das Börsenjahr 2027? Sicher vorhersagen lässt sich das nicht. Aber die entscheidenden Fragen lassen sich stellen: Wie geht es mit den KI-Investitionen weiter? Wo werden Energie, Chips und Cybersecurity zum Thema? Und was könnte sich bei Gold, Silber und Anleihen tun?  "
+    },
     {
       "title": "Ørsted: Stürmische Zeiten – feiert die Aktie jetzt ein Comeback?",
       "url": "https://www.deraktionaer.de/artikel/aktien/rsted-stuermische-zeiten-feiert-die-aktie-jetzt-ein-comeback-20475453.html?feed=directrssfeed",
@@ -65,18 +72,25 @@
       "description": "   Wer die aktuelle Ausgabe des AKTIONÄR rechtzeitig in der Hand hatte, darf sich schon freuen: Die Ausgabe ist erst am Mittwochabend online erschienen, und der darin vorgestellte Hebel-Schein liegt bereits mehr als 40 Prozent vorn. Dahinter steckt ein Chipkonzern, der still und leise zum Türwächter der KI-Rechenzentren geworden ist.  "
     },
     {
-      "title": "Marvell & Lumentum: Ist der Mega-Deal schon in trockenen Tüchern?",
-      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/marvell-und-lumentum-der-115-milliarden-deal-ist-noch-nicht-in-trockenen-tuechern-20475479.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 18 Dec 2026 15:15:00 GMT",
-      "description": "   Der Termin steht: Am 9. Februar stimmen die Aktionäre von Marvell und Lumentum über eine der größten Tech-Übernahmen der Geschichte ab. Doch die Börse traut dem Deal noch nicht. Ausgerechnet das macht eine der beiden Aktien jetzt spannend.  "
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Dividenden-Radar-Special: Die 18 beliebtesten Dividenden-Länder – wo bleibt Anlegern am meisten?",
+      "url": "https://www.wallstreet-online.de/nachricht/21854031-dividenden-radar-special-18-beliebtesten-dividenden-laender-bleibt-anlegern-meisten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Sechs Prozent Dividendenrendite sind nicht überall gleich viel wert. Ein Vergleich von 18 Ländern zeigt, wie stark die Quellensteuer das passive Einkommen schmälert und wo Anleger profitieren."
+    },
+    {
+      "title": "Neue Chancen für Silber: Silberpreis-Prognose 2027: Warum jetzt doch ein kräftiger Anstieg möglich ist",
+      "url": "https://www.wallstreet-online.de/nachricht/21863889-chancen-silber-silberpreis-prognose-2027-kraeftiger-anstieg",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Kann es für Silber noch schlimmer kommen? Der wacklige Wochenschluss lässt für die nächsten Handelstage zumindest nicht viel Gutes erwarten. Dennoch hat der Silberpreis gute Chancen, 2027 positiv zu überraschen."
     },
     {
       "title": "SMI und ATX - bei Avolta wird es spannend",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Strategy muss einen Teil seiner früheren Finanzierungsmaßnahmen rückgängig machen. Statt in Bitcoin fließen nun Milliarden in den Rückkauf eigener Aktien."
-    },
-    {
-      "title": "Auftragsboom trotz Verlusten: Thyssenkrupp Nucera stellt Rückkehr in die Gewinnzone in Aussicht",
-      "url": "https://www.wallstreet-online.de/nachricht/21846273-auftragsboom-trotz-verlusten-thyssenkrupp-nucera-stellt-rueckkehr-gewinnzone-aussicht",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Wasserstoffspezialist verbucht deutlich mehr Aufträge, schreibt aber tiefrote Zahlen. Im neuen Geschäftsjahr könnte die operative Trendwende gelingen."
-    },
-    {
-      "title": "Märkte am Morgen: Nvidia so billig wie seit Mai 2025 nicht mehr: KI-Kater an der Wall Street",
-      "url": "https://www.wallstreet-online.de/nachricht/21846081-maerkte-morgen-nvidia-billig-mai-2025-mehr-ki-kater-wall-street",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Wall Street schließt auf dem tiefsten Stand seit April, Nvidia fällt auf ein Mehrmonatstief. Über Nacht drehen die Futures ins Plus, weil Trump und Xi im Chip-Sektor zusammenrücken. Tesla bekommt grünes Licht der EU."
     }
   ],
   "feedErrors": [
