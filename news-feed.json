@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T18:49:40.564860+00:00",
+  "fetchedAt": "2026-12-20T22:19:52.300106+00:00",
   "articles": [
     {
       "title": "Drei Rollen für das perfekte Depot",
@@ -72,6 +72,27 @@
       "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Hinter Türchen 19 erwartet Sie ein Börsen-Extra: Mit dem Gutscheincode erhalten Sie 5 % Rabatt auf den kiqreport im Monats- oder Jahresabo. Entdecken Sie das Angebot und informieren Sie sich über die Laufzeiten.  "
     },
     {
+      "title": "Frohe Weihnachten - aber nicht für alle!",
+      "url": "https://www.wallstreet-online.de/nachricht/21866757-frohe-weihnachten-alle",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Osteuropa bleibt einer der am besten performenden Anlage-Regionen der Welt in den letzten 3 Jahren, was die meisten westlichen Anleger gar nicht auf dem Schrirm haben. Das sollte sich in 2027 ändern!"
+    },
+    {
+      "title": "Dividenden-Radar-Spezial: 18 Länder im Dividenden-Ranking: Wo bleibt unterm Strich am meisten?",
+      "url": "https://www.wallstreet-online.de/nachricht/21866673-dividenden-radar-spezial-18-laender-dividenden-ranking-bleibt-strich-meisten",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Sechs Prozent Dividendenrendite sind nicht überall gleich viel wert. Ein Vergleich von 18 Ländern zeigt, wie stark die Quellensteuer das passive Einkommen schmälert und wo Anleger profitieren."
+    },
+    {
+      "title": "Der neue Online Broker - Smartbroker",
+      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
       "title": "Aktienkäufe vorgetäuscht?: Betrugsvorwürfe gegen Weltschachpräsidenten: Es geht um fast 4 Milliarden Dollar",
       "url": "https://www.wallstreet-online.de/nachricht/21853830-aktienkaeufe-vorgetaeuscht-betrugsvorwuerfe-weltschachpraesidenten-4-milliarden-dollar",
       "publisher": "wallstreet:online",
@@ -84,13 +105,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Diese Unternehmen bilden aktuell extrem starke und interessante Formationen. Punkt der Ausbruch wäre unter Erfüllung der im Video genannten Bedingungen für mich als Trader ausgesprochen interessant."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Mietrabatte auf dem Vormarsch: Vermieter locken mit Gratis-Mieten: Immobilienaktien droht ein neues Problem",
@@ -140,13 +154,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Lufthansa setzt zunehmend auf zahlungskräftige Kunden und baut ihr Premiumangebot aus. Doch wer bei der Wahl des Abflugortes flexibel ist, kann bei Business-Class-Flügen erheblich sparen."
-    },
-    {
-      "title": "Dividenden-Radar-Spezial: Die 18 beliebtesten Dividenden-Länder – wo bleibt Anlegern am meisten?",
-      "url": "https://www.wallstreet-online.de/nachricht/21854031-dividenden-radar-spezial-18-beliebtesten-dividenden-laender-bleibt-anlegern-meisten",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Sechs Prozent Dividendenrendite sind nicht überall gleich viel wert. Ein Vergleich von 18 Ländern zeigt, wie stark die Quellensteuer das passive Einkommen schmälert und wo Anleger profitieren."
     },
     {
       "title": "Neue Chancen für Silber: Silberpreis 2027: Warum es für das Edelmetall doch rasant nach oben gehen könnte",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die EZB wird die Zinsen heute wohl erneut erhöhen. Weitere Anhebungen sollen 2027 folgen. Für Deutschlands Verbraucher und die ohnehin schwächelnde Wirtschaft kommt das zu einem ungünstigen Zeitpunkt."
-    },
-    {
-      "title": "Trading Desk: Vergiss Tech-Aktien: 2 Werte, die Anleger jetzt auf dem Zettel haben sollten",
-      "url": "https://www.wallstreet-online.de/nachricht/21848499-trading-desk-vergiss-tech-aktien-2-werte-anleger-zettel",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Während die Börsen am KI-Trade zweifeln, rücken zwei Werte abseits des Hypes in den Fokus. Im wallstreetONLINE Trading Desk sieht Benjamin Feingold Chancen bei AstraZeneca und Aurubis"
     }
   ],
   "feedErrors": [
