@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:28:27.872278+00:00",
+  "fetchedAt": "2026-12-20T18:49:40.564860+00:00",
   "articles": [
     {
       "title": "Drei Rollen für das perfekte Depot",
@@ -70,6 +70,20 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sat, 19 Dec 2026 06:00:00 GMT",
       "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Hinter Türchen 19 erwartet Sie ein Börsen-Extra: Mit dem Gutscheincode erhalten Sie 5 % Rabatt auf den kiqreport im Monats- oder Jahresabo. Entdecken Sie das Angebot und informieren Sie sich über die Laufzeiten.  "
+    },
+    {
+      "title": "Aktienkäufe vorgetäuscht?: Betrugsvorwürfe gegen Weltschachpräsidenten: Es geht um fast 4 Milliarden Dollar",
+      "url": "https://www.wallstreet-online.de/nachricht/21853830-aktienkaeufe-vorgetaeuscht-betrugsvorwuerfe-weltschachpraesidenten-4-milliarden-dollar",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die US-Börsenaufsicht wirft Timur Turlov und seinem Finanzkonzern Freedom Holding jahrelange Täuschungen vor. Während des beanstandeten Zeitraums stieg die Vergütung des Milliardärs auf fast das 139-Fache."
+    },
+    {
+      "title": "Amazon, United Health, BMW & SAP: diese Ausbrüche will ich traden!",
+      "url": "https://www.wallstreet-online.de/nachricht/21863865-amazon-united-health-bmw-sap-ausbrueche-traden",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Diese Unternehmen bilden aktuell extrem starke und interessante Formationen. Punkt der Ausbruch wäre unter Erfüllung der im Video genannten Bedingungen für mich als Trader ausgesprochen interessant."
     },
     {
       "title": "Der neue Online Broker - Smartbroker",
@@ -763,20 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Während die Börsen am KI-Trade zweifeln, rücken zwei Werte abseits des Hypes in den Fokus. Im wallstreetONLINE Trading Desk sieht Benjamin Feingold Chancen bei AstraZeneca und Aurubis"
-    },
-    {
-      "title": "Spezialauftrag für Daimler: Bundeswehr setzt auf Mercedes: Was hinter dem Auftrag steckt",
-      "url": "https://www.wallstreet-online.de/nachricht/21848085-spezialauftrag-daimler-bundeswehr-mercedes-auftrag-steckt",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Sechs neue Mercedes-Benz Actros sollen der Bundeswehr bei der Personalgewinnung helfen. Die Trucks übernehmen dafür eine besondere Aufgabe."
-    },
-    {
-      "title": "28 Milliarden für Rüstung: Rheinmetall, Renk und Hensoldt: Berlin könnte heute für Rückenwind sorgen",
-      "url": "https://www.wallstreet-online.de/nachricht/21846678-28-milliarden-ruestung-rheinmetall-renk-hensoldt-berlin-rueckenwind-sorgen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Haushaltsausschuss des Bundestages berät heute über Rüstungsvorhaben im Wert von mehr als 28 Milliarden Euro. Für Europas Verteidigungsindustrie könnten sich daraus neue Wachstumschancen ergeben."
     }
   ],
   "feedErrors": [
