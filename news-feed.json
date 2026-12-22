@@ -1,6 +1,55 @@
 {
-  "fetchedAt": "2026-12-22T00:28:30.390470+00:00",
+  "fetchedAt": "2026-12-22T07:01:38.990126+00:00",
   "articles": [
+    {
+      "title": "\"Stoppschild für Jensen Huang und Nvidia\"",
+      "url": "https://www.deraktionaer.de/artikel/aktien/stoppschild-fuer-jensen-huang-und-nvidia-20477500.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 22 Dec 2026 06:46:00 GMT",
+      "description": "    Der US-Kongress hat parteiübergreifend ein Gesetzespaket verabschiedet, das den Zugang Chinas zu leistungsfähigen KI-Chips begrenzen soll. Im Repräsentantenhaus stimmten 331 Abgeordnete dafür, Gegenstimmen gab es keine; der Senat hatte zuvor zugestimmt.  "
+    },
+    {
+      "title": "Vonovia: Neuer Zinsalarm – alles schon wieder vorbei?",
+      "url": "https://www.deraktionaer.de/artikel/aktien/vonovia-neuer-zinsalarm-alles-schon-wieder-vorbei-20477483.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 22 Dec 2026 06:32:00 GMT",
+      "description": "   Vor einer Woche schienen bei Vonovia noch alle Zeichen auf Erholung zu stehen. Die Aktie stieg zwischenzeitig auf bis zu 18,76 Euro. So hoch notierte sie zuletzt Anfang September. Doch dann kam die EZB. Die Zinserhöhung der Zentralbank stoppte den Aufschwung jäh.  "
+    },
+    {
+      "title": "Rally-Stopp bei Anthropic: Nur eine Pause oder mehr?",
+      "url": "https://www.deraktionaer.de/artikel/aktien/rallye-stopp-bei-anthropic-nur-eine-pause-oder-mehr-20477482.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 22 Dec 2026 06:27:00 GMT",
+      "description": "   Die Aktie von Anthropic hat seit ihrem Tief im November in den vergangenen Wochen eine extrem starke Vorstellung geliefert. Das Papier konnte sich zwischenzeitlich mehr als verdoppeln. Am Freitag wurde bei 155,99 Dollar ein neues Allzeithoch markiert, aus dem Handel ging sie mit einem Plus von fast 13 Prozent.  "
+    },
+    {
+      "title": "Commerzbank: Nächster Erfolg für Unicredit",
+      "url": "https://www.deraktionaer.de/artikel/aktien/commerzbank-naechster-erfolg-fuer-unicredit-20477475.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 22 Dec 2026 06:19:00 GMT",
+      "description": "   Im Machtkampf um die Commerzbank ist die Lage vorerst ruhiger geworden. Vorstandschefin Bettina Orlopp und drei Kollegen boten dem Aufsichtsrat am Montagabend verbindlich an, ihre Verträge aufzuheben. Das soll einen geordneten Wechsel an der Spitze ermöglichen.  "
+    },
+    {
+      "title": "Türchen 22 – 20 % auf einen Aktien-Report nach Wahl",
+      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/tuerchen-22-20-auf-einen-aktien-report-nach-wahl-20453900.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 22 Dec 2026 06:00:00 GMT",
+      "description": "   Willkommen beim DER AKTIONÄR-Adventskalender! Hinter Türchen 22 wartet ein Angebot für Ihre Vorweihnachtszeit: Sie erhalten 20 % Rabatt auf einen Aktien-Report nach Wahl. Stöbern Sie durch die verfügbaren Titel, wählen Sie Ihren Favoriten aus und nutzen Sie den passenden Gutscheincode.  "
+    },
+    {
+      "title": "Omterra (Siemens Energy): Es wird spannend",
+      "url": "https://www.deraktionaer.de/artikel/aktien/omterra-siemens-energy-es-wird-spannend-20477449.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 22 Dec 2026 05:53:00 GMT",
+      "description": "    Die Aktie von Omterra beziehungsweise Siemens Energy präsentiert sich aktuell wieder in einer sehr starken Verfassung. Nachdem es zuvor von Mai bis November immer weiter bergab ging, zog der Kurs in den vergangenen Handelswochen wieder an. Nun steht er kurz vor einem neuen Kaufsignal.  "
+    },
+    {
+      "title": "DAX-Prognose: Fester – Chip-Pakt, ASML, SK Hynix, Hornbach, MTU, Vonovia, VW, Anthropic im Fokus",
+      "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-fester-chip-pakt-asml-sk-hynix-hornbach-mtu-vonovia-vw-anthropic-im-fokus-20477447.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Tue, 22 Dec 2026 05:49:00 GMT",
+      "description": "   Der DAX ist am Montag stark in die kurze Weihnachtswoche gestartet. Er stieg um 1,3 Prozent oder 322 Punkte auf 25.787 Punkte und schloss damit über der 100-Tage-Linie bei rund 25.730 Punkten, 30 der 40 Werte legten zu. Der Start in den Dienstag dürfte leicht höher ausfallen.  "
+    },
     {
       "title": "Rocket Lab auf den Spuren von SpaceX – was der Milliarden-Deal bringt",
       "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/rocket-lab-auf-den-spuren-von-spacex-was-der-milliarden-deal-bringt-20477180.html?feed=directrssfeed",
@@ -9,7 +58,7 @@
       "description": "   Mit der Übernahme des Satellitenbetreibers Iridium könnte Rocket Lab seinen Umsatz 2027 auf mehr als zwei Milliarden Dollar verdoppeln. Beim Start der nächsten Satellitengeneration soll ausgerechnet Elon Musk leer ausgehen.  "
     },
     {
-      "title": "Schlussglocke Wall Street: Die grünen Vorzeichen dominieren – Antropic knickt ein",
+      "title": "Schlussglocke Wall Street: Die grünen Vorzeichen dominieren – Anthropic knickt ein",
       "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-wall-street-die-gruenen-vorzeichen-dominieren--20477263.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 21 Dec 2026 21:04:09 GMT",
@@ -20,56 +69,35 @@
       "url": "https://www.deraktionaer.de/artikel/aktien/viking-therapeutics-crasht-das-ist-der-grund-20477235.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Mon, 21 Dec 2026 20:30:00 GMT",
-      "description": "   Stimmt – der Zusatz war zu allgemein. Diesmal ergänzt er die Einordnung um die klinische Unsicherheit, die für beide Wirkstoffe relevant ist.  "
+      "description": "   Die Aktie von Viking Therapeutics crasht am Montag um 27 Prozent. Auslöser war eine Lizenzvereinbarung des Pharmakonzerns AbbVie mit dem chinesischen Unternehmen Raynovent, mit der der Konzern seine Pipeline im Bereich Adipositas erweitern will.  "
     },
     {
-      "title": "Anthropic: Michael Burry will shorten",
-      "url": "https://www.deraktionaer.de/artikel/aktien/anthropic--20477216.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 21 Dec 2026 19:21:00 GMT",
-      "description": "   Trotz der Aufnahme in den Nasdaq 100 verliert die Anthropic-Aktie am Montag deutlich. Angesichts des großen Minus wurde Starinvestor Michael Burry gefragt, ab welchem Kursniveau er die Aktie shorten würde. Er gab eine überraschende Antwort.  "
+      "title": "Neue Kunden, neue Chancen: Comeback-Kandidat? Diese Discounter-Aktie wird spannend",
+      "url": "https://www.wallstreet-online.de/nachricht/21870936-kunden-chancen-comeback-kandidat-discounter-aktie-spannend",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Immer mehr wohlhabende Kunden kaufen bei Dollar General ein. Gleich zwei Analystenhäuser sehen darin großes Potenzial für die Aktie."
     },
     {
-      "title": "US-Senat verabschiedet neue KI-Exportkontrollen – so reagieren Alibaba und Co",
-      "url": "https://www.deraktionaer.de/artikel/aktien/senat-verabschiedet-neue-ki-exportkontrollen-so-reagieren-alibaba-und-co-20476961.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 21 Dec 2026 18:30:00 GMT",
-      "description": "   Nachdem US-Präsident Donald Trump zuletzt angekündigt hatte, dass die USA in Betracht ziehen, verstärkt KI-Chips nach China zu importieren, verabschiedete der US-Senat am Sonntag verschärfte Exportkontrollen. Die Angst war deshalb groß, dass die Aktien chinesischer KI-Modellentwickler am heutigen Montag deutlich unter Druck kommen werden.  "
+      "title": "Kinoaktie überrascht: Cinemark: 60% Plus – doch dieser Investor sieht jetzt bei Netflix Chancen",
+      "url": "https://www.wallstreet-online.de/nachricht/21871071-kinoaktie-ueberrascht-cinemark-60-plus-investor-netflix-chancen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Cinemark lässt AMC hinter sich und legt 2026 um 60 Prozent zu. Investor John Huber hat trotzdem bereits verkauft. Warum er die Kinoaktie weiter günstig findet und inzwischen ausgerechnet bei Netflix mehr Potenzial sieht."
     },
     {
-      "title": "Bundesnetzagentur gesteht: Deutsche Stromversorgung ist nicht sicher",
-      "url": "https://www.deraktionaer.de/artikel/indizes/bundesnetzagentur-gesteht-deutsche-stromversorgung-ist-nicht-sicher-20477090.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 21 Dec 2026 17:30:00 GMT",
-      "description": "   Der Deutsche Bundestag hat am Montag eine Kurzmeldung veröffentlicht, die aufhorchen lässt. „Die Versorgungssicherheit mit Elektrizität kann in Deutschland marktlich nicht durchgehend gewährleistet werden“, heißt es basierend auf der Analyse der Bundesnetzagentur darin konkret.  "
+      "title": "Silber im Fokus: First Majestic will mit Endeavour Silver in die Silber-Weltspitze aufrücken!",
+      "url": "https://www.wallstreet-online.de/nachricht/21867855-silber-fokus-first-majestic-endeavour-silver-silber-weltspitze-aufruecken",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Erst getrennt mit der SRC auf Roadshow, jetzt vor dem Zusammenschluss – was das Milliardenangebot von First Majestic für die Aktionäre von Endeavour Silver bedeutet."
     },
     {
-      "title": "Schlussglocke Frankfurt: DAX startet mit deutlichem Plus – MTU und Daimler Truck an der Spitze",
-      "url": "https://www.deraktionaer.de/artikel/indizes/schlussglocke-frankfurt-dax-startet-mit-deutlichem-plus-mtu-und-daimler-truck-an-der-spitze-20477137.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 21 Dec 2026 17:00:00 GMT",
-      "description": "   Der DAX ist stark in die vorletzte Handelswoche des Jahres gestartet. Am Montag ging es für den Index um 1,26 Prozent auf 25.786,97 Punkte nach oben. Damit knüpfte er an seine jüngste Erholung an und notiert nur noch knapp fünf Prozent unter seinem Allzeithoch.  "
-    },
-    {
-      "title": "Dank Alphabet-News: Mag7 geben Gas",
-      "url": "https://www.deraktionaer.de/artikel/aktien/danke-alphabet-news-mag7-geben-gas-20477038.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 21 Dec 2026 16:15:00 GMT",
-      "description": "   Die Alphabet-Aktie führt am Montag im frühen US-Handel die Gewinnerliste des Technologie-Index Nasdaq 100 an. Doch nicht nur das Unternehmen, sondern auch der Großteil der Mag7-Aktien notiert zum Handelsstart über ihrem Schlusskurs aus der Vorwoche. Auslöser dafür ist Googles neues KI-Modell namens Gemini Helium.  "
-    },
-    {
-      "title": "Diese Software-Aktie hat (fast) alle Branchenriesen deklassiert",
-      "url": "https://www.deraktionaer.de/artikel/aktien/diese-software-aktie-hat-die-branchenriesen-deklassiert-20477041.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 21 Dec 2026 16:00:00 GMT",
-      "description": "   Kleines Gedankenspiel zum Jahresende: Vor gut sieben Jahren wandern je 10.000 Dollar in acht bekannte Software-Aktien. Heute reicht es bei der einen für einen Sportwagen, bei der anderen nicht einmal mehr für den Einsatz. Wer ist der wahre Champion?  "
-    },
-    {
-      "title": "Anthropic im Sinkflug: Nasdaq-Premiere verhagelt",
-      "url": "https://www.deraktionaer.de/artikel/aktien/anthropic-aktie-erster-tag-im-nasdaq-100-beginnt-mit-minus-20476974.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 21 Dec 2026 15:36:00 GMT",
-      "description": "   Der erste Tag im Nasdaq 100 geht für Anthropic gründlich daneben. Die Aktie des KI-Konzerns verliert am Montag zum Start des US-Handels rund zehn Prozent. Dabei müssen Indexfonds das Papier seit heute im Depot haben. Genau das ist offenbar das Problem.  "
+      "title": "Ihre wichtigsten Termine: Frische Zahlen-Updates von: Paychex, Baywa, KB Home und Hornbach!",
+      "url": "https://www.wallstreet-online.de/nachricht/21847713-wichtigsten-termine-frische-zahlen-updates-von-paychex-baywa-kb-home-hornbach",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Chartsignal Death Cross: S&P 500: Jetzt droht das Todeskreuz dem Index!",
@@ -742,34 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Novartis meldet positive Studiendaten für Rhapsido und erhält eine EU-Zulassung für Cosentyx. Beide Medikamente richten sich gegen entzündliche Hautkrankheiten."
-    },
-    {
-      "title": "Pershing Square Investments: Bill Ackman: So günstig waren Aktien lange nicht!",
-      "url": "https://www.wallstreet-online.de/nachricht/21852738-pershing-square-investments-bill-ackman-guenstig-aktien-lange-nicht",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der milliardenschwere US-Investor Bill Ackman bezeichnet Aktien als \"spottbillig\" und hebt attraktive Bewertungen bei Unternehmen hervor, die er beobachtet."
-    },
-    {
-      "title": "Vom 2-Wochen-Tief zurück: Gold zwischen Zinsangst und Hoffnung: Was jetzt für das Edelmetall spricht",
-      "url": "https://www.wallstreet-online.de/nachricht/21852780-2-wochen-tief-zurueck-gold-zinsangst-hoffnung-edelmetall-spricht",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nach dem Rücksetzer greifen Schnäppchenjäger wieder beim Gold zu. Doch ein mächtiger Gegenspieler hält das Edelmetall in Schach. Hilfe könnte ausgerechnet aus Europa kommen."
-    },
-    {
-      "title": "Wette auf Erholung: Nvidia: Sogar Crash-Prophet Michael Burry kauft die Aktie jetzt",
-      "url": "https://www.wallstreet-online.de/nachricht/21852357-wette-erholung-nvidia-crash-prophet-michael-burry-kauft-aktie",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Crash-Prophet Michael Burry rüstet sich für eine Bärenmarktrallye bei KI-bezogenen Unternehmensanteilen – und setzt dabei vor allem auf Skandal-Aktie Nvidia."
-    },
-    {
-      "title": "Seltene Erden: Europa lockert : Seltene Erden: Europas Ausweg aus Chinas Abhängigkeit – diese Aktien profitieren",
-      "url": "https://www.wallstreet-online.de/nachricht/21852837-seltene-erden-europa-lockert-seltene-erden-europas-ausweg-chinas-abhaengigkeit-aktien-profitieren",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Europa will seine Abhängigkeit von chinesischen Rohstoffen reduzieren. Neue Fördermaßnahmen und Recyclingvorgaben könnten alternative Lieferketten stärken und Rohstoffunternehmen zusätzliche Wachstumschancen eröffnen."
     }
   ],
   "feedErrors": [
