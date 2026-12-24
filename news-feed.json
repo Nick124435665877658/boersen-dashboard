@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-23T20:54:56.738873+00:00",
+  "fetchedAt": "2026-12-24T01:24:57.338334+00:00",
   "articles": [
+    {
+      "title": "Schlussglocke Wall Street: Dow knackt 50.000-Punkte-Marke",
+      "url": "https://www.deraktionaer.de/artikel/indizes/schlussglocke-wall-street-dow-knackt-50000-punkte-marke-20478981.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 23 Dec 2026 21:20:00 GMT",
+      "description": "   Die US-Aktienmärkte haben am Mittwoch von erholten KI- und Halbleiterwerten Auftrieb erhalten. Die jüngsten Inflationsdaten hatten indes wenig Einfluss auf die Kurse. Der sogenannte PCE-Deflator, der als bevorzugte Inflationskennziffer für die Geldpolitik der US-Notenbank Fed gilt, stieg im November zum Vorjahr um 3,4 Prozent und damit etwas stä"
+    },
     {
       "title": "China-Aktien: Positive Vorzeichen für 2027",
       "url": "https://www.deraktionaer.de/artikel/aktien/china-aktien-positive-vorzeichen-fuer-2027-20478723.html?feed=directrssfeed",
@@ -65,13 +72,6 @@
       "description": "   Die europäischen Autobauer-Aktien haben in den letzten Tagen Rückenwind bekommen. Sowohl Goldman Sachs als auch Barclays blicken positiv auf das Jahr 2027. Die Volkswagen-Aktie befindet sich charttechnisch in einer spannenden Ausgangslage.  "
     },
     {
-      "title": "AKTIONÄR-Hot-Stock erreicht neues Allzeithoch",
-      "url": "https://www.deraktionaer.de/artikel/aktien/aktionaer-hot-stock-erreicht-neues-allzeithoch-20478657.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 23 Dec 2026 13:10:00 GMT",
-      "description": "   Der österreichische Flugzeugzulieferer FACC erreicht neue Höhen und überspringt sein altes Allzeithoch. Jetzt dürfte der Weg nach oben frei sein.  "
-    },
-    {
       "title": "Chinas Konkurrenz wächst: Autobranche vor Umbruch: Toyota und Nissan loten Zusammenarbeit aus",
       "url": "https://www.wallstreet-online.de/nachricht/21879840-chinas-konkurrenz-waechst-autobranche-umbruch-toyota-nissan-loten-zusammenarbeit",
       "publisher": "wallstreet:online",
@@ -79,18 +79,18 @@
       "description": "Toyota und Nissan könnten bei Hybridantrieben zusammenarbeiten. Der wachsende Wettbewerbsdruck aus China zwingt etablierte Autobauer zum Umdenken."
     },
     {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
-    },
-    {
       "title": "Exportstopp für Chips: Nach Trumps Kritik: Kommt der Match Act oder nicht?",
       "url": "https://www.wallstreet-online.de/nachricht/21880647-exportstopp-chips-trumps-kritik-match-act-nicht",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Das neue US-Gesetz zum Exportstopp für moderne Chips hat an der Börse am Montag für Furore gesorgt."
+    },
+    {
+      "title": "Neues Basketball-Team: Für 10,5 Milliarden USD: Walmart-Erbin holt die NBA nach Las Vegas",
+      "url": "https://www.wallstreet-online.de/nachricht/21880368-basketball-team-10-5-milliarden-usd-walmart-erbin-holt-nba-las-vegas",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die NBA wächst auf 31 Teams: Las Vegas bekommt ab 2029/30 eine eigene Franchise. Dahinter steht ein Milliardärspaar, das für das Team 10,5 Milliarden US-Dollar zahlen soll."
     },
     {
       "title": "Update soll bald kommen: Tesla-Assistent erhält Zulassung in Deutschland, aber Mercedes hat die Nase vorn",
@@ -770,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Amerikaner verdienen im Jahr deutlich mehr als Deutsche. Aber wie sieht es aus, wenn man Arbeitszeit, Kaufkraft, Steuern und die Kosten der Krankenversicherung einrechnet? Wir sind der Frage auf den Grund gegangen."
-    },
-    {
-      "title": "KI-Boom auf dem Prüfstand: Micron verunsichert die Börsen – Infineon und Siemens Energy im Fokus",
-      "url": "https://www.wallstreet-online.de/nachricht/21858447-ki-boom-pruefstand-micron-verunsichert-boersen-infineon-siemens-energy-fokus",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trotz Rekordzahlen gerät der US-Chiphersteller Micron unter Druck. Die Erwartungen an den KI-Boom steigen weiter – eine Herausforderung auch für deutsche Technologiekonzerne."
     }
   ],
   "feedErrors": [
