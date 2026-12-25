@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T15:11:26.656944+00:00",
+  "fetchedAt": "2026-12-25T20:31:37.826515+00:00",
   "articles": [
     {
       "title": "5 Top-Börsenfilme für die Feiertage: Beste Unterhaltung fürs Fest",
@@ -77,6 +77,13 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Prognose für 2027: Auch aus Europa: BlackRock sieht neue Gewinner an der Börse",
+      "url": "https://www.wallstreet-online.de/nachricht/21842733-prognose-2027-europa-blackrock-gewinner-boerse",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "BlackRock sieht einen Wendepunkt an den Märkten. Warum der weltgrößte Vermögensverwalter jetzt andere KI-Gewinner und neue Chancen bei Anleihen ausmacht."
     },
     {
       "title": "Damit rechnet kaum jemand: Öl könnte 2027 spottbillig werden, Silber dagegen so richtig teuer",
@@ -770,13 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Sechs Prozent Dividendenrendite sind nicht überall gleich viel wert. Ein Vergleich von 18 Ländern zeigt, wie stark die Quellensteuer das passive Einkommen schmälert und wo Anleger profitieren."
-    },
-    {
-      "title": "Aktienkäufe vorgetäuscht?: Betrugsvorwürfe gegen Weltschachpräsidenten: Es geht um fast 4 Milliarden Dollar",
-      "url": "https://www.wallstreet-online.de/nachricht/21853830-aktienkaeufe-vorgetaeuscht-betrugsvorwuerfe-weltschachpraesidenten-4-milliarden-dollar",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die US-Börsenaufsicht wirft Timur Turlov und seinem Finanzkonzern Freedom Holding jahrelange Täuschungen vor. Während des beanstandeten Zeitraums stieg die Vergütung des Milliardärs auf fast das 139-Fache."
     }
   ],
   "feedErrors": [
