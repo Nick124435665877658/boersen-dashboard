@@ -1,34 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T07:41:45.371476+00:00",
+  "fetchedAt": "2026-12-25T15:11:26.656944+00:00",
   "articles": [
-    {
-      "title": "Schlussglocke Wall Street: Dow knackt 50.000-Punkte-Marke",
-      "url": "https://www.deraktionaer.de/artikel/indizes/schlussglocke-wall-street-dow-knackt-50000-punkte-marke-20478981.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 23 Dec 2026 21:20:00 GMT",
-      "description": "   Die US-Aktienmärkte haben am Mittwoch von erholten KI- und Halbleiterwerten Auftrieb erhalten. Die jüngsten Inflationsdaten hatten indes wenig Einfluss auf die Kurse. Der sogenannte PCE-Deflator, der als bevorzugte Inflationskennziffer für die Geldpolitik der US-Notenbank Fed gilt, stieg im November zum Vorjahr um 3,4 Prozent und damit etwas stä"
-    },
-    {
-      "title": "China-Aktien: Positive Vorzeichen für 2027",
-      "url": "https://www.deraktionaer.de/artikel/aktien/china-aktien-positive-vorzeichen-fuer-2027-20478723.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 23 Dec 2026 19:30:00 GMT",
-      "description": "   Der chinesische Aktienmarkt hat ein schwaches Jahr hinter sich. Seit Jahresbeginn ging es für den Hang Seng um mehr als zehn Prozent nach unten, besonders schlimm erwischte es dabei Titel aus dem Tech-Sektor. Doch es gibt erste Anzeichen dafür, dass die Misere nun beendet ist und im Jahr 2027 die Papiere aus dem Reich der Mitte wieder deutlich s"
-    },
-    {
-      "title": "Anthropic: Aktie springt kräftig an – Rekord im Visier",
-      "url": "https://www.deraktionaer.de/artikel/aktien/anthropic-aktie-springt-kraeftig-an-allzeithoch-im-visier-20478807.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 23 Dec 2026 18:00:00 GMT",
-      "description": "   Die Anthropic-Aktie legt am Mittwoch ein starkes Comeback hin. Nachdem sie an den ersten beiden Tagen der verkürzten Handelswoche noch deutliche Verluste verzeichnet hatte, geht es für sie zur Wochenmitte um satte zehn Prozent nach oben, was gleichzeitig die Poleposition im Nasdaq 100 bedeutet.  "
-    },
-    {
-      "title": "Schlussglocke Frankfurt: DAX zieht durch – Allzeithoch rückt näher",
-      "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-frankfurt-dax-zieht-durch-ausschliesslich-gruene-vorzeichen-20478849.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 23 Dec 2026 17:00:00 GMT",
-      "description": "   Der DAX hat am Mittwoch seine Gewinnserie einmal mehr ausgebaut. Auch am letzten Handelstag in dieser Woche zeigten die Bullen kein Anzeichen von Schwäche und hievten den Index um 1,41 Prozent auf 26.305,62 Punkte nach oben. Auch der MDAX präsentierte sich stark und schloss 1,25 Prozent höher bei 31.  "
-    },
     {
       "title": "5 Top-Börsenfilme für die Feiertage: Beste Unterhaltung fürs Fest",
       "url": "https://www.deraktionaer.de/artikel/aktien/5-top-boersenfilme-fuer-die-feiertage-beste-unterhaltung-fuers-fest-20475374.html?feed=directrssfeed",
@@ -65,11 +37,81 @@
       "description": "   Frohe Weihnachten und willkommen beim großen Finale des DER AKTIONÄR-Adventskalenders! Hinter Türchen 24 verlosen wir ein Jahresabo eines Börsenbriefs nach Wahl. Öffnen Sie das letzte Türchen, informieren Sie sich über die Teilnahmebedingungen und machen Sie beim Weihnachtsgewinnspiel mit.  "
     },
     {
+      "title": "Biotech-Hoffnung CatalYm: Das steckt hinter dem neuen Investment der BioNTech-Milliardäre",
+      "url": "https://www.deraktionaer.de/artikel/pharma-biotech/biotech-hoffnung-catalym-das-steckt-hinter-dem-neuen-investment-der-biontech-milliardaere-20472869.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 25 Dec 2026 13:30:21 GMT",
+      "description": "   Nach dem erfolgreichen Investment bei BioNTech unterstützt die ATHOS KG der Unternehmerfamilie Strüngmann (Gründer von Hexal) auch die deutsche Biotech-Hoffnung CatalYm. DER AKTIONÄR hat mit Stefan Ries, dem CSO der Gesellschaft, über die weiteren Pläne mit dem Flaggschiffprojekt Visugromab gesprochen – und darüber, warum es sich um einen besond"
+    },
+    {
+      "title": "Gold-Experte Ronald Stöferle: „An der Route ändert die Korrektur nichts, nur am Fahrplan“",
+      "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/gold-experte-ronald-stoeferle-an-der-route-aendert-die-korrektur-nichts-nur-am-fahrplan-20478451.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 25 Dec 2026 11:30:00 GMT",
+      "description": "    Seit fast zwei Jahrzehnten schreibt Ronald-Peter Stöferle mit seinem „In Gold We Trust\"-Report eine Art jährliche Lagebeschreibung für das gelbe Metall – und hat damit Rekordstände ebenso begleitet wie tiefe Korrekturen. Im Gespräch erklärt der Fondsmanager, was 2027 über den Goldpreis entscheidet, wo er mittelfristig den Goldpreis sieht und wa"
+    },
+    {
+      "title": "Jack Schwager: Dieser Fehler ruiniert selbst Top-Trader",
+      "url": "https://www.deraktionaer.de/artikel/promo/jack-schwager-dieser-fehler-ruiniert-selbst-top-trader-20478670.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 25 Dec 2026 09:30:00 GMT",
+      "description": "   Mit der Buchreihe „Market Wizards“ wurde Jack Schwager zum Bestsellerautor. Seit 1989 lässt der Amerikaner darin die erfolgreichsten Trader zu Wort kommen, mehr als eine Million Exemplare wurden verkauft. Für den neuen Band hat der 78-Jährige eine jüngere Generation porträtiert.  "
+    },
+    {
+      "title": "Gefahr für LVMH, Kering & Co? Was KI für Luxusmarken bedeutet",
+      "url": "https://www.deraktionaer.de/artikel/commerce-brands-unicorns/gefahr-fuer-lvmh-kering-co-was-ki-fuer-luxusmarken-bedeutet-20477835.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 25 Dec 2026 08:30:00 GMT",
+      "description": "   Ein einziges Foto reichte, um die Modewelt im November in Ekstase zu versetzen: Nvidia-CEO Jensen Huang in einer nietenbesetzten Saint-Laurent-Lederjacke. Nur gab es diese Jacke nie – das Bild war KI-generiert. Damit steht die Luxusbranche vor ihrer wohl größten Zukunftsfrage: Ist KI ihr größter Feind oder ihr nächster Wachstumstreiber?  "
+    },
+    {
       "title": "Dr. Jens Ehrhardt: \"KI ist keine Blase. Mein Favorit bleibt TSMC“",
       "url": "https://www.deraktionaer.de/artikel/aktien/dr-jens-erhardt-ki-ist-keine-blase-mein-favorit-bleibt-tsmc-20470321.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Fri, 25 Dec 2026 07:30:00 GMT",
       "description": "    Seit fast vier  Jahrzehnten lenkt Vermögens­verwalter   Dr. Jens Ehrhardt   den FMM-Fonds durch jede Marktphase.  "
+    },
+    {
+      "title": "Der neue Online Broker - Smartbroker",
+      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Damit rechnet kaum jemand: Öl könnte 2027 spottbillig werden, Silber dagegen so richtig teuer",
+      "url": "https://www.wallstreet-online.de/nachricht/21852717-rechnet-jemand-oel-2027-spottbillig-werden-silber-richtig-teuer",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der Milliardenvermögensverwalter Indosuez skizziert außergewöhnliche Börsenszenarien für 2027. Neben drastischen Veränderungen an den Rohstoffmärkten könnte ausgerechnet Japan für eine Überraschung sorgen."
+    },
+    {
+      "title": "Lektionen aus 200 Jahren: 4 Jahre KI-Boom, jetzt wirds heikel: 3 von 5 Warnsignalen schlagen schon an",
+      "url": "https://www.wallstreet-online.de/nachricht/21885975-lektionen-200-jahren-4-jahre-ki-boom-wirds-heikel-3-5-warnsignalen-schlagen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "200 Jahre Börsengeschichte zeigen: Bei IT-Revolutionen verdienten Anleger vor allem in den ersten fünf Jahren. Der KI-Boom ist jetzt vier Jahre alt, und drei von fünf Warnsignalen der Deutschen Bank schlagen schon an."
+    },
+    {
+      "title": "Prognose für 2027: Öl und Gas vor dem Preissturz? Goldman Sachs nennt konkrete Zahlen",
+      "url": "https://www.wallstreet-online.de/nachricht/21836718-prognose-2027-oel-gas-preissturz-goldman-sachs-nennt-zahlen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Goldman Sachs erwartet 2027 deutlich niedrigere Ölpreise. Doch geopolitische Risiken könnten die Prognose durchkreuzen. Auch beim Gas droht ein Preisschock."
+    },
+    {
+      "title": "Mehr als 16 Prozent Rendite: KI-Boom auf Pump: Goldman Sachs zeigt, wo es an den Märkten knirscht",
+      "url": "https://www.wallstreet-online.de/nachricht/21879519-16-prozent-rendite-ki-boom-pump-goldman-sachs-zeigt-maerkten-knirscht",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Die US-Techriesen investieren mehr Geld, als ihr laufendes Geschäft abwirft. Einen wachsenden Teil leihen sie sich. Goldman Sachs zeigt, wie nervös Aktien- und Anleihemärkte auf die Rekordausgaben für KI reagieren."
+    },
+    {
+      "title": "DAX-Verlierer 2026: Rheinmetall stürzt ab: Das sind die fünf größten DAX-Verlierer 2026",
+      "url": "https://www.wallstreet-online.de/nachricht/21884574-dax-verlierer-2026-rheinmetall-stuerzt-ab-groessten-dax-verlierer-2026",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Rheinmetall und die deutschen Autobauer erlebten ein schwieriges Börsenjahr. Diese fünf DAX-Aktien verzeichneten 2026 die größten Kursverluste."
     },
     {
       "title": "Zeit als Renditefaktor: 1.000 Euro zu Weihnachten bekommen: So könnten daraus über 10.000 Euro werden",
@@ -735,41 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die US-Börsenaufsicht wirft Timur Turlov und seinem Finanzkonzern Freedom Holding jahrelange Täuschungen vor. Während des beanstandeten Zeitraums stieg die Vergütung des Milliardärs auf fast das 139-Fache."
-    },
-    {
-      "title": "Amazon, United Health, BMW & SAP: diese Ausbrüche will ich traden!",
-      "url": "https://www.wallstreet-online.de/nachricht/21863865-amazon-united-health-bmw-sap-ausbrueche-traden",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Diese Unternehmen bilden aktuell extrem starke und interessante Formationen. Punkt der Ausbruch wäre unter Erfüllung der im Video genannten Bedingungen für mich als Trader ausgesprochen interessant."
-    },
-    {
-      "title": "Mietrabatte auf dem Vormarsch: Vermieter locken mit Gratis-Mieten: Immobilienaktien droht ein neues Problem",
-      "url": "https://www.wallstreet-online.de/nachricht/21848664-mietrabatte-vormarsch-vermieter-locken-gratis-mieten-immobilienaktien-droht-problem",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Kostenlose Mietmonate und großzügige Rabatte sollen in den USA neue Mieter anlocken. Doch wenn auch Bestandskunden günstigere Konditionen verlangen, könnte das für Immobilienkonzerne teuer werden."
-    },
-    {
-      "title": "Geyers Marktkommentar: DAX – Unterstützung gehalten, Aussicht auf großartigen Jahresschluss",
-      "url": "https://www.wallstreet-online.de/nachricht/21866241-geyers-marktkommentar-dax-unterstuetzung-gehalten-aussicht-grossartigen-jahresschluss",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Wer vor den Feiertagen noch Langeweile hat, kann aus den Märkten noch das eine oder andere Prozent herausquetschen."
-    },
-    {
-      "title": "Termin mit Sprengkraft: Goldpreis-Ausblick: Warum dieser Mittwoch für Gold so gefährlich werden kann",
-      "url": "https://www.wallstreet-online.de/nachricht/21865752-termin-sprengkraft-goldpreis-ausblick-mittwoch-gold-gefaehrlich",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Nach einem turbulenten Jahr steuert der Goldpreis auf das Jahresende zu – und genau jetzt könnte es zu einer Weichenstellung für Anfang 2027 kommen. Entscheidend wird vor allem der Mittwoch."
-    },
-    {
-      "title": "Experte zum KI-Zittern: \"Nvidia ist jetzt einfach viel zu billig\"",
-      "url": "https://www.wallstreet-online.de/video/21865326-experte-ki-zittern-nvidia-billig",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ein gestopptes Rechenzentrum in den USA hat weltweit Chip- und Energiewerte abstürzen lassen. Acatis-Stratege Stefan Riße sieht dahinter vor allem Zwangsverkäufe und erkennt darin eine Marktkonstellation wie 1995 wieder."
     }
   ],
   "feedErrors": [
