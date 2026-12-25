@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T01:16:50.423554+00:00",
+  "fetchedAt": "2026-12-25T07:41:45.371476+00:00",
   "articles": [
     {
       "title": "Schlussglocke Wall Street: Dow knackt 50.000-Punkte-Marke",
@@ -28,13 +28,6 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Wed, 23 Dec 2026 17:00:00 GMT",
       "description": "   Der DAX hat am Mittwoch seine Gewinnserie einmal mehr ausgebaut. Auch am letzten Handelstag in dieser Woche zeigten die Bullen kein Anzeichen von Schwäche und hievten den Index um 1,41 Prozent auf 26.305,62 Punkte nach oben. Auch der MDAX präsentierte sich stark und schloss 1,25 Prozent höher bei 31.  "
-    },
-    {
-      "title": "Peloton – Gelingt nach der Diät das große Comeback?",
-      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/peloton-gelingt-nach-der-diaet-das-grosse-comeback-20478804.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 23 Dec 2026 16:00:00 GMT",
-      "description": "   Mehr Sport treiben, abnehmen, gesünder leben. Für den ehemaligen Corona-Highflyer Peloton beginnt die Zeit der guten Vorsätze. Der Fitnessgerätehersteller selbst hat bereits kräftig abgespeckt. Nur die Kunden laufen ihm weiter davon.  "
     },
     {
       "title": "5 Top-Börsenfilme für die Feiertage: Beste Unterhaltung fürs Fest",
@@ -70,6 +63,34 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Thu, 24 Dec 2026 06:00:00 GMT",
       "description": "   Frohe Weihnachten und willkommen beim großen Finale des DER AKTIONÄR-Adventskalenders! Hinter Türchen 24 verlosen wir ein Jahresabo eines Börsenbriefs nach Wahl. Öffnen Sie das letzte Türchen, informieren Sie sich über die Teilnahmebedingungen und machen Sie beim Weihnachtsgewinnspiel mit.  "
+    },
+    {
+      "title": "Dr. Jens Ehrhardt: \"KI ist keine Blase. Mein Favorit bleibt TSMC“",
+      "url": "https://www.deraktionaer.de/artikel/aktien/dr-jens-erhardt-ki-ist-keine-blase-mein-favorit-bleibt-tsmc-20470321.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Fri, 25 Dec 2026 07:30:00 GMT",
+      "description": "    Seit fast vier  Jahrzehnten lenkt Vermögens­verwalter   Dr. Jens Ehrhardt   den FMM-Fonds durch jede Marktphase.  "
+    },
+    {
+      "title": "Zeit als Renditefaktor: 1.000 Euro zu Weihnachten bekommen: So könnten daraus über 10.000 Euro werden",
+      "url": "https://www.wallstreet-online.de/nachricht/21837429-zeit-renditefaktor-1-000-euro-weihnachten-bekommen-10-000-euro",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Zwischen Wunschzettel und Geschenkpapier geht eine Idee leicht unter: ein Geldbetrag, der für ein Kind langfristig angelegt wird. Sein besonderer Wert liegt in den Jahren, in denen das Kapital wachsen kann."
+    },
+    {
+      "title": "Handelszeiten am 25. Dezember: 1. Weihnachtsfeiertag 2026: Hier können Anleger heute trotzdem handeln",
+      "url": "https://www.wallstreet-online.de/nachricht/21837720-handelszeiten-25-dezember-1-weihnachtsfeiertag-2026-anleger-handeln",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Am 25. Dezember 2026 ruht der Handel an den meisten westlichen Börsen. Wall Street und europäische Börsen sind geschlossen. Doch es gibt einige Ausnahmen, wo Anleger mit entsprechendem Broker handeln können. Die Details."
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Börsen am 1. Weihnachtsfeiertag geöffnet in Russland, Japan, China und Thailand",
+      "url": "https://www.wallstreet-online.de/nachricht/21848043-wichtigsten-termine-boersen-1-weihnachtsfeiertag-geoeffnet-russland-japan-china-thailand",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Brown’s Bottom: Als der britische Finanzminister die Goldreserven verscherbelte",
@@ -118,7 +139,7 @@
       "url": "https://www.wallstreet-online.de/nachricht/21882168-zweistellige-kursgewinne-anthropic-aktie-schiesst-kaufempfehlung",
       "publisher": "wallstreet:online",
       "publishedAt": "",
-      "description": "Eine frische Kaufempfehlung, neuer KI-Enthusiasmus und starke Long-Eindeckungen am Optionsmarkt bescheren Anthropic eine vorweihnachtliche Rallye.."
+      "description": "Eine frische Kaufempfehlung, neuer KI-Enthusiasmus und starke Long-Eindeckungen am Optionsmarkt bescheren Anthropic eine vorweihnachtliche Rallye."
     },
     {
       "title": "Neues Basketball-Team: NBA in Las Vegas? Walmart-Erbin plant den Mega-Deal für 10,5 Milliarden",
@@ -749,27 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Ein gestopptes Rechenzentrum in den USA hat weltweit Chip- und Energiewerte abstürzen lassen. Acatis-Stratege Stefan Riße sieht dahinter vor allem Zwangsverkäufe und erkennt darin eine Marktkonstellation wie 1995 wieder."
-    },
-    {
-      "title": "Weniger Rabatte, mehr Rendite: Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street",
-      "url": "https://www.wallstreet-online.de/nachricht/21847686-rabatte-rendite-luxuskrise-muenchner-onlinehaendler-ueberrascht-wall-street",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Während die großen europäischen Luxuskonzerne an der Börse unter Druck stehen, feiert ein Onlinehändler aus München sein Comeback. LuxExperience setzt auf eine zahlungskräftige Kundschaft und höhere Margen."
-    },
-    {
-      "title": "Neue Chancen für Silber: Silberpreis 2027: Warum es für das Edelmetall doch rasant nach oben gehen könnte",
-      "url": "https://www.wallstreet-online.de/nachricht/21863889-chancen-silber-silberpreis-2027-edelmetall-rasant",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Kann es für Silber noch schlimmer kommen? Der wacklige Wochenschluss lässt für die nächsten Handelstage zumindest nicht viel Gutes erwarten. Dennoch hat der Silberpreis gute Chancen, 2027 positiv zu überraschen."
-    },
-    {
-      "title": "SMI und ATX - bei Avolta wird es spannend",
-      "url": "https://www.wallstreet-online.de/video/21863847-smi-atx-avolta-spannend",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Börsenstammtisch Rheingau-Taunuskreis Mail an info@christophgeyer.de\n\n\n  Link zur unverbindlichen Einladungsmail zur Chart-Show: https://share.hsforms.com/1fweJc8r1SB-T5H33trX-vwt1vcw\n\n\n  Hier finden Sie eine Lehranalyse zur Technischen Analyse. Behandelt werden u.a. der #DAX, der #SPX500, und das #Gold. Der Referent Christoph Geyer gibt seine Ansi"
     }
   ],
   "feedErrors": [
