@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T13:43:15.375986+00:00",
+  "fetchedAt": "2026-12-26T18:24:24.836780+00:00",
   "articles": [
     {
       "title": "Comeback-Chancen und Hidden Champions: \"Investoren scharren mit den Hufen\"",
@@ -72,11 +72,32 @@
       "description": "   Ein einziges Foto reichte, um die Modewelt im November in Ekstase zu versetzen: Nvidia-CEO Jensen Huang in einer nietenbesetzten Saint-Laurent-Lederjacke. Nur gab es diese Jacke nie – das Bild war KI-generiert. Damit steht die Luxusbranche vor ihrer wohl größten Zukunftsfrage: Ist KI ihr größter Feind oder ihr nächster Wachstumstreiber?  "
     },
     {
+      "title": "Ende der Dollar-Rallye?: BlackRock sieht Trendwende beim US-Dollar im Frühjahr 2027",
+      "url": "https://www.wallstreet-online.de/nachricht/21871281-dollar-rallye-blackrock-trendwende-us-dollar-fruehjahr-2027",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der US-Dollar eilt von Gewinnwoche zu Gewinnwoche. Doch BlackRock hält eine Wende am Devisenmarkt bereits im Frühjahr 2027 für möglich. Auch eine japanische Großbank erwartet eine Abwertung."
+    },
+    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Autofriedhof in Frankreich: Bizarrer Import-Streit: Hier gammeln 700 nagelneue E-Autos vor sich hin",
+      "url": "https://www.wallstreet-online.de/nachricht/21885993-autofriedhof-frankreich-bizarrer-import-streit-gammeln-700-nagelneue-e-autos",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Mehr als 700 neue Elektroautos und E-Transporter stehen seit Jahren in Südfrankreich. Ein Streit zwischen dem früheren Importeur und Leapmotor, Seres und DFSK blockiert den Verkauf, während Akkus und Fahrzeuge altern."
+    },
+    {
+      "title": "IPO-Jahr 2026: Ein Drittel weniger Börsengänge, sechsmal so viel Kapital",
+      "url": "https://www.wallstreet-online.de/nachricht/21820493-ipo-jahr-2026-drittel-boersengaenge-sechsmal-kapital",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der US-IPO-Markt bricht 2026 sämtliche Kapitalrekorde. Gleichzeitig wagen immer weniger Unternehmen den Sprung an die Börse."
     },
     {
       "title": "Selbst bei EZB-Zinssenkung: Immobilien werden wohl auch 2027 nicht günstiger",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Lufthansa setzt zunehmend auf zahlungskräftige Kunden und baut ihr Premiumangebot aus. Doch wer bei der Wahl des Abflugortes flexibel ist, kann bei Business-Class-Flügen erheblich sparen."
-    },
-    {
-      "title": "Nadella schlägt Alarm: Microsoft-Chef warnt vor einer Steuer für die ganze Welt",
-      "url": "https://www.wallstreet-online.de/nachricht/21868158-nadella-schlaegt-alarm-microsoft-chef-warnt-steuer-welt",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Microsoft-Chef zeichnet ein düsteres Bild: Hacker rüsten schneller auf als die Verteidiger. Sein Gegenvorschlag dürfte einer ganzen Branche nicht gefallen. Und an der Börse könnten andere gewinnen als gedacht."
-    },
-    {
-      "title": "Aktie holt zum Wochenstart auf: MTU Aero nimmt milliardenschwere Übernahme ins Visier",
-      "url": "https://www.wallstreet-online.de/nachricht/21868026-aktie-holt-wochenstart-auf-mtu-aero-milliardenschwere-uebernahme-visier",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Triebwerksbauer MTU Aero Engines prüft ein Gebot für den britischen Zulieferer Melrose und könnte Advent und Bain Konkurrenz machen. Die MTU-Aktie kann nach Verlusten am Freitag zum Wochenstart stark aufholen."
-    },
-    {
-      "title": "SAP trotzt der Krise: Milliarden-Schulden bedrohen Software-Konzerne – wie sicher ist SAP?",
-      "url": "https://www.wallstreet-online.de/nachricht/21861174-sap-trotzt-krise-milliarden-schulden-bedrohen-software-konzerne-sap",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Auf die Softwarebranche rollt eine Schuldenwelle von 270 Milliarden US-Dollar zu. Gleichzeitig droht KI, das Geschäftsmodell vieler Anbieter zu verändern. Warum SAP besser dasteht und wo sich Chancen eröffnen."
     }
   ],
   "feedErrors": [
