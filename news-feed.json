@@ -1,12 +1,68 @@
 {
-  "fetchedAt": "2026-12-27T08:44:57.707837+00:00",
+  "fetchedAt": "2026-12-27T15:40:28.012606+00:00",
   "articles": [
+    {
+      "title": "Ein düsteres Jahr für Nvidia und Nike",
+      "url": "https://www.deraktionaer.de/artikel/aktien/ein-duesteres-jahr-fuer-nvidia-und-nike-20478701.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 13:30:00 GMT",
+      "description": "    Das mitunter turbulente Börsenjahr 2026 neigt sich dem Ende entgegen. DER AKTIONÄR blickt daher zurück auf die größten Gewinner und Verlierer. Hier geht es nun um die fünf schwächsten Titel aus dem Dow Jones.    "
+    },
+    {
+      "title": "\"Weihnachtsmann-Erfinder\" Coca-Cola: Die Nummer 1 im Dow Jones?",
+      "url": "https://www.deraktionaer.de/artikel/aktien/weihnachtsmann-erfinder-coca-cola-die-nummer-1-im-dow-jones-20478641.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 13:30:00 GMT",
+      "description": "    Bei Coca-Cola dürfte man zufrieden zurückblicken: Zum einen auf die Weihnachtszeit, in welcher der vom US-Getränkeriesen maßgeblich geprägte rot-weiße Weihnachtsmann wieder omnipräsent war. Zum anderen aber auch mit dem bisher sehr starken Börsenjahr.  "
+    },
+    {
+      "title": "\"Ende 2027 sehen wir den DAX bei 27.500 Punkten\"",
+      "url": "https://www.deraktionaer.de/artikel/aktien/ende-2027-sehen-wir-den-dax-bei-27500-punkten-20477720.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 10:15:00 GMT",
+      "description": "    Deutschland redet sich schlechter, als es ist, findet LBBW-Chefvolkswirt Dr. Moritz Kraemer. Doch sich allein auf alte Stärken zu verlassen, reicht nicht. Wo die Politik umdenken muss  und worauf es in der deutschen Wirtschaft 2027 ankommt,   erklärt er im Interview mit Annalena Götz.  "
+    },
+    {
+      "title": "Altersvorsorgedepot startet: Jetzt raus aus Riester – oder doch nicht?",
+      "url": "https://www.deraktionaer.de/artikel/altersvorsorge/raus-aus-riester-diesen-fehler-sollten-sparer-jetzt-vermeiden-20478022.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 10:00:00 GMT",
+      "description": "    Die vor 25 Jahren eingeführte Riester-Rente wurde über die Zeit zum Sinnbild einer verfehlten Altersvorsorgepolitik. Doch wer zum Jahreswechsel sein Guthaben aus Riester in das neue Altersvorsorgedepot überträgt, sollte genau hinsehen, welche Privilegien für die höheren Renditechancen aufgegeben werden.  "
+    },
+    {
+      "title": "China-Aktien: Positive Vorzeichen für 2027",
+      "url": "https://www.deraktionaer.de/artikel/aktien/china-aktien-positive-vorzeichen-fuer-2027-20478723.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 09:30:00 GMT",
+      "description": "   Der chinesische Aktienmarkt hat ein schwaches Jahr hinter sich. Seit Jahresbeginn ging es für den Hang Seng um mehr als zehn Prozent nach unten, besonders schlimm erwischte es dabei Titel aus dem Tech-Sektor. Doch es gibt erste Anzeichen dafür, dass die Misere nun beendet ist und im Jahr 2027 die Papiere aus dem Reich der Mitte wieder deutlich s"
+    },
+    {
+      "title": "Omterra (Siemens Energy): 5 Fakten zur Dividende",
+      "url": "https://www.deraktionaer.de/artikel/aktien/omterra-siemens-energy-5-fakten-zur-dividende-20478460.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 09:00:00 GMT",
+      "description": "    Anders als viele andere DAX-Konzerne, die erst im Frühjahr ihre Hauptversammlungen abhalten, wird es bei all den Firmen aus der Siemens-Familie wegen derer gebrochenen Geschäftsjahre (sie enden am 30. September) bereits deutlich früher spannend.  "
+    },
     {
       "title": "Warum diese KI-Professorin aus dem MSCI World ausgestiegen ist",
       "url": "https://www.deraktionaer.de/artikel/kolumnen/warum-diese-ki-professorin-aus-dem-msci-world-ausgestiegen-ist-20478615.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Sun, 27 Dec 2026 08:00:00 GMT",
       "description": "   Künstliche Intelligenz ist viel mehr als ChatGPT, findet Informatikprofessorin und Bestsellerautorin Prof. Dr. Katharina Zweig. Ausgerechnet bei den gefeierten Sprachmodellen sieht sie bisher kein tragfähiges Geschäftsmodell. Wo die Technik im Alltag enttäuscht, warum sie aus dem MSCI World ausgestiegen ist und wo sie die großen Umwälzungen erwa"
+    },
+    {
+      "title": "Moderna, Micron und ... – die stärksten Nasdaq-Aktien 2026",
+      "url": "https://www.deraktionaer.de/artikel/aktien/moderna-micron-und-die-staerksten-nasdaq-aktien-2026-20478630.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 07:12:00 GMT",
+      "description": "    Das mitunter turbulente Börsenjahr 2026 neigt sich dem Ende entgegen. DER AKTIONÄR blickt daher zurück auf die größten Gewinner und Verlierer. Hier geht es nun um die fünf stärksten Titel aus dem Nasdaq 100.    "
+    },
+    {
+      "title": "Strategy, Netflix und Booking: Ein ganz mieses Jahr",
+      "url": "https://www.deraktionaer.de/artikel/aktien/strategy-netflix-und-booking-ein-ganz-mieses-jahr-20478371.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 07:12:00 GMT",
+      "description": "    Das mitunter turbulente Börsenjahr 2026 neigt sich dem Ende entgegen. DER AKTIONÄR blickt daher zurück auf die größten Gewinner und Verlierer. Hier geht es nun um die fünf schwächsten Titel aus dem Nasdaq 100.    "
     },
     {
       "title": "Alphabet und ASML: KI im Härtetest",
@@ -16,67 +72,32 @@
       "description": "   Kann Alphabet mit Googles KI-Offensive auf Dauer mehr verdienen? Und wie stark könnten strengere US-Exportregeln das Chinageschäft des niederländischen Chipausrüsters ASML belasten? DER AKTIONÄR+ ordnet ein, worauf es bei beiden Aktien jetzt ankommt.  "
     },
     {
-      "title": "Comeback-Chancen und Hidden Champions: \"Investoren scharren mit den Hufen\"",
-      "url": "https://www.deraktionaer.de/artikel/aktien/comeback-chancen-und-hidden-champions-investoren-scharren-mit-den-hufen-20452381.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 26 Dec 2026 13:15:00 GMT",
-      "description": "   Keine Frage: Blue Chips gehören in jedes ausgewogene Depot. Doch auch Small und Mid Caps sollten als spannende Depotbeimischung nicht fehlen. Diese Titel agieren oft im Windschatten der großen Player und profitieren damit ebenfalls von absoluten Megatrends.  "
-    },
-    {
-      "title": "Nach Armani-Deal: Steht Luxus 2027 die nächste Übernahmewelle bevor?",
-      "url": "https://www.deraktionaer.de/artikel/commerce-brands-unicorns/nach-armani-deal-steht-luxus-2027-die-naechste-uebernahmewelle-bevor-20478482.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 26 Dec 2026 12:00:00 GMT",
-      "description": "   Der Armani-Deal war der Höhepunkt des Übernahmejahres in der Luxusbranche. Doch die Konzerne kaufen längst nicht mehr um jeden Preis. Könnten Nachfolgedruck und weitere Verkäufe 2027 dennoch die nächste Fusionswelle auslösen?  "
-    },
-    {
-      "title": "20 Fragen. 20 Antworten. Börse 2027 im Blick.",
-      "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/20-fragen-20-antworten-boerse-2027-im-blick-20468508.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 26 Dec 2026 11:00:00 GMT",
-      "description": "   KI-Boom oder Ernüchterung? Energie als Engpass? Und haben Gold und Silber noch Luft nach oben? Das Börsenjahr 2027 ist voller Fragen – die  DER AKTIONÄR EDITION 2027  nimmt sie ins Visier. Die Sonderausgabe bündelt  20 zentrale Fragen und 20 Antworten  für alle, die beim Blick nach vorn den Überblick behalten wollen.  "
-    },
-    {
-      "title": "Warren Buffett: Diese Aktie lief in zehn Jahren am besten",
-      "url": "https://www.deraktionaer.de/artikel/aktien/warren-buffett-diese-aktie-lief-in-zehn-jahren-am-besten-20477952.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 26 Dec 2026 10:00:00 GMT",
-      "description": "   Coca-Cola, American Express, Apple: Mit diesen Namen bleibt Warren Buffett für immer verbunden. Doch welche Aktien haben in seinen letzten Jahren den größten Erfolg gebracht? DER AKTIONÄR blickt zurück.  "
-    },
-    {
-      "title": "BMW, VW und Mercedes-Benz: \"Die Party ist endgültig vorbei\"",
-      "url": "https://www.deraktionaer.de/artikel/aktien/bmw-vw-und-mercedes-benz-die-party-ist-endgueltig-vorbei-20477651.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 26 Dec 2026 09:00:42 GMT",
-      "description": "    Wie geht es im kommenden Jahr weiter mit den bei den deutschen Privatanlegern immer noch sehr beliebten Autoaktien von BMW, Mercedes-Benz und Volkswagen? Dieser Frage hat sich DER AKTIONÄR auch in seinem Jahresheft 2027 gestellt und dazu auch mit dem Auto-Experten Dr.  "
-    },
-    {
-      "title": "Newcomer Plectonic Biotech: „Wir wollen ein zentrales Problem der Immuntherapie lösen“",
-      "url": "https://www.deraktionaer.de/artikel/pharma-biotech/newcomer-plectonic-biotech-wir-wollen-ein-zentrales-problem-der-immuntherapie-loesen-20477553.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sat, 26 Dec 2026 07:34:02 GMT",
-      "description": "   Die Metropolregion München ist der führende Biotechnologie-Standort in Deutschland und hat bereits viele aussichtsreiche Gesellschaften hervorgebracht. Dazu gehört auch die noch relativ junge Plectonic Biotech GmbH, die mit einem innovativen Ansatz ein wichtiges Problem bei Immuntherapien lösen will und bereits eine Kooperation mit Evotec geschl"
-    },
-    {
-      "title": "Biotech-Hoffnung CatalYm: Das steckt hinter dem neuen Investment der BioNTech-Milliardäre",
-      "url": "https://www.deraktionaer.de/artikel/pharma-biotech/biotech-hoffnung-catalym-das-steckt-hinter-dem-neuen-investment-der-biontech-milliardaere-20472869.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 25 Dec 2026 13:30:21 GMT",
-      "description": "   Nach dem erfolgreichen Investment bei BioNTech unterstützt die ATHOS KG der Unternehmerfamilie Strüngmann (Gründer von Hexal) auch die deutsche Biotech-Hoffnung CatalYm. DER AKTIONÄR hat mit Stefan Ries, dem CSO der Gesellschaft, über die weiteren Pläne mit dem Flaggschiffprojekt Visugromab gesprochen – und darüber, warum es sich um einen besond"
-    },
-    {
-      "title": "Gold-Experte Ronald Stöferle: „An der Route ändert die Korrektur nichts, nur am Fahrplan“",
-      "url": "https://www.deraktionaer.de/artikel/gold-rohstoffe/gold-experte-ronald-stoeferle-an-der-route-aendert-die-korrektur-nichts-nur-am-fahrplan-20478451.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Fri, 25 Dec 2026 11:30:00 GMT",
-      "description": "    Seit fast zwei Jahrzehnten schreibt Ronald-Peter Stöferle mit seinem „In Gold We Trust\"-Report eine Art jährliche Lagebeschreibung für das gelbe Metall – und hat damit Rekordstände ebenso begleitet wie tiefe Korrekturen. Im Gespräch erklärt der Fondsmanager, was 2027 über den Goldpreis entscheidet, wo er mittelfristig den Goldpreis sieht und wa"
-    },
-    {
       "title": "Der neue Online Broker - Smartbroker",
       "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Gewinner 2027: DAX und Co. vor einem starken Jahr? Goldman Sachs macht Hoffnung",
+      "url": "https://www.wallstreet-online.de/nachricht/21849216-gewinner-2027-dax-co-starken-jahr-goldman-sachs-hoffnung",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Goldman Sachs erwartet steigende europäische Aktienmärkte. Doch ob DAX und Co. 2027 überzeugen, hängt vor allem von einer entscheidenden Entwicklung ab."
+    },
+    {
+      "title": "Silber: Hoher Erwartungsdruck: Silberpreis 2027: Wie groß ist das Potenzial von Silber tatsächlich?",
+      "url": "https://www.wallstreet-online.de/nachricht/21890502-silber-hoher-erwartungsdruck-silberpreis-2027-gross-potenzial-silber-tatsaechlich",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Nach einem Jahr der Superlative steuert Silber auf ein vergleichsweise ruhiges Jahresende zu. Gleichzeitig wächst der Erwartungsdruck: 2027 muss die nächste große Silberpreisrallye kommen – aber kommt sie tatsächlich?"
+    },
+    {
+      "title": "Aktien, Gold und Öl: Börsenjahr 2026: Wer gewann, wer verlor – und was jetzt kommt",
+      "url": "https://www.wallstreet-online.de/nachricht/21883344-aktien-gold-oel-boersenjahr-2026-gewann-verlor",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Der S&P 500 legte 2026 zu, doch andere Anlagen liefen deutlich besser. JPMorgan zeigt, wer gewann und wer überraschend abstürzte."
     },
     {
       "title": "Börsenjahr 2026: Kurseinbrüche an der Wall Street: Die größten S&P 500-Verlierer im Jahr 2026",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der Ölmarkt hat sich nach seinem Viermonatstief wieder deutlich erholt. Eine nachhaltige neue Ölpreisrallye ist damit aber noch nicht ausgemacht."
-    },
-    {
-      "title": "Indexumstellungen heute: DAX startet Weihnachtsrallye: MTU-Aktie hebt kräftig ab",
-      "url": "https://www.wallstreet-online.de/nachricht/21869379-indexumstellungen-heute-dax-weihnachtsrallye-mtu-aktie-hebt-kraeftig",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der DAX steigt zum Auftakt der Weihnachtswoche auf knapp 25.700 Punkte. Rückenwind kommt aus Asien und von der Wall Street. Doch ein wichtiger Inflationstest steht noch bevor."
-    },
-    {
-      "title": "Unsichere Aussichten: Micron nach den Zahlen: Aktie mit Kaufsignal, aber ...",
-      "url": "https://www.wallstreet-online.de/nachricht/21868431-unsichere-aussichten-micron-zahlen-aktie-kaufsignal",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Durchschnittslinien sind zurückerobert, doch gleichzeitig liegt ein Death Cross vor – bei der Micron-Aktie liegt charttechnisch eine schwierige Ausgangslage vor."
-    },
-    {
-      "title": "Milliarden-Investition: Berlin soll Mega-Rechenzentrum aus den Emiraten bekommen",
-      "url": "https://www.wallstreet-online.de/nachricht/21868461-milliarden-investition-berlin-mega-rechenzentrum-emiraten-bekommen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Ein Rechenzentrum der Superlative: Khazna aus den Emiraten will Medienberichten zufolge in Berlin 2,4 Milliarden Euro investieren. Ein Ausbau auf fünf Milliarden Euro ist möglich."
     }
   ],
   "feedErrors": [
