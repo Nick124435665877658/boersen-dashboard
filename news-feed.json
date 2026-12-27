@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-27T15:40:28.012606+00:00",
+  "fetchedAt": "2026-12-27T20:00:12.019715+00:00",
   "articles": [
+    {
+      "title": "China-Aktien: Positive Vorzeichen für 2027",
+      "url": "https://www.deraktionaer.de/artikel/aktien/china-aktien-positive-vorzeichen-fuer-2027-20478723.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 17:30:00 GMT",
+      "description": "   Der chinesische Aktienmarkt hat ein schwaches Jahr hinter sich. Seit Jahresbeginn ging es für den Hang Seng um mehr als zehn Prozent nach unten, besonders schlimm erwischte es dabei Titel aus dem Tech-Sektor. Doch es gibt erste Anzeichen dafür, dass die Misere nun beendet ist und im Jahr 2027 die Papiere aus dem Reich der Mitte wieder deutlich s"
+    },
+    {
+      "title": "Warum diese KI-Professorin aus dem MSCI World ausgestiegen ist",
+      "url": "https://www.deraktionaer.de/artikel/kolumnen/warum-diese-ki-professorin-aus-dem-msci-world-ausgestiegen-ist-20478615.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 15:30:00 GMT",
+      "description": "   Künstliche Intelligenz ist viel mehr als ChatGPT, findet Informatikprofessorin und Bestsellerautorin Prof. Dr. Katharina Zweig. Ausgerechnet bei den gefeierten Sprachmodellen sieht sie bisher kein tragfähiges Geschäftsmodell. Wo die Technik im Alltag enttäuscht, warum sie aus dem MSCI World ausgestiegen ist und wo sie die großen Umwälzungen erwa"
+    },
+    {
+      "title": "Omterra (Siemens Energy): 5 Fakten zur Dividende",
+      "url": "https://www.deraktionaer.de/artikel/aktien/omterra-siemens-energy-5-fakten-zur-dividende-20478460.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Sun, 27 Dec 2026 14:30:00 GMT",
+      "description": "    Anders als viele andere DAX-Konzerne, die erst im Frühjahr ihre Hauptversammlungen abhalten, wird es bei all den Firmen aus der Siemens-Familie wegen derer gebrochenen Geschäftsjahre (sie enden am 30. September) bereits deutlich früher spannend.  "
+    },
     {
       "title": "Ein düsteres Jahr für Nvidia und Nike",
       "url": "https://www.deraktionaer.de/artikel/aktien/ein-duesteres-jahr-fuer-nvidia-und-nike-20478701.html?feed=directrssfeed",
@@ -30,27 +51,6 @@
       "description": "    Die vor 25 Jahren eingeführte Riester-Rente wurde über die Zeit zum Sinnbild einer verfehlten Altersvorsorgepolitik. Doch wer zum Jahreswechsel sein Guthaben aus Riester in das neue Altersvorsorgedepot überträgt, sollte genau hinsehen, welche Privilegien für die höheren Renditechancen aufgegeben werden.  "
     },
     {
-      "title": "China-Aktien: Positive Vorzeichen für 2027",
-      "url": "https://www.deraktionaer.de/artikel/aktien/china-aktien-positive-vorzeichen-fuer-2027-20478723.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sun, 27 Dec 2026 09:30:00 GMT",
-      "description": "   Der chinesische Aktienmarkt hat ein schwaches Jahr hinter sich. Seit Jahresbeginn ging es für den Hang Seng um mehr als zehn Prozent nach unten, besonders schlimm erwischte es dabei Titel aus dem Tech-Sektor. Doch es gibt erste Anzeichen dafür, dass die Misere nun beendet ist und im Jahr 2027 die Papiere aus dem Reich der Mitte wieder deutlich s"
-    },
-    {
-      "title": "Omterra (Siemens Energy): 5 Fakten zur Dividende",
-      "url": "https://www.deraktionaer.de/artikel/aktien/omterra-siemens-energy-5-fakten-zur-dividende-20478460.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sun, 27 Dec 2026 09:00:00 GMT",
-      "description": "    Anders als viele andere DAX-Konzerne, die erst im Frühjahr ihre Hauptversammlungen abhalten, wird es bei all den Firmen aus der Siemens-Familie wegen derer gebrochenen Geschäftsjahre (sie enden am 30. September) bereits deutlich früher spannend.  "
-    },
-    {
-      "title": "Warum diese KI-Professorin aus dem MSCI World ausgestiegen ist",
-      "url": "https://www.deraktionaer.de/artikel/kolumnen/warum-diese-ki-professorin-aus-dem-msci-world-ausgestiegen-ist-20478615.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Sun, 27 Dec 2026 08:00:00 GMT",
-      "description": "   Künstliche Intelligenz ist viel mehr als ChatGPT, findet Informatikprofessorin und Bestsellerautorin Prof. Dr. Katharina Zweig. Ausgerechnet bei den gefeierten Sprachmodellen sieht sie bisher kein tragfähiges Geschäftsmodell. Wo die Technik im Alltag enttäuscht, warum sie aus dem MSCI World ausgestiegen ist und wo sie die großen Umwälzungen erwa"
-    },
-    {
       "title": "Moderna, Micron und ... – die stärksten Nasdaq-Aktien 2026",
       "url": "https://www.deraktionaer.de/artikel/aktien/moderna-micron-und-die-staerksten-nasdaq-aktien-2026-20478630.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
@@ -77,6 +77,27 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
+    },
+    {
+      "title": "Billionen stehen auf dem Spiel: KI-Crash, Öl und Krieg: Acht Risiken könnten die Weltwirtschaft 2027 erschüttern",
+      "url": "https://www.wallstreet-online.de/nachricht/21837195-billionen-stehen-spiel-ki-crash-oel-krieg-risiken-weltwirtschaft-2027-erschuettern",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Ein KI-Absturz, Krieg um Taiwan und neue Schuldenkrisen könnten 2027 die Märkte tief erschüttern. Acht Szenarien zeigen, was auf dem Spiel steht – und warum einer der möglichen Schocks Verbraucher sogar entlasten könnte."
+    },
+    {
+      "title": "Kaufideen zum Jahreswechsel: Goldman Sachs: Diese 5 Aktien stehen für 2027 im Fokus",
+      "url": "https://www.wallstreet-online.de/nachricht/21834960-kaufideen-jahreswechsel-goldman-sachs-5-aktien-stehen-2027-fokus",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Fünf Aktien, fünf Chancen für 2027: Goldman Sachs sieht Kaufgelegenheiten zum Jahresende. Ein Favorit liegt 2026 zehn Prozent im Minus – dennoch erhöht die Bank das Kursziel. Was die Analysten an diesen Aktien überzeugt."
+    },
+    {
+      "title": "Ehemalige Anlegerlieblinge: Gazprom, Sberbank, Rosneft: Was aus Russlands Dividendenstars wurde",
+      "url": "https://www.wallstreet-online.de/nachricht/21890643-ehemalige-anlegerlieblinge-gazprom-sberbank-rosneft-russlands-dividendenstars",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gazprom, Sberbank und Co. galten einst als Dividendenmaschinen. Fünf Jahre nach Kriegsbeginn hat sich der Moskauer Leitindex fast halbiert. Und wer die Aktien noch im Depot hat, sieht von den Ausschüttungen keinen Rubel."
     },
     {
       "title": "Gewinner 2027: DAX und Co. vor einem starken Jahr? Goldman Sachs macht Hoffnung",
@@ -756,27 +777,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Saab erhält einen neuen Auftrag aus Schweden. Der Konzern soll seinen Kampfjet Gripen C/D weiterentwickeln und für die Zukunft rüsten."
-    },
-    {
-      "title": "Ärger um KI-Ticketpreise: Berkshire kauft 3 Tage am Stück diese Aktie",
-      "url": "https://www.wallstreet-online.de/nachricht/21869484-aerger-ki-ticketpreise-berkshire-kauft-3-tage-stueck-aktie",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Konzern aus Omaha kauft an drei Tagen in Folge Delta-Aktien und überspringt eine wichtige Schwelle. Doch während das Geld fließt, braut sich bei der Airline etwas zusammen, das teuer werden könnte."
-    },
-    {
-      "title": "Tanken und Heizen bald teurer?: Neue Spannungen am Ölmarkt: Deutschlands Wirtschaft droht weitere Belastung",
-      "url": "https://www.wallstreet-online.de/nachricht/21868428-tanken-heizen-teurer-spannungen-oelmarkt-deutschlands-wirtschaft-droht-belastung",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Neue Angriffe auf Öltanker und Energieanlagen im Nahen Osten treiben die Rohölpreise nach oben. Für Deutschlands Verbraucher und Industrie wächst das Risiko steigender Energiekosten."
-    },
-    {
-      "title": "Rohöl: Brent testet die 90 $ – schmiert der Rohlpreis wieder ab?",
-      "url": "https://www.wallstreet-online.de/nachricht/21869376-rohoel-brent-testet-90-schmiert-rohlpreis-ab",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Ölmarkt hat sich nach seinem Viermonatstief wieder deutlich erholt. Eine nachhaltige neue Ölpreisrallye ist damit aber noch nicht ausgemacht."
     }
   ],
   "feedErrors": [
