@@ -1,6 +1,55 @@
 {
-  "fetchedAt": "2026-12-28T16:38:27.383622+00:00",
+  "fetchedAt": "2026-12-29T00:47:42.792463+00:00",
   "articles": [
+    {
+      "title": "US-Schlussglocke: Überraschend entspannt – trotz Kuba-Angriff und KI-Sorgen",
+      "url": "https://www.deraktionaer.de/artikel/indizes/us-schlussglocke-ueberraschend-entspannt-trotz-kuba-angriff-und-ki-sorgen-20480460.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 28 Dec 2026 21:12:00 GMT",
+      "description": "   Der US-Indizes haben am ersten Handelstag nach Weihnachten etwas schwächer geschlossen. Der Angriff der USA auf Kuba und eine drohende Verschärfung der US-Exportbeschränkungen für Halbleiter nach China haben nach der Weihnachtsrally auf die Stimmung gedrückt.  "
+    },
+    {
+      "title": "Tesla: Wichtiger Termin",
+      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/tesla-wichtiger-termin-20479944.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 28 Dec 2026 20:03:00 GMT",
+      "description": "   Die regulatorische Freigabe von Tesla Assisted Driving und die ersten Cybercab-Übergaben haben der Tesla Aktie zuletzt einen positiven Newsflow beschert. Entscheidend wird jetzt, ob das Unternehmen Assistenzsystem und das Robotaxi-Business zuverlässig und breit skalieren kann – und ob die Fahrzeugnachfrage mitzieht.  "
+    },
+    {
+      "title": "Comeback-Chancen und Hidden Champions: \"Investoren scharren mit den Hufen\"",
+      "url": "https://www.deraktionaer.de/artikel/aktien/comeback-chancen-und-hidden-champions-investoren-scharren-mit-den-hufen-20452381.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 28 Dec 2026 19:46:00 GMT",
+      "description": "   Keine Frage: Blue Chips gehören in jedes ausgewogene Depot. Doch auch Small und Mid Caps sollten als spannende Depotbeimischung nicht fehlen. Diese Titel agieren oft im Windschatten der großen Player und profitieren damit ebenfalls von absoluten Megatrends.  "
+    },
+    {
+      "title": "Stark gegen den Trend: Das macht dieses Duo so interessant",
+      "url": "https://www.deraktionaer.de/artikel/aktien/stark-gegen-den-trend-das-macht-dieses-duo-so-interessant-20480294.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 28 Dec 2026 18:45:00 GMT",
+      "description": "   Nach der Weihnachtsrallye stehen die US-Technologiewerte zu Wochenbeginn unter Druck. Auf die Stimmung drücken Aussagen von US-Präsident Donald Trump, der ein umstrittenes Gesetzespaket zum Export von KI-Chips zwar nicht unterzeichnen, es aber auch nicht mit einem Veto stoppen will.  "
+    },
+    {
+      "title": "Infineon: 5 Fakten zur Dividende",
+      "url": "https://www.deraktionaer.de/artikel/aktien/infineon-5-fakten-zur-dividende-20480052.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 28 Dec 2026 18:30:00 GMT",
+      "description": "    Anders als viele andere DAX-Konzerne, die erst im Frühjahr ihre Hauptversammlungen abhalten, wird es bei all den Firmen aus der Siemens-Familie wegen der gebrochenen Geschäftsjahre (sie enden am 30. September) bereits deutlich früher spannend.  "
+    },
+    {
+      "title": "Vom Pleitekandidaten zum Milliardenkonzern – die irre Geschichte dieser Drohnenaktie",
+      "url": "https://www.deraktionaer.de/artikel/medien-it-technologie/vom-pleitekandidaten-zum-milliardenkonzern-die-irre-geschichte-dieser-drohnenaktie-20480350.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 28 Dec 2026 17:30:00 GMT",
+      "description": "   Im Frühjahr 2025 war nicht einmal sicher, ob es die US-Drohnenfirma Ondas ein Jahr später noch geben würde. Dann sammelten die Amerikaner innerhalb von sieben Monaten knapp 1,9 Milliarden Dollar ein. Mehr als die Hälfte davon kam von einem bis heute unbekannten Investor.  "
+    },
+    {
+      "title": "Trotz US-Angriff auf Kuba: DAX startet stark in kurze Woche – Rheinmetall und Co gefragt",
+      "url": "https://www.deraktionaer.de/artikel/aktien/trotz-us-angriff-auf-kuba-dax-startet-stark-in-kurze-woche-rheinmetall-und-co-gefragt--20480325.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Mon, 28 Dec 2026 16:45:00 GMT",
+      "description": "   Der DAX hat am ersten Handelstag nach Weihnachten neuen handels- und geopolitischen Belastungen getrotzt und seinen Erfolgskurs fortgesetzt. Zunächst hatten der Angriff der USA auf Kuba und eine drohende Verschärfung der US-Exportbeschränkungen für Halbleiter nach China die Stimmung gedämpft.  "
+    },
     {
       "title": "[Update] USA greifen Kuba an: Havanna bricht Beziehungen ab – DAX im Plus",
       "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/usa-startet-praezisionsschlag-gegen-kuba-20479945.html?feed=directrssfeed",
@@ -23,53 +72,32 @@
       "description": "   US-Präsident Donald Trump will das Gesetzespaket für schärfere Exportkontrollen gegen China weder unterzeichnen noch per Veto stoppen. Der Beschluss setzt am Montag die Kurse der Chipunternehmen unter Druck. Nvidia verliert im frühen Handel zwei Prozent.  "
     },
     {
-      "title": "Bitcoin zurück unter 50.000 Dollar – Strategy kauft nicht, Coinbase gehackt",
-      "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-zurueck-unter-50000-dollar-strategy-kauft-nicht-coinbase-gehackt-20480268.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 28 Dec 2026 15:30:00 GMT",
-      "description": "   Die kurze Kurserholung des Bitcoin über Weihnachten hat bereits einen Dämpfer erhalten. Nach dem US-Angriff auf Kuba fiel der Kurs am Montag zeitweise unter 48.000 Dollar. Auch Krypto-Aktien geben nach. Coinbase wurde über die Feiertage Ziel eines Hackerangriffs, Strategy hat zuletzt keine Bitcoin gekauft.  "
+      "title": "Osteuropa bleibt top!:  Szenarien und Prognosen für 2027 – wird es wie in 2007/8 oder 2000?",
+      "url": "https://www.wallstreet-online.de/nachricht/21895509-osteuropa-bleibt-top-szenarien-prognosen-2027-2007-8-2000",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Nachdem diesen Jahr beseondern in Osteuropa und Südkorie/Taiwan postiv verlief, drohen im nächsten Jahre einige \"Black swans\" die Anleger zu verunsichern udn Panikreaktion auszulösen. Wird also 2027 ähnlich wie 2008?"
     },
     {
-      "title": "Goldpreis sinkt trotz US-Angriff auf Kuba",
-      "url": "https://www.deraktionaer.de/artikel/aktien/goldpreis-sinkt-trotz-us-angriff-auf-kuba--20480232.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 28 Dec 2026 15:22:00 GMT",
-      "description": "    Der Goldpreis hat zum Wochenstart trotz des US-Angriffs auf Kuba nachgegeben. Im Londoner Mittagshandel kostete eine Feinunze etwa 3.600 Dollar. Damit lag der Preis ungefähr ein Prozent unter dem Niveau vom 24. Dezember, dem letzten Handelstag vor den Weihnachtsfeiertagen.  "
+      "title": "Die Rechnung für KI-Aktionäre: Palantirs Karp: 5 Billionäre sind ein Problem, wenn normale Bürger leer ausgehen",
+      "url": "https://www.wallstreet-online.de/nachricht/21893424-rechnung-ki-aktionaere-palantirs-karp-5-billionaere-problem-normale-buerger-ausgehen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Alex Karp könnte sein eigenes Vermögen durch KI verzwanzigfachen. Gleichzeitig warnt er vor einer politischen Gegenreaktion, bei der selbst die Eigentumsrechte von Aktionären zur Debatte stehen."
     },
     {
-      "title": "Tesla: Wichtiger Termin",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/tesla-wichtiger-termin-20479944.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 28 Dec 2026 14:55:00 GMT",
-      "description": "   Die regulatorische Freigabe von Tesla Assisted Driving und die ersten Cybercab-Übergaben haben der Tesla Aktie zuletzt einen positiven Newsflow beschert. Entscheidend wird jetzt, ob das Unternehmen Assistenzsystem und das Robotaxi-Business zuverlässig und breit skalieren kann – und ob die Fahrzeugnachfrage mitzieht.  "
+      "title": "Anlegen mit Hebelprodukten: Diese Trades haben Anleger 2026 besonders reich gemacht",
+      "url": "https://www.wallstreet-online.de/nachricht/21893562-anlegen-hebelprodukten-trades-anleger-2026-reich",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Wer mit Köpfchen und dem richtigen Timing statt willkürlich zu Hebelprodukten greift, kann hohe Gewinne erzielen. Das haben 2026 vor allem diese Trades gezeigt."
     },
     {
-      "title": "Irre Idee: Tesla fliegt auf BMW!? 200 Gewinnplus bis 2035?",
-      "url": "https://www.deraktionaer.de/artikel/aktien/irre-idee-tesla-fliegt-auf-bmw-200-gewinnplus-bis-2035-20480243.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 28 Dec 2026 14:47:00 GMT",
-      "description": "   Fünf verrückte Prognosen für die Jahre ab 2027. Nummer 1: Könnte Elon Musk mit einem Griff in die Portokasse von SpaceX oder Tesla das Feuer in der einst mutig und rebellisch auftretenden BMW neu entfachen?  "
-    },
-    {
-      "title": "Allianz: Millionen-Deal mit Premier-League-Forderungen?",
-      "url": "https://www.deraktionaer.de/artikel/fintech-versicherung-banken/allianz-millionen-deal-mit-premier-league-forderungen-20480244.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 28 Dec 2026 14:46:00 GMT",
-      "description": "   Die Bundesliga macht derzeit Pause. In der britischen Premier League rollt hingegen der Ball weiter. Daran könnte offenbar bald auch die Allianz mitverdienen. Die Tochter Pimco soll an einem millionenschweren Paket an Transferforderungen der Premier League interessiert sein.  "
-    },
-    {
-      "title": "„Natürlicher Gewinner“: Michael Burry setzt jetzt auf diese Aktie",
-      "url": "https://www.deraktionaer.de/artikel/aktien/natuerlicher-gewinner-michael-burry-setzt-jetzt-auf-diese-aktie-20480221.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 28 Dec 2026 14:03:03 GMT",
-      "description": "   Michael Burry wettet seit Monaten gegen die KI-Euphorie. Jetzt hat der „Big Short“-Investor aber zumindest teilweise die Seite gewechselt und eine Chip-Aktie gekauft. Die Schwächen seines neuen Favoriten nennt Burry dabei gleich selbst.  "
-    },
-    {
-      "title": "BYD: Das klingt gut",
-      "url": "https://www.deraktionaer.de/artikel/aktien/byd-20480187.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Mon, 28 Dec 2026 13:57:00 GMT",
-      "description": "    BYD stattet rund drei Millionen bereits ausgelieferte Autos in China kostenlos mit einer erweiterten Fahrassistenz aus. Das Software-Update soll es den Fahrzeugen ermöglichen, auch in der Stadt eine Reihe von Fahrmanövern selbstständig zu übernehmen, teilte der Autobauer mit.  "
+      "title": "Nvidia, Tesla, Bitcoin & Fed: Diese KI nennt Tage, an denen 2027 Börsengeschichte geschrieben werden könnte",
+      "url": "https://www.wallstreet-online.de/nachricht/21893421-nvidia-tesla-bitcoin-fed-ki-nennt-tage-2027-boersengeschichte-geschrieben",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Sieben Stunden ließ Kevin Xu Claude über das kommende Jahr nachdenken. Heraus kamen 18 Prognosen, die Millionen Menschen erreichen. Einige decken sich mit den Erwartungen der Wall Street."
     },
     {
       "title": "UBS-Umfrage unter Milliardären: Hier investieren die Superreichen 2027: Mehr Aktien – doch da wollen sie abbauen",
@@ -84,13 +112,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Michael Burry wurde mit seiner Wette gegen den US-Häusermarkt berühmt. Jetzt knöpft er sich Netflix vor. Er fürchtet einen teuren Fehler und hat schon einen Verdacht, wen der Streaming-Riese kaufen könnte."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Wie vor der Finanzkrise 2008: Geht einer dieser beiden KI-Giganten pleite, droht der nächste Bitcoin-Crash",
@@ -749,34 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
-    },
-    {
-      "title": "Chartsignal Death Cross: S&P 500: Jetzt droht das Todeskreuz dem Index!",
-      "url": "https://www.wallstreet-online.de/nachricht/21871455-chartsignal-death-cross-s-p-500-droht-todeskreuz-index",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Jahresendrallye scheint Fahrt aufgenommen zu haben. Doch Vorsicht: Der S&P 500 steht trotz jüngster Gewinne vor einem technischen Abwärtssignal: dem Death Cross."
-    },
-    {
-      "title": "Krypto-Korrektur: Bitcoin: Das sieht nach wie vor nicht gut aus!",
-      "url": "https://www.wallstreet-online.de/nachricht/21870174-krypto-korrektur-bitcoin-gut-aus",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Eine bislang blutleere Gegenbewegung, geringes Kaufinteresse und schwache technische Indikatoren deuten bei Bitcoin auf anhaltende Schwierigkeiten hin."
-    },
-    {
-      "title": "Anleihen statt KI-Aktien: Renditen über 7 Prozent: Wo die größten Vermögensverwalter 2027 Chancen sehen",
-      "url": "https://www.wallstreet-online.de/nachricht/21871107-anleihen-ki-aktien-renditen-7-prozent-groessten-vermoegensverwalter-2027-chancen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Renditen von über 7 Prozent, in manchen Ländern sogar zweistellig: Pimco, BlackRock und andere Großanleger setzen 2027 auf Schwellenländeranleihen. Was steckt dahinter?"
-    },
-    {
-      "title": "Schulden steigen: Die Zinsen werden wohl auch 2027 hoch bleiben",
-      "url": "https://www.wallstreet-online.de/nachricht/21869856-schulden-steigen-zinsen-2027",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Der Wettbewerb um Kapital dürfte sich 2027 weiter verschärfen, da Staaten und KI-Konzerne so viele Anleihen wie nie zuvor verkaufen wollen. Was das für Immobilienkäufer, Unternehmen und Sparer bedeutet."
     }
   ],
   "feedErrors": [
