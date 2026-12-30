@@ -1,19 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T18:01:28.964755+00:00",
+  "fetchedAt": "2026-12-30T23:34:14.042722+00:00",
   "articles": [
+    {
+      "title": "US-Chip-Gesetz ab Freitag: Das bedeutet es für Chip-Aktien",
+      "url": "https://www.deraktionaer.de/artikel/aktien/us-chip-gesetz-ab-freitag-das-bedeutet-es-fuer-chiphersteller-20481743.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 30 Dec 2026 18:00:00 GMT",
+      "description": "   Vom ersten Januar 2027 an gilt in den USA das „Chip-Gesetz\", das den Export der leistungsfähigsten KI-Chips nach China faktisch verbietet. Seit dem Beschluss im Kongress hat der US-Halbleiterindex SOX knapp fünf Prozent verloren. Dabei ändert sich am Stichtag selbst erstmal wenig.  "
+    },
+    {
+      "title": "BYD: Neue Subventionen beflügeln",
+      "url": "https://www.deraktionaer.de/artikel/aktien/byd-neue-subventionen-befluegeln-20481375.html?feed=directrssfeed",
+      "publisher": "DER AKTIONÄR",
+      "publishedAt": "Wed, 30 Dec 2026 17:45:00 GMT",
+      "description": "   Die BYD-Aktie hat am vorletzten Handelstag des Jahres im heimischen Handel noch einmal ordentlich Gas gegeben. Ausgelöst wurde der Kurssprung durch die chinesische Regierung. Sie verkündete am Dienstag frische Subventionen beim Kauf eines Neuwagens.  "
+    },
     {
       "title": "Dow und Nasdaq geben nach, Cisco bleibt schwach, Nike das große Sorgenkind",
       "url": "https://www.deraktionaer.de/artikel/aktien/dow-und-nasdaq-geben-nach-cisco-bleibt-schwach-nike-das-grosse-sorgenkind-20481867.html?feed=directrssfeed",
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Wed, 30 Dec 2026 17:35:00 GMT",
       "description": "    Nach einem schwächeren Handelstag gaben die US-Technologieaktien am Mittwoch erneut etwas nach. Der Nasdaq 100 sank um 0,5 Prozent, der Dow Jones Industrial verlor 0,7 Prozent.    Zum Jahresende blieb das Handelsvolumen dünn; neue Nachrichten lieferten kaum Impulse.  "
-    },
-    {
-      "title": "BYD: Neue Subventionen beflügeln",
-      "url": "https://www.deraktionaer.de/artikel/aktien/byd-neue-subventionen-befluegeln-20481375.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 30 Dec 2026 17:15:00 GMT",
-      "description": "   Die BYD-Aktie hat am vorletzten Handelstag des Jahres im heimischen Handel noch einmal ordentlich Gas gegeben. Ausgelöst wurde der Kurssprung durch die chinesische Regierung. Sie verkündete am Dienstag frische Subventionen beim Kauf eines Neuwagens.  "
     },
     {
       "title": "Börse an Silvester 2026 und Neujahr 2027: Handelszeiten im Überblick",
@@ -65,18 +72,25 @@
       "description": "   Vom KI-GOAT, den jeder Anleger im Depot haben will, zur Aktie des Schreckens innerhalb weniger Wochen: Die Wende bei Nvidia ist kaum zu fassen. Seit dem Rekordhoch von Anfang Oktober hat das Chipunternehmen 40 Prozent an Börsenwert verloren. Doch die Bullen können für das kommende Jahr optimistisch sein.  "
     },
     {
-      "title": "Continental: Starke Performance – wie viel ist noch drin?",
-      "url": "https://www.deraktionaer.de/artikel/der-aktionaer-plus/continental-starke-performance-wie-viel-ist-noch-drin-20480732.html?feed=directrssfeed",
-      "publisher": "DER AKTIONÄR",
-      "publishedAt": "Wed, 30 Dec 2026 13:59:00 GMT",
-      "description": "   Der Wettbewerb im Bereich der Automobil-Zulieferer ist härter geworden. In Bereich Batterie, Elektronik und Software konkurrieren traditionelle Zulieferer mit spezialisierten Technologie- und Halbleiterfirmen oder neuen Playern aus Asien. Dennoch gibt es einige Firmen auf dem deutschen Kurszettel, die sich entweder in einer Nische gut positionie"
+      "title": "Uran: Die nächste Stufe?: Tech-Milliarden für Atomstrom, doch das Uran fehlt: Drei Wege zur heimischen Quelle!",
+      "url": "https://www.wallstreet-online.de/nachricht/21902622-uran-stufe-tech-milliarden-atomstrom-uran-fehlt-wege-heimischen-quelle",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Google, Microsoft und Co. finanzieren neue Kernkraft in den USA. Doch die eigenen Minen liefern nur einen Bruchteil des Urans."
+    },
+    {
+      "title": "Hebel-Idee | Long-Chance: So bietet die Hochtief-Aktie jetzt die Chance auf dreistellige Renditen",
+      "url": "https://www.wallstreet-online.de/nachricht/21903612-hebel-idee-long-chance-hochtief-aktie-chance-dreistellige-renditen",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Technische Kaufsignale und eine moderate Unternehmensbewertung machen Hochtief jetzt zu einem aussichtsreichen Long-Kandidaten – auch für eine gehebelte Wette!"
     },
     {
       "title": "Und 2027 kommt es noch dicker: 69% Kursverlust: Wie Stellantis zur schlechtesten Auto-Aktie des Jahres wurde",
       "url": "https://www.wallstreet-online.de/nachricht/21903381-2027-dicker-69-kursverlust-stellantis-schlechtesten-auto-aktie-jahres",
       "publisher": "wallstreet:online",
       "publishedAt": "",
-      "description": "Für Stellantis endet ein Börsenjahr zum Vergessen. Knapp 69 Prozent hat die Aktie 2026 verloren, zuletzt kostete sie rund 2,93 Euro. Die schlechteste Autoaktie des Jahres ist sie trotzdem nicht: Im Vergleich zehn bekannt"
+      "description": "Stellantis verspricht für 2027 wieder frisches Geld in der Kasse. Baader-Analyst Adrien Brasey glaubt nicht daran und rät zum Verkauf. Nach knapp 69 Prozent Kursverlust droht Aktionären das nächste schwere Jahr."
     },
     {
       "title": "Anleihen wieder angesagt?: So wird das DAX-Jahr 2027",
@@ -91,13 +105,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Tesla dürfte 2026 erstmals seit drei Jahren wieder mehr Autos ausliefern. Vor allem Europa zieht an. Doch in China und den USA bleibt die Lage schwierig."
-    },
-    {
-      "title": "Der neue Online Broker - Smartbroker",
-      "url": "https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=performance.smartbrokerplus.503409.514439.CRTMlKWlsUf",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trade smarter beim Testsieger. Keine Kompromisse bei Preis und Leistung — egal ob Aktien, ETFs, Derivate, Fonds, Krypto oder Sparpläne. Von Stiftung Warentest Finanzen bestätigt: SMARTBROKER+ ist Kostensieger in allen getesteten Depotgrößen (11/2026)."
     },
     {
       "title": "Platin: Furioses Jahresfinale: Platinpreis 2027: Überraschende Prognose stellt Gold und Silber in den Schatten",
@@ -189,13 +196,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Der 90-jährige Investor Carl Icahn hat seit 2019 mehr als elf Milliarden US-Dollar verloren. Jetzt drängen die Gläubiger, und im Mai werden 1,4 Milliarden US-Dollar fällig."
-    },
-    {
-      "title": "Hebel-Idee | Long-Chance: Diese DAX-Aktie bietet jetzt die Chance auf dreistellige Renditen",
-      "url": "https://www.wallstreet-online.de/nachricht/21897885-hebel-idee-long-chance-dax-aktie-chance-dreistellige-renditen",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Technische Kaufsignale und eine moderate Unternehmensbewertung machen Hochtief jetzt zu einem aussichtsreichen Long-Kandidaten – auch für eine gehebelte Wette!"
     },
     {
       "title": "Einfuhren fast auf Null: Rohstoffstreit mit China: Japans Industrie wartet vergeblich auf Entspannung",
@@ -770,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "Die Neocloud-Anbieter sind ein großer Treiber des KI-Booms: Sie bauen die Rechenzentren und bilden die Infrastruktur und das Rückgrat der neuen Technologie. Aber sie sind alle pleite."
-    },
-    {
-      "title": "Chip-Krieg mit China: Neue Regeln, neue Eskalation: Trump sieht die USA in Gefahr",
-      "url": "https://www.wallstreet-online.de/nachricht/21879606-chip-krieg-china-regeln-eskalation-trump-usa-gefahr",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Trump warnt vor einem Handelskrieg wegen neuer Exportkontrollen für KI-Chips nach China. Peking prüft bereits mögliche Gegenmaßnahmen."
     }
   ],
   "feedErrors": [
