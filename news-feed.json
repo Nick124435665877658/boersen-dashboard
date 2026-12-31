@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:34:14.042722+00:00",
+  "fetchedAt": "2026-12-31T03:52:49.190635+00:00",
   "articles": [
     {
       "title": "US-Chip-Gesetz ab Freitag: Das bedeutet es für Chip-Aktien",
@@ -70,6 +70,13 @@
       "publisher": "DER AKTIONÄR",
       "publishedAt": "Wed, 30 Dec 2026 14:09:00 GMT",
       "description": "   Vom KI-GOAT, den jeder Anleger im Depot haben will, zur Aktie des Schreckens innerhalb weniger Wochen: Die Wende bei Nvidia ist kaum zu fassen. Seit dem Rekordhoch von Anfang Oktober hat das Chipunternehmen 40 Prozent an Börsenwert verloren. Doch die Bullen können für das kommende Jahr optimistisch sein.  "
+    },
+    {
+      "title": "Ihre wichtigsten Termine: Heute: Silvester -Börsen geschlossen in Frankfurt, Mailand, Prag, Rom und Tokio",
+      "url": "https://www.wallstreet-online.de/nachricht/21901098-wichtigsten-termine-heute-silvester-boersen-geschlossen-frankfurt-mailand-prag-rom-tokio",
+      "publisher": "wallstreet:online",
+      "publishedAt": "",
+      "description": "Gut geplant in den Tag. Mit dem wO-Tagesausblick haben Sie die wichtigsten Termine im Blick und starten bestens vorbereitet in den neuen Handelstag."
     },
     {
       "title": "Uran: Die nächste Stufe?: Tech-Milliarden für Atomstrom, doch das Uran fehlt: Drei Wege zur heimischen Quelle!",
@@ -763,13 +770,6 @@
       "publisher": "wallstreet:online",
       "publishedAt": "",
       "description": "China erwägt neue Exportbeschränkungen für seltene Erden. Damit wächst der Druck auf die globale Halbleiterindustrie und wichtige Profiteure des KI-Booms."
-    },
-    {
-      "title": "Alle pleite: Neocloud-Anbieter: Der KI-Boom ist auf Sand bebaut",
-      "url": "https://www.wallstreet-online.de/nachricht/21879459-pleite-neocloud-anbieter-ki-boom-sand-bebaut",
-      "publisher": "wallstreet:online",
-      "publishedAt": "",
-      "description": "Die Neocloud-Anbieter sind ein großer Treiber des KI-Booms: Sie bauen die Rechenzentren und bilden die Infrastruktur und das Rückgrat der neuen Technologie. Aber sie sind alle pleite."
     }
   ],
   "feedErrors": [
